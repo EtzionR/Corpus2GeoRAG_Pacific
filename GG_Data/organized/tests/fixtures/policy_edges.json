@@ -1,0 +1,6387 @@
+[
+  {
+    "name": "Long name",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.1,
+      "Q3": 0.0,
+      "Q4": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.9,
+      "Q3": 1.0,
+      "Q4": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.2,
+      "Q3": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.2
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.9,
+      "Q3": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.05,
+      "Q3": 1.0,
+      "Q4": 0.6,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 0.2,
+      "Q5": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.4,
+      "Q3": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 1.0,
+      "Q3": 0.5,
+      "Q4": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.5,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.6,
+      "Q3": 0.75,
+      "Q4": 0.3,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.75,
+      "Q3": 0.6,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.1,
+      "Q3": 0.0,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.2,
+      "Q3": 0.1,
+      "Q4": 0.3
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.49,
+      "Q3": 0.5,
+      "Q4": 0.0,
+      "Q5": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.49,
+      "Q3": 0.2,
+      "Q4": 0.49,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.49,
+      "Q3": 0.9,
+      "Q4": 0.49,
+      "Q5": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.6,
+      "Q3": 1.0,
+      "Q4": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.49,
+      "Q3": 0.5,
+      "Q4": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.75,
+      "Q3": 0.6,
+      "Q4": 0.05,
+      "Q5": 0.2
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.75,
+      "Q3": 0.1,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.1,
+      "Q3": 0.4,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.5,
+      "Q3": 0.4,
+      "Q4": 0.75,
+      "Q5": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4",
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.49,
+      "Q3": 0.1,
+      "Q4": 0.4,
+      "Q5": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.4,
+      "Q3": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.1,
+      "Q3": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.2,
+      "Q3": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.9,
+      "Q3": 0.6,
+      "Q4": 0.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.5
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 1.0,
+      "Q3": 0.1,
+      "Q4": 0.75,
+      "Q5": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 1.0,
+      "Q3": 1.0,
+      "Q4": 0.6,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2",
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 1.0,
+      "Q3": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.9,
+      "Q3": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.1,
+      "Q3": 0.49,
+      "Q4": 0.2,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 1.0,
+      "Q3": 0.5,
+      "Q4": 1.0,
+      "Q5": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.9,
+      "Q3": 0.9,
+      "Q4": 0.1,
+      "Q5": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2",
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.5,
+      "Q3": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.5
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.4,
+      "Q3": 1.0,
+      "Q4": 0.75,
+      "Q5": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.5,
+      "Q3": 0.5,
+      "Q4": 0.2,
+      "Q5": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.6,
+      "Q3": 0.49,
+      "Q4": 0.49,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.6,
+      "Q3": 1.0,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.75,
+      "Q3": 0.9,
+      "Q4": 0.9,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 1.0,
+      "Q3": 0.5,
+      "Q4": 0.75,
+      "Q5": 0.3
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.9,
+      "Q3": 1.0,
+      "Q4": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.1,
+      "Q3": 1.0,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.6,
+      "Q3": 0.2,
+      "Q4": 1.0,
+      "Q5": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.1,
+      "Q3": 0.2,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.0,
+      "Q3": 0.75,
+      "Q4": 0.75,
+      "Q5": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.1,
+      "Q3": 1.0,
+      "Q4": 0.49,
+      "Q5": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 1.0,
+      "Q3": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.6,
+      "Q3": 0.5
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.4
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.6,
+      "Q3": 0.9,
+      "Q4": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.05,
+      "Q3": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.2,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.2
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.2,
+      "Q3": 0.49,
+      "Q4": 0.75,
+      "Q5": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 1.0,
+      "Q3": 0.2,
+      "Q4": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.1,
+      "Q3": 0.49,
+      "Q4": 1.0,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.2,
+      "Q3": 0.2,
+      "Q4": 0.49,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.75,
+      "Q3": 0.2,
+      "Q4": 0.4,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.5
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.0,
+      "Q3": 0.4,
+      "Q4": 0.05,
+      "Q5": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.75,
+      "Q3": 1.0,
+      "Q4": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.05,
+      "Q3": 0.49,
+      "Q4": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.05,
+      "Q3": 0.75,
+      "Q4": 0.3,
+      "Q5": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.6,
+      "Q3": 0.4,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.9,
+      "Q3": 0.3,
+      "Q4": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.05,
+      "Q3": 0.3,
+      "Q4": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.75,
+      "Q3": 1.0,
+      "Q4": 0.05,
+      "Q5": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.3,
+      "Q3": 0.75,
+      "Q4": 0.4,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.3,
+      "Q3": 0.2,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.9,
+      "Q3": 0.1,
+      "Q4": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.1,
+      "Q3": 0.0,
+      "Q4": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.0,
+      "Q3": 1.0,
+      "Q4": 0.75,
+      "Q5": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.0,
+      "Q3": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.0,
+      "Q3": 0.6,
+      "Q4": 0.2,
+      "Q5": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.6,
+      "Q3": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.5,
+      "Q3": 0.1,
+      "Q4": 0.1
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.4,
+      "Q3": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.75,
+      "Q3": 0.6,
+      "Q4": 0.5,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 0.2
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.3,
+      "Q3": 0.6,
+      "Q4": 0.2,
+      "Q5": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.1,
+      "Q3": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.1,
+      "Q3": 0.0,
+      "Q4": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.75,
+      "Q3": 0.6,
+      "Q4": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.0,
+      "Q3": 0.6,
+      "Q4": 0.1,
+      "Q5": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.9,
+      "Q3": 0.6,
+      "Q4": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.9,
+      "Q3": 0.3,
+      "Q4": 0.9,
+      "Q5": 0.2
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.05,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.5,
+      "Q3": 0.6,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.2
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.6,
+      "Q3": 1.0,
+      "Q4": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.9,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.2,
+      "Q3": 1.0,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.3,
+      "Q3": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.05,
+      "Q3": 0.4,
+      "Q4": 0.75,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.49,
+      "Q3": 0.49,
+      "Q4": 0.9,
+      "Q5": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.0,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.9,
+      "Q3": 0.0,
+      "Q4": 0.9,
+      "Q5": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q2",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.1,
+      "Q3": 0.3,
+      "Q4": 0.6,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.2,
+      "Q3": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 1.0,
+      "Q3": 0.75,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.5,
+      "Q3": 0.9,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.5,
+      "Q3": 0.3
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.3,
+      "Q3": 1.0,
+      "Q4": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.75,
+      "Q3": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.5,
+      "Q3": 0.9,
+      "Q4": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.49,
+      "Q3": 0.2
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.3
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.0,
+      "Q3": 0.3,
+      "Q4": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 1.0,
+      "Q3": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2",
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.2,
+      "Q3": 0.9,
+      "Q4": 0.3,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.6,
+      "Q3": 0.2,
+      "Q4": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.4,
+      "Q3": 0.5,
+      "Q4": 0.5
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1",
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.1,
+      "Q3": 0.75,
+      "Q4": 0.1,
+      "Q5": 0.6
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.9,
+      "Q2": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.49
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.49,
+      "Q3": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.2,
+      "Q3": 0.6,
+      "Q4": 0.5,
+      "Q5": 0.3
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.5,
+      "Q3": 1.0,
+      "Q4": 0.2,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.3,
+      "Q4": 0.9,
+      "Q5": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.9,
+      "Q3": 0.75,
+      "Q4": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.75
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.9,
+      "Q3": 1.0,
+      "Q4": 0.05
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.05,
+      "Q2": 0.0,
+      "Q3": 0.5,
+      "Q4": 0.75,
+      "Q5": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.0,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.6,
+      "Q2": 0.05,
+      "Q3": 0.05,
+      "Q4": 0.9,
+      "Q5": 1.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q5"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.0
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.49,
+      "Q2": 0.0,
+      "Q3": 0.9,
+      "Q4": 0.9
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_CLEAR_DROP_ABOVE_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.05,
+      "Q3": 0.0,
+      "Q4": 0.9,
+      "Q5": 0.5
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q4"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.05,
+      "Q3": 0.05
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.1,
+      "Q3": 0.9
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.3,
+      "Q2": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q2"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.2,
+      "Q2": 0.3,
+      "Q3": 0.75
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.49
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "NO_OTHER_ENTITY_FOR_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.0,
+      "Q3": 0.9,
+      "Q4": 0.9,
+      "Q5": 0.05
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "TOP_ENTITY_TIE"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q3",
+        "Q4"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "ELIGIBLE_TOP_TIE"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {},
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "b": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "EMPTY_DECLARED_POOL"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.75,
+      "Q2": 0.1,
+      "Q3": 0.6
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.75,
+      "Q3": 0.4
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "",
+    "scores": {
+      "Q1": 0.5,
+      "Q2": 0.4,
+      "Q3": 0.0,
+      "Q4": 0.1,
+      "Q5": 0.0
+    },
+    "a": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "INSUFFICIENT_ADDITIVE_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.1
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.3
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 1.0,
+      "Q2": 0.2,
+      "Q3": 0.4,
+      "Q4": 0.2
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "PREFIX_ABOVE_FIRST_CLEAR_DROP"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "Éł_lón",
+    "scores": {
+      "Q1": 0.4,
+      "Q2": 0.2,
+      "Q3": 0.2,
+      "Q4": 0.0
+    },
+    "a": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "LENGTH_FLOOR_AND_MARGIN"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "IDENTITY",
+      "selected": [
+        "Q1"
+      ],
+      "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM"
+    }
+  },
+  {
+    "name": "東京",
+    "scores": {
+      "Q1": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  },
+  {
+    "name": "Long name",
+    "scores": {
+      "Q1": 0.2
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_NEGATIVE_CHECKS"
+    }
+  },
+  {
+    "name": "Ellon",
+    "scores": {
+      "Q1": 0.1,
+      "Q2": 0.05
+    },
+    "a": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "b": {
+      "status": "NONE",
+      "selected": [],
+      "reason": "COMPLETE_POOL_ALL_BELOW_FLOOR"
+    },
+    "reconciled": {
+      "status": "PENDING",
+      "selected": [],
+      "reason": "UNRESOLVED_CHECK"
+    }
+  }
+]

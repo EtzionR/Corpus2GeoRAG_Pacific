@@ -1,0 +1,48 @@
+{
+  "ordinary": {
+    "old_count": 401,
+    "preserved_ids": 401,
+    "missing_ids": [],
+    "semantic_field_changes": [],
+    "changed_path_counts": {
+      ".input_assertion.legacy_fields.relation_map_version": 401,
+      ".input_assertion.mapping.relation_map_version": 401,
+      ".relation_map_version": 401
+    },
+    "example_id_by_path": {
+      ".input_assertion.legacy_fields.relation_map_version": "obs-ecff2fc73b8f8648d5455efe",
+      ".input_assertion.mapping.relation_map_version": "obs-ecff2fc73b8f8648d5455efe",
+      ".relation_map_version": "obs-ecff2fc73b8f8648d5455efe"
+    }
+  },
+  "Event": {
+    "old_count": 99,
+    "preserved_ids": 99,
+    "missing_ids": [],
+    "semantic_field_changes": [],
+    "changed_path_counts": {
+      ".input_assertion.legacy_fields.relation_map_version": 99,
+      ".input_assertion.mapping.relation_map_version": 99,
+      ".relation_map_version": 99,
+      ".sources": 15,
+      ".input_assertion.raw_source.source_record": 15,
+      ".input_assertion.raw_source.raw_statement.mainsnak.hash": 13,
+      ".input_assertion.raw_source.raw_statement.references": 2,
+      ".input_assertion.raw_source.raw_statement.qualifiers-order": 1,
+      ".input_assertion.raw_source.raw_statement.qualifiers.P4649": 1,
+      ".attributes.qualifiers.P4649": 1
+    },
+    "example_id_by_path": {
+      ".input_assertion.legacy_fields.relation_map_version": "obs-066e28c623e7f0fadae66694",
+      ".input_assertion.mapping.relation_map_version": "obs-066e28c623e7f0fadae66694",
+      ".relation_map_version": "obs-066e28c623e7f0fadae66694",
+      ".sources": "obs-c04d519bad7543a24271dff7",
+      ".input_assertion.raw_source.source_record": "obs-c04d519bad7543a24271dff7",
+      ".input_assertion.raw_source.raw_statement.mainsnak.hash": "obs-c04d519bad7543a24271dff7",
+      ".input_assertion.raw_source.raw_statement.references": "obs-d65388a6e5479d9e5ae0b5aa",
+      ".input_assertion.raw_source.raw_statement.qualifiers-order": "obs-653e8a8c867ee8e0ec081b95",
+      ".input_assertion.raw_source.raw_statement.qualifiers.P4649": "obs-653e8a8c867ee8e0ec081b95",
+      ".attributes.qualifiers.P4649": "obs-653e8a8c867ee8e0ec081b95"
+    }
+  }
+}

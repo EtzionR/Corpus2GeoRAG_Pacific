@@ -1,0 +1,385 @@
+{
+  "context_processor": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\prepare_unit.py",
+    "sha256": "d4130041386368b31755a9617c38b7c7a4935b9d6906785f89581aa76565fe76"
+  },
+  "cpu_receipts": [
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0061\\CPU_policy_receipt.json",
+      "sha256": "fd580dd897dda52d37b00d50fcf80d31398499e322759552cae548c283a65143"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0003\\CPU_policy_receipt.json",
+      "sha256": "bff42520e52f7ef29eee985917deaecbfa9fc63cc3c02bac6d780ed4ee33beef"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0086\\CPU_policy_receipt.json",
+      "sha256": "3b0669797bfb3a81621fade068088289dd0f4076f719b1409c853dd852bc473c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0055\\CPU_policy_receipt.json",
+      "sha256": "d004d68c26fa34dccc32b17bb75bd6f7ddf7bf9f0812d03e9b3c0cd2eb71276f"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0079\\CPU_policy_receipt.json",
+      "sha256": "45a509742c5f61b00c3392745317668dbc1c006106a71a9acb5e7076b69de006"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0047\\CPU_policy_receipt.json",
+      "sha256": "d94378cc394114cc4d281fb3837aab0294569f42c53ddeae4af873d1a93fe06b"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0081\\CPU_policy_receipt.json",
+      "sha256": "8ca1f58df8fa4ebef2190672e47c81123e4c538ada5d142815592068f6d66930"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0036\\CPU_policy_receipt.json",
+      "sha256": "df5dd00ab891954ba01c44b7cb7c5c1a0156304511781a13e225b917bf38312d"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0053\\CPU_policy_receipt.json",
+      "sha256": "7bd3861fd5f06aac20e0eb33f8695214d3e302cff69f020970f741b8b5411b9e"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0073\\CPU_policy_receipt.json",
+      "sha256": "ba527c3c58111432b7baac836a67e77921937297f863fa8f7191ca8682530c69"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0084\\CPU_policy_receipt.json",
+      "sha256": "4163cd52175ea91ae655d99d9fde3d03fe121942cd753a90c697d1a334ebd2b8"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0083\\CPU_policy_receipt.json",
+      "sha256": "5c4610f50b4842d6889000ab85b0a1d98179eee24503d7c10dfa4305cb5ed07a"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0088\\CPU_policy_receipt.json",
+      "sha256": "bb67b8f1434361670fccffe05500938b97e2d908469dd97ade9f219af1922ea7"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0044\\CPU_policy_receipt.json",
+      "sha256": "c78d7be5e3a0989a416d2de6a1152ea92bfd65c67b7d3d9fa2fdb504fe054d73"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0059\\CPU_policy_receipt.json",
+      "sha256": "75665d944fb2dce4b39392ffdf7b0ed5bf97f44cf50502828a3273a0afd03cf7"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0060\\CPU_policy_receipt.json",
+      "sha256": "5dc5c4a7d25c762f21ec87c09afbc47a91c96588826d272e4041665d07d7e60b"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0049\\CPU_policy_receipt.json",
+      "sha256": "516ad1072c847523e2cfe2b2815f781c2d7786bba007dbbeae4789c52ada437b"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0087\\CPU_policy_receipt.json",
+      "sha256": "9884ea584a42500d076e689e3289c8d97a3598bf67427cf77699e17ff8d61c97"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0048\\CPU_policy_receipt.json",
+      "sha256": "d23accaa9c4017846084cd3c97274aae6af334a57cd21bfe203df2d029678f9e"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0076\\CPU_policy_receipt.json",
+      "sha256": "3a8a69001ba60ac6ff138328770fea69a400fd2233777f919f979daf3363edce"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0042\\CPU_policy_receipt.json",
+      "sha256": "4f8e70e2ffd680931e8fdb6a141959a1338275f7a736da11dd8232b4e326e51f"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0052\\CPU_policy_receipt.json",
+      "sha256": "beb2c06e240dc7c1cbf5a9f94d202324b12668a19e8238b6b41310520a3fe317"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0038\\CPU_policy_receipt.json",
+      "sha256": "75bff8a2b0d8407dbdfc7deb93b7d5fc3c5e4978e7f59988c3a170b65bc65249"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0025\\CPU_policy_receipt.json",
+      "sha256": "1e3abe913cc9b2a5ca22cc55afea7e9e4f6b48a357c5523e63c9f4b71f6bde4a"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0023\\CPU_policy_receipt.json",
+      "sha256": "1ac6a91c870d033d18a5fac4097badf8db8b0800bd7c2b25b2c9530b07a98731"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0016\\CPU_policy_receipt.json",
+      "sha256": "6b16911d5584e23a55191c0c920e4ce7b4784e7ac558cfcca2a73de22fba90ef"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0067\\CPU_policy_receipt.json",
+      "sha256": "03775c5c2097feb12715a793673fe81f46c2a94434c0febf8c80545642136bda"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0039\\CPU_policy_receipt.json",
+      "sha256": "79b521a22e9675ea842a0637e8671c1d8219d0ff2d6bd5553df5cd2eac3ef5da"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0037\\CPU_policy_receipt.json",
+      "sha256": "641b9b8c3f5426ce587935416c336b7eec245988a58ef1193fd6b7d76ed4087f"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0041\\CPU_policy_receipt.json",
+      "sha256": "cc6395385fe7af5dd99f3b1494fc52a0285d2a47eaf05459fbc0be06b6519436"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0008\\CPU_policy_receipt.json",
+      "sha256": "fd6cc9446755b9ac3308c8a188caf7efe81f2ec52117619f74d594ce4ee7f321"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0056\\CPU_policy_receipt.json",
+      "sha256": "9a886095109577c4153f31f7851c3b513addf70f21d414ca38e07dcb7da3208b"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0062\\CPU_policy_receipt.json",
+      "sha256": "b7d2275410ebb6ddc85c72a6c9027100275c61ab8b47be57ad87d7dfd92b9d47"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0064\\CPU_policy_receipt.json",
+      "sha256": "b3856bc2684e7be3fe6ab2613a766cfa2d769a475e71484f4f7e978faa40ea10"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0075\\CPU_policy_receipt.json",
+      "sha256": "ad2233b81920a515d9d947c82c2b53ca367f5f19386bdec79d816f9e3f795eab"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0058\\CPU_policy_receipt.json",
+      "sha256": "6e21dc41b00cc00330a95b43e327cfb35881207573e0978f142f8db3557a97a0"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0065\\CPU_policy_receipt.json",
+      "sha256": "b98c25357fafd13e989ec8fbb9ba46cb9a7d32a8769959a03f2084da3e677597"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0063\\CPU_policy_receipt.json",
+      "sha256": "43c1d88db50fecbe86d291504272b3793e25f77705e50bb89c0425f184959e35"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0013\\CPU_policy_receipt.json",
+      "sha256": "d6b0937429745a3a6dacc0a20688839a449d1a0ecc09c024814bc395f999f429"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0071\\CPU_policy_receipt.json",
+      "sha256": "16b440ff6d2b5e80352da3cbce27d819b7aa7253538af4b12f892bcefb2d2a3b"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0051\\CPU_policy_receipt.json",
+      "sha256": "b346fad852ae4665ba55a6eaea26de0d24034dcc91dfc3e81cbf537ec4e55773"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0068\\CPU_policy_receipt.json",
+      "sha256": "f7ac9f594578839c499517dad6b936d78e3ed7c64b0985eb8d9c6beeb237194a"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0069\\CPU_policy_receipt.json",
+      "sha256": "08823f5999609917453f5ee1cb077594b6ddb909f5dec4ba8e4054a6e98fbd9c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0074\\CPU_policy_receipt.json",
+      "sha256": "7b4f31b36ba2b0fa7a7b5a896bbf75dc2228b864fc004a1a0933217ca4d73d70"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0066\\CPU_policy_receipt.json",
+      "sha256": "3c4a383155246b4c63ba00f2a5cda8a1fc1781f9cc4b16f84e6a663dfb01788d"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0011\\CPU_policy_receipt.json",
+      "sha256": "55fefcc97f21b2bd0e882159888c7992cdab23ca2b94b563833ddb867ee1f5c8"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0054\\CPU_policy_receipt.json",
+      "sha256": "688d4590c7b197ff29276792fb58ce6b44be3ddbdbd4b8c272247a8984ef43ea"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0046\\CPU_policy_receipt.json",
+      "sha256": "d5ae10d615df4e96ef85fd47ac942c8247d562ede1c6512b4182250ce8606481"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0070\\CPU_policy_receipt.json",
+      "sha256": "8287703abb68ebec36e167c3a9ef633ae3728a5f68281a3e2acf8267107a4489"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0004\\CPU_policy_receipt.json",
+      "sha256": "775923907396c04ffca663e55ca5d5befc4b94a7f64026c9758f9469b90a6786"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0005\\CPU_policy_receipt.json",
+      "sha256": "332d4c7d53e401e988574a39f398a46498a5f7ae5127f1dce522b322c436fc16"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0020\\CPU_policy_receipt.json",
+      "sha256": "7e40ff61fdf003518629953d089978c132bf15bedefbe9b1f17856af5af73c96"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0012\\CPU_policy_receipt.json",
+      "sha256": "f0ecb5c71ae809d6f6e66e74b36376b268d6dc5a48c10be47709b16957139e3f"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0027\\CPU_policy_receipt.json",
+      "sha256": "bd7ba92aebf332bf1eaf73bd9002766e26071d0fe737125bf8c9d7a9164cd629"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0028\\CPU_policy_receipt.json",
+      "sha256": "ffa0093837057003860c9cf30363db07b018d32b23c4a5338b8031aeb751e344"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0029\\CPU_policy_receipt.json",
+      "sha256": "b02c5b26b45719b1d7c9acd50791dbe1948fe6a01e2200380a416a616fd7bfc7"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0030\\CPU_policy_receipt.json",
+      "sha256": "274c1a2e0be787c753f94188eda3e50a4224bdde767160c007933020556580ba"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0031\\CPU_policy_receipt.json",
+      "sha256": "153085012013456f41b1636ffb6f9bb131340f52133599817ac816528102708d"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0032\\CPU_policy_receipt.json",
+      "sha256": "63250563ec9c734b97fa1e30b392d418f308aab17a74e2973c2b06fd03eedf73"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0033\\CPU_policy_receipt.json",
+      "sha256": "dcbb13ed1296516f0138ee0a4f152ebe46c548fa3befca9c5e9cca7d99b7442d"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0034\\CPU_policy_receipt.json",
+      "sha256": "9db986bbf7e0c1e000cb801c159e932dfc21d344f4c9080d2286787919fd890f"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0035\\CPU_policy_receipt.json",
+      "sha256": "0828ec19cf8fc2805c7b116d04a8d458b39539599bb9349466fa42967836d302"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0072\\CPU_policy_receipt.json",
+      "sha256": "9247474c03621dc1917567a985f8d4542224a2462f202155dbd1712b8d2d37a2"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0077\\CPU_policy_receipt.json",
+      "sha256": "c936a4e162faa441120776ce1d3bc4ab1c14082a8f5db97b936daff2719f4099"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0078\\CPU_policy_receipt.json",
+      "sha256": "cc31e38f7f7814e8e0768e9b3a0ae101cb75c9d36e22dffa6ac709b3b6d5ed5c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0082\\CPU_policy_receipt.json",
+      "sha256": "8cfd044449b0fd03e966bdd6bb1c97654b98be999169c59e7f1a258d56c17af6"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0085\\CPU_policy_receipt.json",
+      "sha256": "dd6b02826305a6e3113cae650ec41224ef533ad682e97730c3d746514272294a"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\three_unit_v3_0001\\unit_0000\\CPU_policy_receipt.json",
+      "sha256": "d133c93d3d0397ca0033165d170fe4046a2538ac773f24421d74ab4fafd8ccf3"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0015\\CPU_policy_receipt.json",
+      "sha256": "fdbdb5e9adf5c692d55ba890a8b13c844e00f312892949ea4a5962fa590c993c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0040\\CPU_policy_receipt.json",
+      "sha256": "33c509143627cd89133fdfa9067802259f8157e3a1be1f3134f46a414b85db38"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0089\\CPU_policy_receipt.json",
+      "sha256": "7199cb6f53df9a0a73f4447ea2e362603ad0d583db137dc774f9a61e55fcea79"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0021\\CPU_policy_receipt.json",
+      "sha256": "1989e8e397b722b717012ef85f44936569c6b219cc4ec46cb0eba27d536bef63"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0009\\CPU_policy_receipt.json",
+      "sha256": "e143a59eefa7fb23988c1f70e9400bec51e63cd4a33935427163f17d990b7eae"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\three_unit_v3_0001\\unit_0002\\CPU_policy_receipt.json",
+      "sha256": "e3dc3ff6667fc8b5bbbb3ab79eb39b13176e0f2360b5ee7c0a25329ecfb453c9"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0006\\CPU_policy_receipt.json",
+      "sha256": "d4ee7954405358579d839aa748ecf14ae8c0b4c6887f19ed887fc092b3649666"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0024\\CPU_policy_receipt.json",
+      "sha256": "182768656a86bfe986b7ecc9b2f94d42bd07dadf800ce671bd68c4656f05f1ba"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0019\\CPU_policy_receipt.json",
+      "sha256": "a548a2f6997488e5b9cc6a51a7e46c331ecdf90aeac73d679fc7f54e63183cfc"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0014\\CPU_policy_receipt.json",
+      "sha256": "0f7e64a736df876962e8e83cb400dcce3472bcf44a98645f53092c84d67ab088"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0057\\CPU_policy_receipt.json",
+      "sha256": "d418d901f477a2fd929a963719e576a86079c1b05064e148d8b93a6a3901e5b7"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0045\\CPU_policy_receipt.json",
+      "sha256": "592231b8c04cb4a72cb68ca403fc24fa66dfb34b95430b39518e78576b57e548"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0010\\CPU_policy_receipt.json",
+      "sha256": "2d8a2cba20ec82ee6845e9500d0281aaa2f26a29bc355bf65a743968556c0389"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\three_unit_v3_0001\\unit_0001\\CPU_policy_receipt.json",
+      "sha256": "882b945c0a7550c211dc8a0cf612fbb6f17986dfeeb6a85ec2ee70aa08449fb3"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0017\\CPU_policy_receipt.json",
+      "sha256": "c8561450d0b17029097f01d5fef4831418c80b3219c242acc1f9ebb26933223c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0026\\CPU_policy_receipt.json",
+      "sha256": "b1662144c5ef8aaa22afe87bb0c0704dbdf8c165f573d2f6902d1136a1128cbe"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0018\\CPU_policy_receipt.json",
+      "sha256": "f6ed227f4d6dcaee741508a312b029d4b1012b182161d801d1cf9905f2c4b87e"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\next_batch_0004_0013_v1\\units\\unit_0007\\CPU_policy_receipt.json",
+      "sha256": "a3ede813c7561913d9f16b025115703d55bfab0d5eaff81982d58fe136b5b41c"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0050\\CPU_policy_receipt.json",
+      "sha256": "1a532f4037812093622d32670c241fcb291f8a11c2fada89b278df96bce14e15"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0043\\CPU_policy_receipt.json",
+      "sha256": "93f2ce80394408e0eedf019dea2263df8868f0814d1167acde7088db4cd744d7"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0022\\CPU_policy_receipt.json",
+      "sha256": "eb678491d94f07cde6daa9530ef04e11d660037bd5fcace00b8a45f35be0c416"
+    },
+    {
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\cpu_corpus_v2\\compute\\attempt_0000\\units\\unit_0080\\CPU_policy_receipt.json",
+      "sha256": "fe05a85e96c1422b0d830a441c8d80fe742f6c808244e329946f421bc0769ee5"
+    }
+  ],
+  "date_processor": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\routes\\execute_date_route_v1.py",
+    "sha256": "bae019fe1c8023cf1fc1bdf33e79fdd0203a66e42e1cf7c8fcaee181def4735e"
+  },
+  "event_handoff": {
+    "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\pair_relations_direct_20261101\\event_current_frontier_0001\\frozen90_0001\\generation_001\\handoff.json",
+    "sha256": "805458ca81fad8960c5bec7b6fc1a043fa21f4300e50dd256f073b6e6a36ceb7"
+  },
+  "frontier": {
+    "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\downstream_frontiers\\frontier_0002\\receipt.json",
+    "sha256": "4682450fa7a4673e93376d35bb3ec8f9fff86fa89be1194d4e4f0d21ec3360b1"
+  },
+  "route_validator": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\routes\\route_completion.py",
+    "sha256": "bd745154afc17c96ab7a30572e18fce9d783c70be5193f5c72f13d48091a8eaa"
+  },
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

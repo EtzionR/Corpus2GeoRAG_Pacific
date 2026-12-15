@@ -1,0 +1,43 @@
+{
+  "cpu_engine": "organized",
+  "data_version": "daniel_partof_20261107_rules_v1",
+  "directions": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0004\\native_catalog-1\\mapping\\RELATION_DIRECTION_LOOKUP_v2.1.2.csv",
+    "sha256": "e3322ee1e9ebf7753089b2dbdc1ec85c02dbd12cb2c7a65690051b4f9c262293"
+  },
+  "event_config": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\corrected_downstream_0003\\event_config.json",
+    "sha256": "347ee88315d41c8f5ccb96ad97235d604e0ef5d444b952223bb4b311106dd0a5"
+  },
+  "geometry_resources": {
+    "path": "D:\\Projects\\GeoAI-production-rules-20261106\\support\\legacy\\config\\geometry_resources.json",
+    "sha256": "f70862c5500ed4652ecb2b4dd2a55016869eb49e94260528419e195c2e467bde"
+  },
+  "mapping": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0004\\native_catalog-1\\mapping\\RELATION_MAPPING_TABLE_v2.1.2.csv",
+    "sha256": "da502678c0f4ca79464473eceaed1067cb8c36c3d3c722bcc8562621615f2a14"
+  },
+  "parent_batch_no": null,
+  "policy_hashes": {
+    "Event_source_policy": "bb3124482d1f75c427c1c2fa55383e46a21e2a30ce06f3aae586c1dec3aa6391",
+    "matching": "bbf3329f1a560946b6f82cf48c964d3b5fcce6211bbc291f0391a1f8117e6ac5"
+  },
+  "received_input": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\partof_comparison100\\input_full521.json",
+    "sha256": "02652f5bfdd9459fa19dfc37cc2971c0eadda8d0c97c4245b665bc0b61279bcc"
+  },
+  "reference_only": false,
+  "request_id": "daniel-partof-rules-20261107-v1",
+  "review_fixture": false,
+  "route_registry": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\corrected_downstream_0003\\native_registry-1\\registry.json",
+    "sha256": "9841e6a9a1d78dde5dda47e7973d2bcb7e2477cd37cc53b4f94afaf3f6d283e9"
+  },
+  "run_id": "partof521_rules_20261107_v1",
+  "schema": "geoai-organized-run-v1",
+  "components_only": true,
+  "context_config": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\corrected_downstream_0003\\event_config.json",
+    "sha256": "347ee88315d41c8f5ccb96ad97235d604e0ef5d444b952223bb4b311106dd0a5"
+  }
+}

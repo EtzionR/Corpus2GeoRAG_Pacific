@@ -1,0 +1,161 @@
+{
+  "output_roots": {
+    "consumer": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\consumer",
+    "counts": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\counts",
+    "eligibility": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\eligibility",
+    "event": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\event",
+    "geometry": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\geometry",
+    "ordinary": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs\\ordinary"
+  },
+  "pipeline_version": "sidecopy-20261102-unverified",
+  "stages": {
+    "consumer": {
+      "arguments": {
+        "count_preparation": {
+          "ref": "receipts.counts"
+        },
+        "event_handoff": {
+          "ref": "receipts.event"
+        },
+        "geo_handoff": {
+          "ref": "receipts.geometry"
+        },
+        "ordinary_handoff": {
+          "ref": "receipts.ordinary"
+        },
+        "output_dir": {
+          "ref": "outputs.consumer"
+        }
+      },
+      "dependency_sha256": {
+        "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\exception_codec.py": "7780254bf912d20ff18ac0c34a0cb38dd9e846ddcc3ce72ab05e1428eea150b6",
+        "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\exception_io_v2.py": "57bd4ffb3f02834e0e6ed81f3565772fa77f9ae05132e0d66bc70a1f6a84f5a2",
+        "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\materialize_components_v2.py": "a58cf30136b52d14490ee8cfeeb5e4ef7dfa51e4deeb9d4929dca757baf85c8a"
+      },
+      "function": "materialize_frozen_consumer",
+      "private_exception_handoff": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\publisher_direct_20261101\\private_exception_v2_0001\\HANDOFF.json",
+        "sha256": "6cb02e14d650a267c45908857cbe78610895d8679f00b3f378490b9b7d1f96ca"
+      },
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\automatic_consumer_v2.py",
+        "sha256": "c483893d91f1c6d863e88b4461e06b8d07d3fc7fb964a8ed0ea3808730c23190"
+      },
+      "receipt_name": "VERIFIED_HANDOFF.json",
+      "success_statuses": [
+        "PASS_FROZEN_FULL_ORDINARY_EVENT_ACTIVE_GEO_CONSUMER"
+      ]
+    },
+    "counts": {
+      "arguments": {
+        "frontier_receipt": {
+          "ref": "frontier"
+        },
+        "output_dir": {
+          "ref": "outputs.counts"
+        }
+      },
+      "function": "prepare_consumer_inputs",
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\prepare_consumer_inputs.py",
+        "sha256": "f27992ebec77adcba60205d6074441708633b29bfcf173cdabf77e87ed5e2d1b"
+      },
+      "receipt_name": "receipt.json",
+      "success_statuses": [
+        "FROZEN_CPU_CONSUMER_COUNT_INPUTS_VERIFIED_PENDING_STAGES"
+      ]
+    },
+    "eligibility": {
+      "arguments": {
+        "consumer_handoff": {
+          "ref": "receipts.consumer"
+        },
+        "event_handoff": {
+          "ref": "receipts.event"
+        },
+        "frontier_descriptor": {
+          "ref": "frontier"
+        },
+        "output_dir": {
+          "ref": "outputs.eligibility"
+        }
+      },
+      "function": "prepare_eligibility",
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\routes\\prepare_frontier_eligibility_v2.py",
+        "sha256": "5a27052035a3056bbcec7d264213c205a6db0afc720948b3aeace6931f2c622c"
+      },
+      "receipt_name": "HANDOFF.json",
+      "success_statuses": [
+        "VERIFIED_GENERIC_FULL_FRONTIER_ELIGIBILITY"
+      ]
+    },
+    "event": {
+      "arguments": {
+        "count_preparation_descriptor": {
+          "ref": "receipts.counts"
+        },
+        "frontier_descriptor": {
+          "ref": "frontier"
+        },
+        "output_dir": {
+          "ref": "outputs.event"
+        }
+      },
+      "function": "prepare_event",
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\orchestration\\prepare_current_event_frontier.py",
+        "sha256": "24c1a8535fa435505937417025471affc0c47ad0d30005001a9d4a4800e1bd80"
+      },
+      "receipt_name": "HANDOFF.json",
+      "success_statuses": [
+        "VERIFIED_GENERIC_CURRENT_EVENT_FRONTIER"
+      ]
+    },
+    "geometry": {
+      "arguments": {
+        "count_preparation_descriptor": {
+          "ref": "receipts.counts"
+        },
+        "frontier_descriptor": {
+          "ref": "frontier"
+        },
+        "output_dir": {
+          "ref": "outputs.geometry"
+        }
+      },
+      "function": "prepare_geometry",
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\geometry\\automatic_geometry_v2.py",
+        "sha256": "70817652613732abacd87ea2de69c316df03b910d70caa22a6afeca91b2fd633"
+      },
+      "receipt_name": "PUBLISHER_HANDOFF.json",
+      "success_statuses": [
+        "VERIFIED_FROZEN_ORDINARY_GEO_ACTIVE_HANDOFF"
+      ]
+    },
+    "ordinary": {
+      "arguments": {
+        "event_handoff_descriptor": {
+          "ref": "receipts.event"
+        },
+        "frontier_descriptor": {
+          "ref": "frontier"
+        },
+        "output_dir": {
+          "ref": "outputs.ordinary"
+        }
+      },
+      "function": "produce_ordinary_relations",
+      "producer": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\relations\\ordinary_relations.py",
+        "sha256": "10ecd0e8af540086e43ecf64dc6a251be7abae65c769fd95adcb18c2fca2381c"
+      },
+      "receipt_name": "HANDOFF.json",
+      "success_statuses": [
+        "PASS_IMMUTABLE_FRONTIER_ORDINARY_RELATIONS_RECEIPT"
+      ]
+    }
+  },
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

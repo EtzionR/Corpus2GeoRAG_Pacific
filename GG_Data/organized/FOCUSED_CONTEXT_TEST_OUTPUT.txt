@@ -1,0 +1,6 @@
+........................                                                 [100%]
+24 passed in 7.62s
+Exception ignored in: <function Console.__del__ at 0x000002D7133A3240>
+Traceback (most recent call last):
+  File "C:\Users\User\anaconda3\Lib\site-packages\pyreadline3\console\console.py", line 254, in __del__
+OSError: [WinError -1073741816] Windows Error 0xc0000008

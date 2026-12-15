@@ -1,0 +1,248 @@
+{
+  "data_version": "frozen-contract-v1",
+  "batch_no": 0,
+  "frontier_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "metadata": {
+    "schema_version": "fixture-v1",
+    "relation_map_version": "map-v1",
+    "release_status": "TEST",
+    "scope": "tiny frozen fixture"
+  },
+  "tables": {
+    "entities": [
+      {
+        "entity_id": "Q1",
+        "type": "LOC",
+        "name": "Alpha",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q1",
+        "type": "ORG",
+        "name": "Alpha organization",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q2",
+        "type": "PER",
+        "name": "Beta",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q3",
+        "type": "event",
+        "name": "Event",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q4",
+        "type": "DATE",
+        "name": "Date evidence",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q5",
+        "type": "LOC",
+        "name": "Outside",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q6",
+        "type": "LOC",
+        "name": "Unknown",
+        "aliases": []
+      }
+    ],
+    "mentions": [
+      {
+        "mention_id": "saved-id",
+        "raw": {
+          "word": "Alpha",
+          "Text": "Alpha visited Beta.",
+          "start": 0,
+          "end": 5
+        },
+        "decision_status": "ACCEPTED",
+        "processing_revision_id": 456,
+        "extraction_revision_id": null
+      }
+    ],
+    "wiki_pages": [
+      {
+        "wiki_site": "enwiki",
+        "wiki_page_id": 123,
+        "processing_revision_id": 456,
+        "extraction_revision_id": null
+      }
+    ],
+    "events": [
+      {
+        "event_id": "Q3",
+        "start_date": [
+          {
+            "time": "+1890-00-00T00:00:00Z",
+            "precision": 9,
+            "calendarmodel": "gregorian"
+          }
+        ],
+        "end_date": [],
+        "point_date": []
+      }
+    ],
+    "relations": [
+      {
+        "observation_id": "native-one",
+        "subject_entity_id": "Q3",
+        "object_entity_id": "Q2",
+        "level2_relation": "R1",
+        "level1_relation": "FAMILY",
+        "level2_label": "participant",
+        "selected_source": "wikidata",
+        "selected_source_predicate": "P1",
+        "relation_map_version": "map-v1",
+        "count": 1,
+        "time_from": "+1890-00-00T00:00:00Z",
+        "time_to": null,
+        "time_point": null
+      }
+    ],
+    "geography": [
+      {
+        "place_id": "Q1",
+        "geometry_ref": null,
+        "mask_result": "INCLUDE"
+      },
+      {
+        "place_id": "Q5",
+        "geometry_ref": null,
+        "mask_result": "EXCLUDE"
+      },
+      {
+        "place_id": "Q6",
+        "geometry_ref": null,
+        "mask_result": "UNKNOWN"
+      }
+    ]
+  },
+  "mapping": [
+    {
+      "source": "wikidata",
+      "source_predicate": "P1",
+      "level2_relation_id": "R1",
+      "level2_relation_label": "participant",
+      "level1_family": "FAMILY",
+      "direction_to_level2": "FORWARD",
+      "relation_map_version": "map-v1"
+    }
+  ],
+  "directions": [
+    {
+      "input_relation_id": "R1",
+      "endpoint_action": "SWAP_SOURCE_TARGET",
+      "output_reverse_relation_id": "R1_REVERSE",
+      "output_reverse_relation_label": "participant of",
+      "direction_pair_id": "pair1",
+      "relation_map_version": "map-v1"
+    }
+  ],
+  "active_views": [
+    {
+      "id": "co-a",
+      "source": "Q1::ORG",
+      "target": "Q2::PER",
+      "kind": "CO_MENTIONED",
+      "shared_page_count": 1,
+      "directional_strength": 0.5
+    },
+    {
+      "id": "co-b",
+      "source": "Q2::PER",
+      "target": "Q1::ORG",
+      "kind": "CO_MENTIONED",
+      "shared_page_count": 1,
+      "directional_strength": 1.0
+    }
+  ],
+  "active_LOC": [
+    "Q1"
+  ],
+  "event_observation_ids": [
+    "native-one"
+  ],
+  "citations_by_node": {},
+  "special_cases": null,
+  "schema_version": "geoai-six-table-v1",
+  "parent_batch_no": null,
+  "consumer_projection": {
+    "entities": [
+      {
+        "entity_id": "Q1",
+        "type": "LOC",
+        "name": "Alpha",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q1",
+        "type": "ORG",
+        "name": "Alpha organization",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q2",
+        "type": "PER",
+        "name": "Beta",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q3",
+        "type": "event",
+        "name": "Event",
+        "aliases": []
+      },
+      {
+        "entity_id": "Q4",
+        "type": "DATE",
+        "name": "Date evidence",
+        "aliases": []
+      }
+    ],
+    "events": [
+      {
+        "event_id": "Q3",
+        "start_date": [
+          {
+            "time": "+1890-00-00T00:00:00Z",
+            "precision": 9,
+            "calendarmodel": "gregorian"
+          }
+        ],
+        "end_date": [],
+        "point_date": []
+      }
+    ],
+    "relations": [
+      {
+        "observation_id": "native-one",
+        "subject_entity_id": "Q3",
+        "object_entity_id": "Q2",
+        "level2_relation": "R1",
+        "level1_relation": "FAMILY",
+        "level2_label": "participant",
+        "selected_source": "wikidata",
+        "selected_source_predicate": "P1",
+        "relation_map_version": "map-v1",
+        "count": 1,
+        "time_from": "+1890-00-00T00:00:00Z",
+        "time_to": null,
+        "time_point": null
+      }
+    ],
+    "geography": [
+      {
+        "place_id": "Q1",
+        "geometry_ref": null,
+        "mask_result": "INCLUDE"
+      }
+    ]
+  }
+}

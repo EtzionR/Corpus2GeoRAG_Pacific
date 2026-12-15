@@ -1,0 +1,151 @@
+{
+  "schema": "geoai-output-goldens-v1",
+  "kind": "SYNTHETIC_CONTRACT_FIXTURES",
+  "sources": [
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\active_loc_projection.py",
+      "source_sha256": "a3cc911d6f98d10574d67a4b8aee9683c99401edaf52992d4cc9023e44fd5cf8",
+      "original": {
+        "source": "D:\\Projects\\GeoAI-incremental-dev-20261101\\publisher_direct_20261101\\active_loc_0001\\active_loc_projection.py",
+        "destination": "pipeline/stages/export/active_loc_projection.py",
+        "source_sha256": "e3f06bbf2798fd17eca7309a9a8d91b2929f1b164ae3a7d44f448e94fec2e0d7",
+        "copy_sha256": "a3cc911d6f98d10574d67a4b8aee9683c99401edaf52992d4cc9023e44fd5cf8",
+        "changes": {}
+      },
+      "functions": [
+        "active_views"
+      ],
+      "copy": "support/active_scope.py",
+      "copy_sha256": "e1a8af9cb0990e8fea212d17cea46aba23269f9d886ac5ca34bb8e2cc3825909"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\main\\GG_Data\\pipeline\\graph_export.py",
+      "source_sha256": "78fec773ca460913f9b7f77700d81cf9ee1470f20f388a7a1f5446fd554d385b",
+      "original": {
+        "source": "D:\\Projects\\GeoAI\\GG_Data\\pipeline\\graph_export.py",
+        "destination": "pipeline/shared/main/GG_Data/pipeline/graph_export.py",
+        "source_sha256": "1c5ccffccaae6adbb9f47ddaa344efd5dfffa0c668068c170dc44b90edad6cbc",
+        "copy_sha256": "78fec773ca460913f9b7f77700d81cf9ee1470f20f388a7a1f5446fd554d385b",
+        "changes": {
+          "qualified local import": 3
+        }
+      },
+      "functions": [
+        "event_date_attributes",
+        "build_graph"
+      ],
+      "copy": "support/graph_projection.py",
+      "copy_sha256": "f7037d3f2c18b95f784fd29c9aa17fed6b323dafa101086b8590cc5526c8cb5f",
+      "revisions": [
+        {
+          "previous_copy_sha256": "95ac893579499ad3a6505e6480ca8f55bcb5b1d0f2b0c897090b2fdc5c86cda7",
+          "date": "2026-11-06",
+          "reason": "Approved final DATE-only graph exclusion; intermediate DATE identity and native assertions retained until final type resolution.",
+          "evidence": {
+            "regression": "tests/test_final_types.py",
+            "golden_fixture_unchanged": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\main\\GG_Data\\pipeline\\graph_contract.py",
+      "source_sha256": "11f925634d55b9f0ff2baaafed4d7564aebeed66731fedae6d5e074012a5d688",
+      "original": {
+        "source": "D:\\Projects\\GeoAI\\GG_Data\\pipeline\\graph_contract.py",
+        "destination": "pipeline/shared/main/GG_Data/pipeline/graph_contract.py",
+        "source_sha256": "aacdef6fb1884cab2e7c62246b46e06a4d7cc4090c87b2d501f662e287e088bc",
+        "copy_sha256": "11f925634d55b9f0ff2baaafed4d7564aebeed66731fedae6d5e074012a5d688",
+        "changes": {
+          "qualified local import": 1
+        }
+      },
+      "functions": [
+        "graph_node_id",
+        "endpoint_index"
+      ],
+      "copy": "support/graph_contract.py",
+      "copy_sha256": "4cc57c3033ccb6bbc3f674223657c8b694a6df6aca19a584d4c3a5401b7f14ad"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\main\\GG_Data\\pipeline\\relations.py",
+      "source_sha256": "59543ee461e7618f89881cb9e19e46334f88499a209fd772f11c49494aea2a6e",
+      "original": {
+        "source": "D:\\Projects\\GeoAI\\GG_Data\\pipeline\\relations.py",
+        "destination": "pipeline/shared/main/GG_Data/pipeline/relations.py",
+        "source_sha256": "3fc60f352ebc2bd34f9d50235b3810114422b6504c34ed736fded8938a7106db",
+        "copy_sha256": "59543ee461e7618f89881cb9e19e46334f88499a209fd772f11c49494aea2a6e",
+        "changes": {
+          "qualified local import": 4,
+          "qualified package import": 1,
+          "local source/config path": 1
+        }
+      },
+      "functions": [
+        "SourceException",
+        "date_parts"
+      ],
+      "copy": "support/native_dates.py",
+      "copy_sha256": "741d1cf1b32918c0eecd3ae1feff999948a841047276e773d14958f765860086"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\citation_export.py",
+      "source_sha256": "6275e73d0f9183d19d8f8dcbd4617e4d9c695d4ce0627cb8735f607f79baba40",
+      "original": {
+        "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\citation_export_v1\\citation_export.py",
+        "destination": "pipeline/stages/export/citation_export.py",
+        "source_sha256": "948d9941f9abe179a2b408c88b1d08e67a0fa5d0325b7a4cf12b2597e9ddc1be",
+        "copy_sha256": "6275e73d0f9183d19d8f8dcbd4617e4d9c695d4ce0627cb8735f607f79baba40",
+        "changes": {
+          "local source/config path": 1
+        }
+      },
+      "functions": [
+        "digest",
+        "source_for",
+        "deduplicate",
+        "attach_sources"
+      ],
+      "copy": "support/citations.py",
+      "copy_sha256": "40fdb3ca297f3254faed00950c12c827d9bfa982105e02fb4da6dd32a34bc948",
+      "revisions": [
+        {
+          "previous_copy_sha256": "d66f011ac638d217dc3a812e86e099aa3133d465884f00d08e63480e2562a40c",
+          "date": "2026-11-06",
+          "reason": "Preserved pre-existing context citation correction from corrected source snapshot; no change in this task.",
+          "evidence": {
+            "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\support\\citations.py",
+            "sha256": "40fdb3ca297f3254faed00950c12c827d9bfa982105e02fb4da6dd32a34bc948"
+          }
+        }
+      ]
+    }
+  ],
+  "full_pipeline_baseline_verified": false,
+  "blockers": [
+    "P05 shared manifest and model schema not yet supplied",
+    "G1-G8 integrated producer fixtures belong to I/B/C"
+  ],
+  "fixtures": [
+    {
+      "path": "consumer.json",
+      "expected": "consumer_expected.json",
+      "coverage": [
+        "typed LOC/ORG same QID",
+        "model-only DATE",
+        "native Event dates",
+        "base assertion/reverse views",
+        "OUTSIDE/UNKNOWN retained outside active graph"
+      ],
+      "source_sha256": "ae0c25914e23b13685ba1c037d144bf8bb99e762c3e3ac7f0a40fdd52ac31852",
+      "expected_sha256": "eadc9b4bdf6c7e586a2f645367d525ae26e50ffb7ba80709a48595c714595bd6"
+    }
+  ],
+  "reference_merge": {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\export\\materialize_components_v2.py",
+    "source_sha256": "a58cf30136b52d14490ee8cfeeb5e4ef7dfa51e4deeb9d4929dca757baf85c8a",
+    "block_sha256": "6cf3ee6d2e03a0a220f5ea919f84ec7febf7b100480d7b23f334cd49fa649beb",
+    "start_line": 147,
+    "end_line": 160
+  }
+}

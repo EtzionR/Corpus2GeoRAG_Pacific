@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "schema_version": "fixture-v1",
+    "relation_map_version": "map-v1",
+    "release_status": "TEST",
+    "scope": "tiny frozen fixture"
+  },
+  "relation_catalog": {
+    "R1": {
+      "id": "R1",
+      "labels": [
+        "participant"
+      ],
+      "level1_families": [
+        "FAMILY"
+      ],
+      "source_predicates": [
+        {
+          "source": "wikidata",
+          "predicate": "P1",
+          "direction": "FORWARD"
+        }
+      ]
+    },
+    "R1_REVERSE": {
+      "id": "R1_REVERSE",
+      "labels": [
+        "participant of"
+      ],
+      "level1_families": [
+        "FAMILY"
+      ],
+      "source_predicates": []
+    }
+  },
+  "nodes": [
+    {
+      "id": "Q1::LOC",
+      "wikidata_id": "Q1",
+      "name": "Alpha",
+      "type": "location",
+      "aliases": []
+    },
+    {
+      "id": "Q1::ORG",
+      "wikidata_id": "Q1",
+      "name": "Alpha organization",
+      "type": "org",
+      "aliases": []
+    },
+    {
+      "id": "Q2::PER",
+      "wikidata_id": "Q2",
+      "name": "Beta",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "id": "Q3::event",
+      "wikidata_id": "Q3",
+      "name": "Event",
+      "type": "event",
+      "aliases": [],
+      "attributes": {
+        "start_date": "+1890-00-00T00:00:00Z"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "co-a",
+      "source": "Q1::ORG",
+      "target": "Q2::PER",
+      "type": "CO_MENTIONED",
+      "count": 1,
+      "strength": 0.5
+    },
+    {
+      "id": "co-b",
+      "source": "Q2::PER",
+      "target": "Q1::ORG",
+      "type": "CO_MENTIONED",
+      "count": 1,
+      "strength": 1.0,
+      "source_edge_id": "co-a"
+    },
+    {
+      "id": "native-one",
+      "source": "Q3",
+      "target": "Q2",
+      "type": "R1",
+      "relation_family": "FAMILY",
+      "count": 1,
+      "start_date": "+1890-00-00T00:00:00Z",
+      "end_date": null,
+      "point_date": null
+    },
+    {
+      "id": "native-one::REVERSE",
+      "source": "Q2",
+      "target": "Q3",
+      "type": "R1_REVERSE",
+      "relation_family": "FAMILY",
+      "count": 1,
+      "start_date": "+1890-00-00T00:00:00Z",
+      "end_date": null,
+      "point_date": null,
+      "relation_label": "participant of",
+      "direction_pair_id": "pair1",
+      "base_level2_relation_id": "R1",
+      "derived": true,
+      "derived_direction": "REVERSE",
+      "source_edge_id": "native-one"
+    }
+  ]
+}

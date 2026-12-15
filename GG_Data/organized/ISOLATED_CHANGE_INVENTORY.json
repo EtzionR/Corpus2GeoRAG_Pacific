@@ -1,0 +1,38 @@
+{
+  "original_files_verified": 303,
+  "original_files_changed": [],
+  "isolated_changed_copied_files": [
+    "complete_special_cases.py",
+    "special_case_date.py",
+    "support\\legacy\\pipeline\\shared\\main\\GG_Data\\mapping\\build_relation_mapping_v2_1.py",
+    "support\\legacy\\pipeline\\shared\\main\\GG_Data\\pipeline\\relations.py",
+    "support\\legacy\\pipeline\\stages\\export\\automatic_consumer_v2.py",
+    "support\\legacy\\pipeline\\stages\\export\\materialize_components_v2.py",
+    "support\\legacy\\pipeline\\stages\\relations\\current_event_refresh.py",
+    "support\\legacy\\pipeline\\stages\\relations\\ordinary_relations.py",
+    "support\\legacy\\pipeline\\stages\\relations\\registry_completion.py",
+    "tests\\test_special_case_date.py"
+  ],
+  "current_changed_file_sha256": {
+    "complete_special_cases.py": "f7c782aaab516abda2189af63a57cfa2aa4127b302ee9de4c535e032637294ba",
+    "special_case_date.py": "64edbd76e2bfc8264e047570c95159facc7d0bad937b7e0087aad5532abecf94",
+    "support\\legacy\\pipeline\\shared\\main\\GG_Data\\mapping\\build_relation_mapping_v2_1.py": "8f46c06f7b692f3fe7de37e32931f2af56f24daa497f0c886389c10431a30218",
+    "support\\legacy\\pipeline\\shared\\main\\GG_Data\\pipeline\\relations.py": "bbfbaa96b1c832979fcbe7a8b51f5b3a16c2477dddac1a692f31d090bdbb1a7a",
+    "support\\legacy\\pipeline\\stages\\export\\automatic_consumer_v2.py": "ff49bb108ae958734b1b5959c611932044cf5bb372c60f203edb3cbb6831ede8",
+    "support\\legacy\\pipeline\\stages\\export\\materialize_components_v2.py": "e72e60fc52b3694ab1c275660c2f46e74c974b0218683aec12beb62ac5efbcda",
+    "support\\legacy\\pipeline\\stages\\relations\\current_event_refresh.py": "61555eb32894c80006815eeeb417b67a4ad23cc07f49052dc6e9f9628803396e",
+    "support\\legacy\\pipeline\\stages\\relations\\ordinary_relations.py": "f8a6950231383067311b9f0a8c4467ac1c9671f5f1a7831187ade1990798f1f2",
+    "support\\legacy\\pipeline\\stages\\relations\\registry_completion.py": "41ff172f46a1b6e800782e45abaa02b8cb5018e46e736ad8e39a9e2997036f0d",
+    "tests\\test_special_case_date.py": "87878e725233ec9070b128795236f92e946dc9d7538fae44cf942910340925bc"
+  },
+  "added_code_files": [
+    "complete_reduced_sources.py",
+    "replay_reduced_downstream.py",
+    "support\\default_edges.py",
+    "support\\native_catalog.py",
+    "support\\producer_identity.py"
+  ],
+  "tests": "36 passed",
+  "full_corpus_frozen": true,
+  "project_selector_changed": false
+}

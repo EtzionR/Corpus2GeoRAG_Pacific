@@ -1,0 +1,22 @@
+{
+  "state": "UNVERIFIED_SIDE_COPY",
+  "cpu_driver": {
+    "module": "pipeline.stages.orchestration.run_cpu_continuation_storage_v2",
+    "original": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\run_cpu_continuation_storage_v2.py"
+  },
+  "downstream_driver": {
+    "module": "pipeline.stages.orchestration.run_downstream_chain",
+    "original": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\cpu_trigram_full_5747_0001\\run_downstream_chain.py"
+  },
+  "catchup_driver": {
+    "module": "pipeline.stages.orchestration.run_automatic_catchup"
+  },
+  "recipe": "config/downstream_recipe.json",
+  "matching_policy": "config/matching_policy.json",
+  "routes": "frontier_route_checks_v2; route_completion_v2",
+  "consumer": "private_exception_v2_0001/automatic_consumer_v2.py, as selected by captured downstream recipe",
+  "geometry": "automatic_geometry_v2.py",
+  "citation_and_inline_geometry": "Included adapters; not silently added to the existing six-stage recipe.",
+  "publication": "Existing delivery code copied, never invoked by this task.",
+  "frozen_source_recipe_sha256": "37e25c1977ebc4f372b31b52c07fbaf3a48017645ba97ed4a0c3f0b8faa05881"
+}

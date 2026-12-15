@@ -1,0 +1,15 @@
+{
+  "command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_journal_v3.py tests/test_journal_authority.py tests/test_journal_recovery_v3.py tests/test_track_integration.py tests/test_storage_projection.py tests/test_default_edge_index.py tests/test_journal_v3_bounds_extra.py tests/test_v3_review_r2.py tests/test_export_memory_lifetime.py",
+  "passed": 91,
+  "seconds": 44.63,
+  "exit_code": 0,
+  "red": "Lifetime regression failed on unchanged r2: both verification roots still alive at create_file entry.",
+  "study_tests": {
+    "command": "python -B -m pytest -q --tb=short -p no:cacheprovider test_volume_budget.py",
+    "passed": 4,
+    "seconds": 0.17,
+    "exit_code": 0
+  },
+  "known_environment_warning": "pyreadline3 Console destructor WinError 0xc0000008 after successful pytest exit 0.",
+  "full_model_written": false
+}

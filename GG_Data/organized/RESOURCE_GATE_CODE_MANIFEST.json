@@ -1,0 +1,144 @@
+{
+  "status": "FROZEN_FOR_INDEPENDENT_REVIEW_NO_REAL_DB_PERMISSION",
+  "created_utc": "2026-11-04T16:04:21.435241+00:00",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104",
+  "changed_inherited_product_files": [
+    "create_file.py",
+    "update_data_model.py"
+  ],
+  "new_caller": "two_volume_resume.py",
+  "preserved_predecessors": {
+    "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_two_volume_candidate_20261104": 367,
+    "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_r2_20261104": 361,
+    "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104": 334
+  },
+  "files": {
+    "update_data_model.py": {
+      "bytes": 54447,
+      "sha256": "4fd9b392183db956e681e87a9da2e359fb08314f674aac64e8bf0831ecf98de6"
+    },
+    "create_file.py": {
+      "bytes": 7641,
+      "sha256": "de24734d9fa20c0315c0300cbc3648fb0b6f3ec81270741bde282f7d54694296"
+    },
+    "integration.py": {
+      "bytes": 6032,
+      "sha256": "6a9c5e6f121d2664ebd6a67afdcdd5bf135f6aeccb4076b7e4641548658d3117"
+    },
+    "model_schema.sql": {
+      "bytes": 3306,
+      "sha256": "ac748d39b93c9b0656c68e8c837e7b3e8f596d61506fb8be8918ea2cb48fdbd4"
+    },
+    "model_schema_v3.sql": {
+      "bytes": 3914,
+      "sha256": "6daa21b3b9672515c2eb2c6468eedfed8f830520a3955810156d8cbbd4728156"
+    },
+    "support/journal_v3.py": {
+      "bytes": 9663,
+      "sha256": "6a8dfd27696420a6b3367f977f5ff90663c1ae259e6f137af455f1a10dc3d706"
+    },
+    "support/storage_json_v3.py": {
+      "bytes": 2888,
+      "sha256": "396c824072bf7e55eec9ec6bed6f7d1c0dc82e297993f262a269dccb29edef3c"
+    },
+    "two_volume_resume.py": {
+      "bytes": 12793,
+      "sha256": "b706a7624064034a2d95b5d8b3cfebcb516e2cb3caca13d4efe58d3997cf287a"
+    },
+    "tests/test_resource_sqlite_gzip.py": {
+      "bytes": 1513,
+      "sha256": "6d8e28b668ef89107f774364f5251d5171e71f00c676420a6b7f0964791c327c"
+    },
+    "tests/test_two_volume_caller.py": {
+      "bytes": 3416,
+      "sha256": "0ca5f1f1d787f4d88ba4770177b4173d560e1b742e892e59ff8b8dc2593c5590"
+    },
+    "RESOURCE_GATE_PLAN.md": {
+      "bytes": 2647,
+      "sha256": "ce6eb8473bca441f7d17da3237f7808a7bf5708a9a7533d7e06cc4e9e3dc23f5"
+    },
+    "RESOURCE_GATE_HANDOFF.md": {
+      "bytes": 9518,
+      "sha256": "a5b5be500e9442ea7d752f40acb8380c89b8d615b8da6e1f15cd0754c43b67f3"
+    },
+    "RESOURCE_GATE.patch": {
+      "bytes": 27141,
+      "sha256": "60b590aff7194c90b909cf6c067c9ab290d27653f370ef68114d41b15d66fe54"
+    },
+    "RESOURCE_GATE_TEST_RESULTS.json": {
+      "bytes": 1303,
+      "sha256": "833285dc26210d462cdf4e49cb82555c8ad5befdf7484d557e923458d62cb26e"
+    },
+    "REAL_PREFLIGHT_PLAN.json": {
+      "bytes": 2770,
+      "sha256": "3fb1da6c3144d92ca18c565b7bc63bc7099dc823303c46ba9a3f01e0b2dbf544"
+    },
+    "REAL_PREFLIGHT_REPORT.json": {
+      "bytes": 2058,
+      "sha256": "57569b69da68cab1709007597feebe62102da0bb69c1307ea627af53b26104b0"
+    },
+    "FINAL_RESOURCE_PREFLIGHT.json": {
+      "bytes": 1327,
+      "sha256": "b0d4d0c5e11006d6ccbd368fd1fe78be6c7bfc1bd43fd820bfdaa4ec8fa4427f"
+    },
+    "readonly_full_ram.py": {
+      "bytes": 8117,
+      "sha256": "2741933fb56b3aa63e8961afdf1e23b895d137047ee9ab9dc130219349bf01c9"
+    },
+    "sqlite_spill_probe.py": {
+      "bytes": 4332,
+      "sha256": "1df6b4ebfac688d4eea8a1d0f1ccaf7a03b3aca649ff91a6f971178e424c546e"
+    },
+    "heap_recovery_fixture.py": {
+      "bytes": 2838,
+      "sha256": "851dc008a6ed29571119f50b2aa05d5a7df477b20276087aff39882e6892e866"
+    },
+    "caller_fixture.py": {
+      "bytes": 2489,
+      "sha256": "63b4dc1042547106928926133aef7a1f49656829bb6b47a1a42172474d04cbb8"
+    },
+    "freeze_resource_gate.py": {
+      "bytes": 5015,
+      "sha256": "0411c6e7af3c6a98f7e08400d1e6b3abc22442670a8452b0a56e7de4f405ff1e"
+    },
+    "spill_evidence_0001/FILE/result.json": {
+      "bytes": 981,
+      "sha256": "cc34d986f3d8a72a5e912bcc57ea3490f8c2b8613f841059dfcb67ff88320c73"
+    },
+    "spill_evidence_0001/MEMORY/result.json": {
+      "bytes": 479,
+      "sha256": "a5a1eb8a1a54b9f4bb1542b4d3d398703a8d387806277fc48c5b0e98c7f07e43"
+    },
+    "heap_recovery_0001/result.json": {
+      "bytes": 1744,
+      "sha256": "815bec1ff6c8c4c956ea34cae66ea6a5b8bf791088fe523f94c8ffd6dfb03c43"
+    },
+    "caller_fixture_0001/result.json": {
+      "bytes": 7331,
+      "sha256": "1af95d133f9c2e279d8263e7163c23997ae2102fad6a4fd8d6c87b1b489e6e65"
+    },
+    "caller_fixture_0002/result.json": {
+      "bytes": 7438,
+      "sha256": "7920a710dc05531ccc16f18b718fc42388e0ed5d7edfe35f78dd4390df5b2041"
+    },
+    "full_ram_evidence_0001/result.json": {
+      "bytes": 2564,
+      "sha256": "e668ce0fffd6f88724de015a5bedac43cb264c823c23bd984dd573dd26fa3586"
+    },
+    "full_ram_evidence_0001/runtime_pins.json": {
+      "bytes": 3461,
+      "sha256": "3e55f55038df8bdb054f9d6eb9bce7da5ae20e4eba6fbe1b676b3d088e13c882"
+    },
+    "full_ram_evidence_0001/RAM_ADMISSION_BINDING.json": {
+      "bytes": 5901,
+      "sha256": "f161f2c0feefdc24fdf905538fadb32af9ba124cf39ec5ce146dc2527b22b741"
+    }
+  },
+  "frozen_old_runner_sha256": "4834eb8a56f2e3b4f42726d8a2f44782045197523af2810c94225f84e68820db",
+  "source_old_runner_sha256": "4834eb8a56f2e3b4f42726d8a2f44782045197523af2810c94225f84e68820db",
+  "synthetic_only_written": true,
+  "real_model_written": false,
+  "full_corpus_frozen": true,
+  "deleted_files": [],
+  "runtime_switched": false
+}

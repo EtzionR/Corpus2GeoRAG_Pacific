@@ -1,0 +1,41 @@
+{
+  "data_version": "daniel_partof_20261103_native_completion_v1",
+  "parent_batch_no": null,
+  "model_root": "D:/Projects/GeoAI_reduced_model_gate_20261104",
+  "export_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104\\real_export_native_completion_v1",
+  "temp_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104\\real_temp_native_completion_v1",
+  "component_refs": {
+    "counts": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\counts.json",
+      "sha256": "3cf1142ccb95f6ca93f627cdcc7ba59aaf9923b4456c0eaf34cab8a58644f1f6"
+    },
+    "events": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\events.json",
+      "sha256": "50f81081f6c3007ebf6c927970acbeebcd32ead2178d4ff1d942463524016953"
+    },
+    "geography": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\geography.json",
+      "sha256": "7342de453bcfde7d8da2ab5951f9c63aa1037354688df0ed8312d0c22e4a8d09"
+    },
+    "relations": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\relations.json",
+      "sha256": "245c2f8ddfda553c25d14c9679b8c8e5500f7302b04d5f4546fcfe2df1119a09"
+    },
+    "source_units": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\source\\source_units.json",
+      "sha256": "5db6241a45a0d17970ecbec2687e1e438617e629c21b6676a8d99468e3337c72"
+    },
+    "special_cases": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_inputs-1\\special_cases.json",
+      "sha256": "370efe1f3888245c2916272159fdb26079b3dac392ba12b98a26488807a618c6"
+    }
+  },
+  "frontier_ref": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\model_frontier-1\\frontier.json",
+    "sha256": "aa74636d51eeff417ad0fc9c927976f4982b94eac35a79294b514271fb29c526"
+  },
+  "memory_preflight_ref": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104\\full_ram_evidence_0001\\RAM_ADMISSION_BINDING.json",
+    "sha256": "f161f2c0feefdc24fdf905538fadb32af9ba124cf39ec5ce146dc2527b22b741"
+  }
+}

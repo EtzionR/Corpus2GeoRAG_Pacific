@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\delivery\\verify_delivery.py",
+  "source_sha256": "2be0aef1bb763a068aa37221e8c2308a9a36339c3c1f25146f8e05476bdf76ff",
+  "data_files": [
+    "graph.json",
+    "model/cooccurrence_support.json.gz",
+    "model/events.json.gz",
+    "model/geography.json.gz",
+    "model/geometries.parquet",
+    "model/relations.json.gz"
+  ],
+  "runtime_files": [
+    "runtime/GG_Data/__init__.py",
+    "runtime/GG_Data/pipeline/__init__.py",
+    "runtime/GG_Data/pipeline/graph_contract.py",
+    "runtime/GG_Data/pipeline/graph_export.py",
+    "runtime/GG_Data/pipeline/poc.py",
+    "runtime/GG_Data/pipeline/relation_selection.py",
+    "runtime/GG_Data/pipeline/relations.py",
+    "runtime/geo_agent/__init__.py",
+    "runtime/geo_agent/graph_store.py",
+    "runtime/geo_agent/model_dates.py"
+  ],
+  "public_files": [
+    ".gitattributes",
+    "LICENSE",
+    "README.md",
+    "graph.json",
+    "model/cooccurrence_support.json.gz",
+    "model/events.json.gz",
+    "model/geography.json.gz",
+    "model/geometries.parquet",
+    "model/relations.json.gz",
+    "requirements.txt",
+    "runtime/GG_Data/__init__.py",
+    "runtime/GG_Data/pipeline/__init__.py",
+    "runtime/GG_Data/pipeline/graph_contract.py",
+    "runtime/GG_Data/pipeline/graph_export.py",
+    "runtime/GG_Data/pipeline/poc.py",
+    "runtime/GG_Data/pipeline/relation_selection.py",
+    "runtime/GG_Data/pipeline/relations.py",
+    "runtime/geo_agent/__init__.py",
+    "runtime/geo_agent/graph_store.py",
+    "runtime/geo_agent/model_dates.py",
+    "verify_delivery.py"
+  ],
+  "requires_additional_manifest": "delivery_manifest.json",
+  "actual_package_readback_verified": false,
+  "blocker": "I11 must retain the existing sanitizing projection, runtime and license, feature manifest, and run portable GraphStore readback. Local export is not a public delivery package."
+}

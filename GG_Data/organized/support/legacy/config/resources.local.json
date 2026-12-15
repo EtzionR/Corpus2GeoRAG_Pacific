@@ -1,0 +1,14 @@
+{
+  "roots": {
+    "incremental": "D:\\Projects\\GeoAI-incremental-dev-20261101",
+    "main": "D:\\Projects\\GeoAI",
+    "pilot": "D:\\Projects\\GeoAI-luke-pilot-20261028",
+    "task5": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5",
+    "plans": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task",
+    "cache": "C:\\Users\\User\\.cache",
+    "legacy_simplified": "D:\\Projects\\GeoAI-simplified-agent-20261030"
+  },
+  "copy_state": "UNVERIFIED_SIDE_COPY",
+  "output_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\runs",
+  "bulk_data_copied": false
+}

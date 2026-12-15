@@ -1,0 +1,79 @@
+{
+  "type": "Feature",
+  "properties": {
+    "version": "pacific-loc-mask-20261102-v1",
+    "entity_scope": "LOC_ONLY",
+    "boundary": "INCLUDE",
+    "missing_geometry": "UNKNOWN",
+    "owner_approved": true
+  },
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            95,
+            -55
+          ],
+          [
+            180,
+            -55
+          ],
+          [
+            180,
+            70
+          ],
+          [
+            95,
+            70
+          ],
+          [
+            95,
+            55
+          ],
+          [
+            65,
+            55
+          ],
+          [
+            65,
+            -15
+          ],
+          [
+            95,
+            -15
+          ],
+          [
+            95,
+            -55
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -180,
+            -55
+          ],
+          [
+            -130,
+            -55
+          ],
+          [
+            -130,
+            70
+          ],
+          [
+            -180,
+            70
+          ],
+          [
+            -180,
+            -55
+          ]
+        ]
+      ]
+    ]
+  }
+}

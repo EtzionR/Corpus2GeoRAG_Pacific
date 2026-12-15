@@ -1,0 +1,897 @@
+{
+  "policy_version": "geo-object-selection-v0.4.0",
+  "generated_at": "2026-10-13T06:57:09.721509+00:00",
+  "project_date_range": {
+    "start": "1941-12-07",
+    "end": "1945-09-02"
+  },
+  "selection_flow": [
+    "collect exact-QID objects from OpenHistoricalMap and OpenStreetMap",
+    "use the earliest related date in the project period, or the project start when no related date exists",
+    "use an undated exact-identity, type-compatible source object; reject a dated object that does not cover the selection date",
+    "query World Historical Gazetteer only when the exact-QID count is zero or greater than one",
+    "apply the place-type rule",
+    "when several candidates remain, select the first in the project period",
+    "use name and alias candidates only as unresolved evidence"
+  ],
+  "summary": {
+    "places": 5,
+    "accepted_auto": 4,
+    "release_ready": 4,
+    "whg_requests": 1,
+    "whg_queries": 3,
+    "whg_skipped": 2,
+    "unresolved": 1
+  },
+  "results": [
+    {
+      "qid": "Q34664",
+      "name": "Hiroshima",
+      "place_type": "city",
+      "selection_date": "1941-12-07",
+      "source_attempts": [
+        {
+          "source": "OpenHistoricalMap",
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "OpenStreetMap",
+          "access_method": "Nominatim name discovery followed by exact-QID filtering; public Overpass endpoints timed out",
+          "name_candidates": 3,
+          "exact_qid_candidates": 1,
+          "candidates": [
+            {
+              "object_type": "relation",
+              "object_id": 4097196,
+              "name": "広島市",
+              "start_date": null,
+              "end_date": null,
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            }
+          ],
+          "decision": "one exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "World Historical Gazetteer",
+          "status": "SKIPPED",
+          "decision": "Exactly one exact-QID object was found."
+        }
+      ],
+      "selected_source": "OpenStreetMap",
+      "selected_object_id": "R4097196",
+      "geometry": {
+        "shapely_type": "MultiPolygon",
+        "is_valid": true,
+        "is_empty": false,
+        "vertex_count": 8968,
+        "bounds": [
+          132.178545,
+          34.288802,
+          132.696098,
+          34.614767
+        ]
+      },
+      "review_status": "ACCEPTED_AUTO",
+      "release_ready": true,
+      "source_url": "https://www.openstreetmap.org/relation/4097196",
+      "decision_reason": "one exact-QID candidate passed the date and type rules"
+    },
+    {
+      "qid": "Q127091",
+      "name": "Pearl Harbor",
+      "place_type": "harbor",
+      "selection_date": "1941-12-07",
+      "source_attempts": [
+        {
+          "source": "OpenHistoricalMap",
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "OpenStreetMap",
+          "access_method": "Nominatim name discovery followed by exact-QID filtering; public Overpass endpoints timed out",
+          "name_candidates": 2,
+          "exact_qid_candidates": 1,
+          "candidates": [
+            {
+              "object_type": "relation",
+              "object_id": 7378187,
+              "name": "Pearl Harbor",
+              "start_date": null,
+              "end_date": null,
+              "boundary": null,
+              "natural": "water",
+              "water": "harbour",
+              "place": null,
+              "aeroway": null
+            }
+          ],
+          "decision": "one exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "World Historical Gazetteer",
+          "status": "SKIPPED",
+          "decision": "Exactly one exact-QID object was found."
+        }
+      ],
+      "selected_source": "OpenStreetMap",
+      "selected_object_id": "R7378187",
+      "geometry": {
+        "shapely_type": "Polygon",
+        "is_valid": true,
+        "is_empty": false,
+        "vertex_count": 2976,
+        "bounds": [
+          -158.022958,
+          21.323136,
+          -157.93357,
+          21.388387
+        ]
+      },
+      "review_status": "ACCEPTED_AUTO",
+      "release_ready": true,
+      "source_url": "https://www.openstreetmap.org/relation/7378187",
+      "decision_reason": "one exact-QID candidate passed the date and type rules"
+    },
+    {
+      "qid": "Q43296",
+      "name": "Wake Island",
+      "place_type": "atoll",
+      "selection_date": "1941-12-07",
+      "source_attempts": [
+        {
+          "source": "OpenHistoricalMap",
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "OpenStreetMap",
+          "access_method": "Nominatim name discovery followed by exact-QID filtering; public Overpass endpoints timed out",
+          "name_candidates": 3,
+          "exact_qid_candidates": 3,
+          "candidates": [
+            {
+              "object_type": "relation",
+              "object_id": 6430384,
+              "name": "Wake Island",
+              "start_date": null,
+              "end_date": null,
+              "boundary": "region",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 3991103,
+              "name": "Wake Island",
+              "start_date": null,
+              "end_date": null,
+              "boundary": null,
+              "natural": "reef",
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 21074513,
+              "name": "Wake Island",
+              "start_date": null,
+              "end_date": null,
+              "boundary": null,
+              "natural": null,
+              "water": null,
+              "place": "island",
+              "aeroway": null
+            }
+          ],
+          "decision": "one exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "World Historical Gazetteer",
+          "status": "QUERIED_IN_SHARED_BATCH",
+          "trigger": "3 exact-QID objects were found",
+          "candidate_count": 10,
+          "candidates": [
+            {
+              "id": "place:gn:4041684",
+              "name": "Wake Island",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:7576578",
+              "name": "Wake Island",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:ohm:w23720504",
+              "name": "Wake Island",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": true
+            },
+            {
+              "id": "place:wd:Q43296",
+              "name": "Wake Island",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": true
+            },
+            {
+              "id": "place:tgn:7006050",
+              "name": "Wake Island",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q32040970",
+              "name": "Wake Island",
+              "score": 99,
+              "confidence": 99.9,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q32040976",
+              "name": "Wake Island",
+              "score": 99,
+              "confidence": 99.9,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:4041685",
+              "name": "Wake Atoll",
+              "score": 99,
+              "confidence": 100.0,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:whg:16:7006050",
+              "name": "Wake Island",
+              "score": 37,
+              "confidence": null,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q1141380",
+              "name": "Battle of Wake Island",
+              "score": 37,
+              "confidence": 37.6,
+              "match": false,
+              "has_geom": false
+            }
+          ],
+          "selected_source_object_in_results": false,
+          "decision": "WHG supplies candidates; the project period and type rules make the final selection."
+        }
+      ],
+      "selected_source": "OpenStreetMap",
+      "selected_object_id": "R3991103",
+      "geometry": {
+        "shapely_type": "Polygon",
+        "is_valid": true,
+        "is_empty": false,
+        "vertex_count": 928,
+        "bounds": [
+          166.594482,
+          19.267681,
+          166.658777,
+          19.324479
+        ]
+      },
+      "review_status": "ACCEPTED_AUTO",
+      "release_ready": true,
+      "source_url": "https://www.openstreetmap.org/relation/3991103",
+      "decision_reason": "one exact-QID candidate passed the date and type rules"
+    },
+    {
+      "qid": "Q12259031",
+      "name": "Henderson Field",
+      "place_type": "former_airfield",
+      "selection_date": "1941-12-07",
+      "source_attempts": [
+        {
+          "source": "OpenHistoricalMap",
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "OpenStreetMap",
+          "access_method": "Nominatim name discovery followed by exact-QID filtering; public Overpass endpoints timed out",
+          "name_candidates": 1,
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "World Historical Gazetteer",
+          "status": "QUERIED_IN_SHARED_BATCH",
+          "trigger": "no exact-QID object was found",
+          "candidate_count": 10,
+          "candidates": [
+            {
+              "id": "place:gn:4470604",
+              "name": "Henderson Field",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q3888137",
+              "name": "Henderson Field",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q5713299",
+              "name": "Henderson Field",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q3887666",
+              "name": "Henderson Field",
+              "score": 99,
+              "confidence": 99.9,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q859876",
+              "name": "Honiara International Airport",
+              "score": 99,
+              "confidence": 100.0,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q1572554",
+              "name": "Wallace",
+              "score": 99,
+              "confidence": 100.0,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:4294512",
+              "name": "Henderson County",
+              "score": 36,
+              "confidence": 36.4,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:4470576",
+              "name": "Henderson County",
+              "score": 36,
+              "confidence": 36.4,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:4628715",
+              "name": "Henderson County",
+              "score": 36,
+              "confidence": 36.4,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:4697070",
+              "name": "Henderson County",
+              "score": 36,
+              "confidence": 36.4,
+              "match": false,
+              "has_geom": false
+            }
+          ],
+          "selected_source_object_in_results": null,
+          "decision": "WHG supplies candidates; the project period and type rules make the final selection."
+        },
+        {
+          "source": "Nominatim name search",
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "object_type": "way",
+              "object_id": 205621666,
+              "display_name": "Honiara International Airport, Sunvalley Road, Guadalcanal, Solomon Islands",
+              "wikidata": "Q859876"
+            }
+          ],
+          "decision": "name-only candidates are not accepted automatically"
+        }
+      ],
+      "selected_source": null,
+      "selected_object_id": null,
+      "geometry": null,
+      "review_status": "UNRESOLVED",
+      "release_ready": false,
+      "decision_reason": "No exact-QID geometry passed the source, project-period, and type rules."
+    },
+    {
+      "qid": "Q15180",
+      "name": "Soviet Union",
+      "place_type": "historical_country",
+      "selection_date": "1941-12-07",
+      "source_attempts": [
+        {
+          "source": "OpenHistoricalMap",
+          "exact_qid_candidates": 27,
+          "candidates": [
+            {
+              "object_type": "relation",
+              "object_id": 2742312,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1948-09-09",
+              "end_date": "1956-01-26",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2800978,
+              "name": "Soviet Union",
+              "start_date": "1922-12-30",
+              "end_date": "1925-01-20",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2827685,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1922-12-30",
+              "end_date": "1991-12-26",
+              "boundary": null,
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848241,
+              "name": "Soviet Union",
+              "start_date": "1939-10-28",
+              "end_date": "1940-03-12",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848248,
+              "name": "Soviet Union",
+              "start_date": "1939-10-06",
+              "end_date": "1939-10-28",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848256,
+              "name": "Soviet Union",
+              "start_date": "1940-08-03",
+              "end_date": "1940-08-05",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848258,
+              "name": "Soviet Union",
+              "start_date": "1940-06-28",
+              "end_date": "1940-08-03",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848811,
+              "name": "Soviet Union",
+              "start_date": "1940-08-05",
+              "end_date": "1940-08-06",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2848812,
+              "name": "Soviet Union",
+              "start_date": "1940-08-06",
+              "end_date": "1941-07-17",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851155,
+              "name": "Soviet Union",
+              "start_date": "1945-09-02",
+              "end_date": "1946-01-30",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851156,
+              "name": "Soviet Union",
+              "start_date": "1941-07-17",
+              "end_date": "1944-09-19",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851157,
+              "name": "Soviet Union",
+              "start_date": "1926",
+              "end_date": "1939-10-06",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851271,
+              "name": "Soviet Union",
+              "start_date": "1925-01-20",
+              "end_date": "1926",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851275,
+              "name": "Soviet Union",
+              "start_date": "1945-08-25",
+              "end_date": "1945-09-02",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851878,
+              "name": "Soviet Union",
+              "start_date": "1940-03-12",
+              "end_date": "1940-06-28",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2851943,
+              "name": "Soviet Union",
+              "start_date": "1945-08-01",
+              "end_date": "1945-08-25",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2852346,
+              "name": "Soviet Union",
+              "start_date": "1944-09-19",
+              "end_date": "1944-10-11",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2870172,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1960-02-21",
+              "end_date": "1990-03-11",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2957472,
+              "name": "Soviet Union",
+              "start_date": "1944-10-11",
+              "end_date": "1945-08-01",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2958981,
+              "name": "Soviet Union",
+              "start_date": "1946-01-30",
+              "end_date": "1947-04-18",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959038,
+              "name": "Soviet Union",
+              "start_date": "1947-04-18",
+              "end_date": "1948-09-09",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959039,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1956-01-26",
+              "end_date": "1960-02-21",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959348,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1991-08-21",
+              "end_date": "1991-08-25",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959350,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1991-08-20",
+              "end_date": "1991-08-21",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959437,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1991-08-25",
+              "end_date": "1991-08-27",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959438,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1991-08-27",
+              "end_date": "1991-12-26",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            },
+            {
+              "object_type": "relation",
+              "object_id": 2959439,
+              "name": "Союз Советских Социалистических Республик",
+              "start_date": "1990-03-11",
+              "end_date": "1991-08-20",
+              "boundary": "administrative",
+              "natural": null,
+              "water": null,
+              "place": null,
+              "aeroway": null
+            }
+          ],
+          "decision": "one exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "OpenStreetMap",
+          "access_method": "Nominatim name discovery followed by exact-QID filtering; public Overpass endpoints timed out",
+          "name_candidates": 2,
+          "exact_qid_candidates": 0,
+          "candidates": [],
+          "decision": "no exact-QID candidate passed the date and type rules"
+        },
+        {
+          "source": "World Historical Gazetteer",
+          "status": "QUERIED_IN_SHARED_BATCH",
+          "trigger": "27 exact-QID objects were found",
+          "candidate_count": 10,
+          "candidates": [
+            {
+              "id": "place:ohm:r2848812",
+              "name": "Soviet Union",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": true
+            },
+            {
+              "id": "place:ohm:r2851156",
+              "name": "Soviet Union",
+              "score": 100,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": true
+            },
+            {
+              "id": "place:wd:Q15180",
+              "name": "Soviet Union",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:tgn:6006211",
+              "name": "Soviet Union",
+              "score": 99,
+              "confidence": 100.0,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:gn:8354411",
+              "name": "Union of Soviet Socialist Republics",
+              "score": 99,
+              "confidence": 100.0,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:whg:1196:16.263",
+              "name": "Soviet Union",
+              "score": 42,
+              "confidence": null,
+              "match": true,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q5167679",
+              "name": "dissolution of the Soviet Union",
+              "score": 34,
+              "confidence": 35.0,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q3983258",
+              "name": "Temple of Jupiter Custos",
+              "score": 23,
+              "confidence": 23.4,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q15637277",
+              "name": "Zubi",
+              "score": 23,
+              "confidence": 23.4,
+              "match": false,
+              "has_geom": false
+            },
+            {
+              "id": "place:wd:Q94449110",
+              "name": "zvonička v Újezdu u Chcebuze",
+              "score": 23,
+              "confidence": 23.3,
+              "match": false,
+              "has_geom": false
+            }
+          ],
+          "selected_source_object_in_results": true,
+          "decision": "WHG supplies candidates; the project period and type rules make the final selection."
+        }
+      ],
+      "selected_source": "OpenHistoricalMap",
+      "selected_object_id": "R2851156",
+      "geometry": {
+        "shapely_type": "MultiPolygon",
+        "is_valid": true,
+        "is_empty": false,
+        "vertex_count": 200065,
+        "bounds": [
+          -179.999978,
+          35.129093,
+          179.999989,
+          81.90836
+        ]
+      },
+      "review_status": "ACCEPTED_AUTO",
+      "release_ready": true,
+      "source_url": "https://www.openhistoricalmap.org/relation/2851156",
+      "decision_reason": "one exact-QID candidate passed the date and type rules"
+    }
+  ]
+}

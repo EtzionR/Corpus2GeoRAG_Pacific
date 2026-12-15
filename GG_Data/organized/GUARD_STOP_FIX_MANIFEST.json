@@ -1,0 +1,91 @@
+{
+  "status": "FROZEN_FOR_REREVIEW_ROUTE_NOT_APPROVED_FOR_REAL_EXECUTION",
+  "created_utc": "2026-11-04T16:26:21.612178+00:00",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_guard_stop_fix_20261104",
+  "predecessor": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104",
+  "preserved_predecessor_files": 388,
+  "preserved_predecessor_manifest_files": 30,
+  "changed_product_files": [
+    "two_volume_resume.py"
+  ],
+  "policy_AST_unchanged": true,
+  "files": {
+    "two_volume_resume.py": {
+      "bytes": 14225,
+      "sha256": "f716175bc23c188c88b470235c33a91255172ad2782cc1b175d98375bcbd16a3"
+    },
+    "tests/test_guard_process_stop.py": {
+      "bytes": 4541,
+      "sha256": "b53e16c6765595f49035369e9bb52114d300521ef4828fcf8935cfe35c5edae8"
+    },
+    "GUARD_STOP_FIX_HANDOFF.md": {
+      "bytes": 4246,
+      "sha256": "4d12e8ffca3e8af8b4e519a90ca55b45105ba03a561875659bfa1d9ce1faaa27"
+    },
+    "GUARD_STOP_FIX.patch": {
+      "bytes": 8269,
+      "sha256": "b7d1c35846a1c15eede7daa68b617581030810392c3b91cc85357ccca0f1639f"
+    },
+    "GUARD_STOP_FIX_TEST_RESULTS.json": {
+      "bytes": 3923,
+      "sha256": "c1516bcf2bff03979aad9c40cb9915a3a47cc41ec26b544bdb5b3195e2210a41"
+    },
+    "GUARD_FIX_BASELINE.json": {
+      "bytes": 66862,
+      "sha256": "025cf4e3e1e20b6fb71684abc0d0ba8b3320c5cbd6641f539bc45eeea0cbc1dd"
+    },
+    "freeze_guard_stop_fix.py": {
+      "bytes": 5783,
+      "sha256": "e5d341edde02963b86d4997ba74d51a39c2dffa3c133724a3320c96084c32e0f"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi0\\process_result.json": {
+      "bytes": 165,
+      "sha256": "c9d44986c9823199e2d30631168b1d9a5b3c0d6eb954c523a6cebc28f7d8ac98"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi1\\process_result.json": {
+      "bytes": 164,
+      "sha256": "d9047e7ac667a9d78ecaeabef2a46c2de571fbdb26b848429d6ea5ab6e7f6a9f"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi2\\process_result.json": {
+      "bytes": 166,
+      "sha256": "9302a7e7664e08147c4543fe35d357ad443bc638b16e149f052927309e7285d2"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi3\\process_result.json": {
+      "bytes": 167,
+      "sha256": "2dfc91811ae8bc799d6ffbef0f95026fba31f437375243b0a472acfd49ae0d7c"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi4\\process_result.json": {
+      "bytes": 170,
+      "sha256": "024e247534973cbe78b7580293ea7d4d0af8d146bac4e3df22372feb209d221e"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi5\\process_result.json": {
+      "bytes": 166,
+      "sha256": "c7f3269fd2d236309d460701c1546a32f5771af0fc03a668dd8af0cc2152796c"
+    },
+    "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi6\\process_result.json": {
+      "bytes": 169,
+      "sha256": "c55b45a8b28f8d121e06a7830c10738fc9e5994aa4d67301265208486701fd77"
+    },
+    "guard_subprocess_evidence_0001\\test_healthy_short_child_can_f0\\process_result.json": {
+      "bytes": 178,
+      "sha256": "041ac9d276cbbe95318b5375d3c9194fa544f742ba3e271cd83af971faf21cc2"
+    }
+  },
+  "independent_finding": {
+    "test_resource_gate_independent.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-04\\task\\test_resource_gate_independent.py",
+      "sha256": "ab88b5e1100ebc607a8cc8eb979436d5bb77b167b6b27d93ce0722bca989aff2"
+    },
+    "resource_gate_independent_output.txt": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-04\\task\\resource_gate_independent_output.txt",
+      "sha256": "2680823a038561ed0bcbe4397d9bec9b325ce23b4408f2d1beb1eb58aaf829d3"
+    }
+  },
+  "old_run_guard_unchanged": true,
+  "policy_notice": "New C/D route is a separate narrow alternative policy. Old run.py guard remains but is not invoked by this route. Explicit route approval required after P1 closure.",
+  "real_model_written": false,
+  "CPU_run": false,
+  "full_corpus_frozen": true,
+  "runtime_switched": false,
+  "deleted_files": []
+}

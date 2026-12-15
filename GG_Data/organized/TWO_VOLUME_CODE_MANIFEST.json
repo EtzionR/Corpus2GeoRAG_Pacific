@@ -1,0 +1,36 @@
+{
+  "status": "FROZEN_FOR_REVIEW_NOT_APPROVED_FOR_REAL_POPULATION",
+  "created_utc": "2026-11-04T15:07:53.394811+00:00",
+  "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_r2_20261104",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_two_volume_candidate_20261104",
+  "source_files_unchanged": 361,
+  "original_files_unchanged": 334,
+  "changed_product_files": [
+    "integration.py"
+  ],
+  "files": {
+    "integration.py": {
+      "bytes": 6032,
+      "sha256": "6a9c5e6f121d2664ebd6a67afdcdd5bf135f6aeccb4076b7e4641548658d3117"
+    },
+    "tests/test_export_memory_lifetime.py": {
+      "bytes": 1572,
+      "sha256": "6be3593452e70f7f03cfeba0ee78ee4b190c60b700061fe51951da4995e0b179"
+    },
+    "EXPORT_MEMORY.patch": {
+      "bytes": 2794,
+      "sha256": "e1986c833dec2f65af5eb0aece84dfe53429c862144f6ccc0bb2d0ca8f47e2dc"
+    },
+    "TWO_VOLUME_TEST_RESULTS.json": {
+      "bytes": 870,
+      "sha256": "1b087f527310d8eb06422287754ff1232233494c8c87345f9fa914082383c5d5"
+    },
+    "TWO_VOLUME_REVIEW_HANDOFF.md": {
+      "bytes": 1476,
+      "sha256": "7d7678131caa1fda46cc8a6082744034089174de38279ff19be2735c75608d05"
+    }
+  },
+  "runtime_changed": false,
+  "guards_changed": false,
+  "real_model_written": false
+}

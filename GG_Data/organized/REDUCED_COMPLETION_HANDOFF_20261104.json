@@ -1,0 +1,133 @@
+{
+  "status": "DOWNSTREAM_COMPLETE_DB_BLOCKED_INLINE_SQLITE_VALUE_LIMIT",
+  "checked_at_utc": "2026-11-04T13:02:41.986698+00:00",
+  "data_version_proposed": "daniel_partof_20261103_native_completion_v1",
+  "batch_proposed": 0,
+  "DB_created": false,
+  "result": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\result.json",
+    "sha256": "cc6e0e5c8aec8b68d523539e43a865ad3212cbce307954efef3548aa215fcddc"
+  },
+  "preflight": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0008\\db_preflight-1\\report.json",
+    "sha256": "35cfb97a5c0480d0697591c86446354d2f16993bbbf9f6ed9e40c35d2b392ded"
+  },
+  "preflight_values": {
+    "component_logical_bytes": 1115698633,
+    "free_bytes_observed": 19502198784,
+    "inline_payload_fits_with_row_margin": false,
+    "journal_payload_bytes_exact": 1121337708,
+    "no_model_DB_created": true,
+    "required_free_policy_bytes": 19931442760,
+    "source_hold_rows": 63655,
+    "sqlite_value_limit": 1000000000,
+    "table_counts": {
+      "Entities": 3253,
+      "Events": 4,
+      "Geography": 542,
+      "Mentions": 106853,
+      "Relations": 11379,
+      "Wiki Pages": 521
+    },
+    "unapproved_chunked_storage_used": false
+  },
+  "completed_stages": [
+    [
+      "native_catalog_reused",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "event_reused",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "ordinary_reused",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "native_model_reused",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "model_frontier",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "special_cases_reused",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "model_inputs",
+      "DONE",
+      1,
+      null
+    ],
+    [
+      "db_preflight",
+      "DONE",
+      1,
+      null
+    ]
+  ],
+  "special_cases": {
+    "ref": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0007\\special_cases-1\\special_cases.json",
+      "sha256": "3bb099ef302f1ad1fd82e6e66aad3c9741da4784cbea8373657ca81030208966"
+    },
+    "complete": true,
+    "units": 521,
+    "Event_execution": "BOUND_NATIVE_EXECUTED_OUTCOMES"
+  },
+  "native_consumer_checks": {
+    "nodes": 3253,
+    "edges": 403365,
+    "geometries": 542,
+    "support_identities": 202540
+  },
+  "native_relations_after_filters": 11379,
+  "old_version": {
+    "data_version": "daniel_partof_20261103",
+    "batch": 0,
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\models\\daniel_partof_20261103\\batch_000000\\model.sqlite",
+    "counts": {
+      "entities": 1194,
+      "wiki_pages": 521,
+      "mentions": 106853,
+      "geography": 542,
+      "events": 4,
+      "relations": 450
+    },
+    "preserved_readable": true
+  },
+  "input_rows": 170508,
+  "admitted_mentions": 106853,
+  "source_hold_rows": 63655,
+  "conserved_sum": 170508,
+  "free_bytes": {
+    "C": 19501846528,
+    "D": 16235679744
+  },
+  "tests": "36 focused tests passed in 3.21s",
+  "writer_changed": false,
+  "unapproved_chunked_used": false,
+  "CPU_recomputed": false,
+  "full_corpus_frozen": true,
+  "publication": false,
+  "blockers": [
+    "Exact journal payload exceeds SQLite value limit",
+    "Existing conservative free-space gate is not met"
+  ],
+  "next_step": "Review a safe approved journal-storage format fix; resume only from saved model components, without recomputing CPU or producers. Preserve existing safety gates."
+}

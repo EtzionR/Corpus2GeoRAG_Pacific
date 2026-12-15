@@ -1,0 +1,25 @@
+{
+  "full_package_command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_journal_v3.py tests/test_journal_authority.py tests/test_journal_recovery_v3.py tests/test_track_integration.py tests/test_storage_projection.py tests/test_default_edge_index.py tests/test_journal_v3_bounds_extra.py tests/test_v3_review_r2.py tests/test_export_memory_lifetime.py tests/test_resource_sqlite_gzip.py tests/test_two_volume_caller.py",
+  "full_package": {
+    "passed": 105,
+    "seconds": 52.78,
+    "exit_code": 0
+  },
+  "final_caller_command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_two_volume_caller.py",
+  "final_caller": {
+    "passed": 8,
+    "seconds": 1.78,
+    "exit_code": 0
+  },
+  "final_caller_note": "Repeated after adding the additional pre-write root recheck.",
+  "synthetic_evidence": [
+    "caller_fixture_0002/result.json",
+    "heap_recovery_0001/result.json",
+    "spill_evidence_0001/FILE/result.json",
+    "spill_evidence_0001/MEMORY/result.json"
+  ],
+  "RAM_evidence": "full_ram_evidence_0001/RAM_ADMISSION_BINDING.json",
+  "environment_warning": "Preexisting pyreadline3 Console destructor WinError 0xc0000008 printed after pytest success; both exits zero.",
+  "real_model_written": false,
+  "old_guard_changed": false
+}

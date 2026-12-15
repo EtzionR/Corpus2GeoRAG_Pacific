@@ -1,0 +1,16 @@
+{
+  "version": "owner-approved-trigram-length-prefix-v1-20261102",
+  "A": {"short_max_alnum": 5, "short_floor": 0.3, "short_margin": 0.2, "long_floor": 0.5, "long_margin": 0.1},
+  "B": {"floor": 0.5, "first_distinct_score_drop": 0.1, "keep_equal_score_occurrences_together": true},
+  "joint": "Union A_length and B native proposals;highest eligible trigram wins;on an exact highest-score tie prefer one top candidate supported by both directions;otherwise pending. Lower-score agreement never wins.",
+  "A_replaces_previous_A": true,
+  "previous_union_grid_0_2_does_not_override_A_or_B": true,
+  "pending_propagation": "Preserve tested conservative behavior:a pending B query leaves its declared raw candidates unresolved when no route yields an identity;do not optimize this during promotion.",
+  "NONE": "No proposals and both declared eligible checks completed negatively. Below-floor candidates are negative;missing inputs,ties,insufficient margin or absent prefix boundary remain pending. Declared-pool NONE is not global NIL.",
+  "exact": "Copy supplied verified protected-exact decisions unchanged;ordinary policy cannot overwrite them.",
+  "scope_holds": "Preserve DATE/Event/unverified-context/unresolved-source occurrence holds;trigram does not complete those stages.",
+  "aliases": "Use only pinned verified supplied runtime aliases,identically for both directions. Runtime aliases differ from the alias-empty diagnostic benchmark.",
+  "numeric_tolerance": 1e-12,
+  "no_model_or_gpu": true,
+  "no_state_or_consumer_writes": true
+}

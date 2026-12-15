@@ -1,0 +1,161 @@
+[
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\narrow_source_policy.py",
+    "source_sha256": "94d1629eccac04a7c7b1a70066c3ae0a4008afac4aa53ecb3cd0e54027e4732e",
+    "output": "support\\cleaning\\narrow_source_policy.py",
+    "output_sha256": "56d5a15f7099db4d76c92340f2700fae7f64a37abedea20ea3b9b1428431d39f",
+    "declarations": [
+      "ARCHIVE",
+      "BACK",
+      "CAPTION_KEYS",
+      "DECORATIVE",
+      "DISPLAY_STYLES",
+      "GEO_FIELDS",
+      "IMAGE_KEYS",
+      "LABELS",
+      "LISTS",
+      "LIST_TEMPLATES",
+      "MAINTENANCE",
+      "MAINT_NAMES",
+      "MEDIA",
+      "NAV",
+      "NAV_NAMES",
+      "NOTES",
+      "REFS",
+      "REF_NAMES",
+      "RELATED",
+      "TABLES",
+      "TEMPLATE_TEXT_GROUPS",
+      "build_view",
+      "classify",
+      "clean_text",
+      "merged_ranges",
+      "mw",
+      "nodes_with_spans",
+      "normal",
+      "origin_segments",
+      "re",
+      "section_path",
+      "source_intervals"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\pilot\\GG_Data\\entity_resolution\\hundred_page_pilot\\filter_source_content.py",
+    "source_sha256": "6a0f5435d85b5fa026030615877ec7a0f033981fb982c7b0754ff3e4995cf26d",
+    "output": "support\\cleaning\\filter_source_content.py",
+    "output_sha256": "d1ef343b4141717d502e28ff5eea773405bcd85b580bd6df6fd53b3a01c816a2",
+    "declarations": [
+      "BACK",
+      "CAPTION_KEYS",
+      "CITATION",
+      "CONTROL",
+      "DISPLAY_STYLES",
+      "IMAGE_KEYS",
+      "LIST_TEMPLATES",
+      "NAVIGATION",
+      "NOTES",
+      "PREFIXES",
+      "QUOTE_GROUPS",
+      "RELATED",
+      "TEMPLATE_TEXT_GROUPS",
+      "citation_only_ref",
+      "mw",
+      "normal",
+      "positions",
+      "re",
+      "section_path",
+      "source_intervals",
+      "template_targets",
+      "template_text_fields"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\build_component_policy_packet.py",
+    "source_sha256": "8b16049c39d2499b34e4774cd442252b384301fa9858f81332643af7a82bad2e",
+    "output": "support\\cleaning\\build_component_policy_packet.py",
+    "output_sha256": "685fa497cb3a27eb97002a3909eca7131f264fab4d0ad102d6e04d5bbb537654",
+    "declarations": [
+      "ARCHIVE",
+      "DECORATIVE",
+      "MAINTENANCE",
+      "NAV",
+      "REFS"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\pilot\\GG_Data\\entity_resolution\\hundred_page_pilot\\clean_source_text.py",
+    "source_sha256": "b6459c6749ab2087a45e617e58cfc5efb00053983ebeaf0fb27fdad800a6fe70",
+    "output": "support\\cleaning\\clean_source_text.py",
+    "output_sha256": "7daedb4203181a11f75da28b60baebda00565bed714ea37cd4ed06eddad2aab3",
+    "declarations": [
+      "CITATION",
+      "CONTROL",
+      "CleanText",
+      "DISPLAY_STYLES",
+      "IMAGE_KEYS",
+      "LIST_TEMPLATES",
+      "NAVIGATION",
+      "PREFIXES",
+      "TEMPLATE_TEXT_GROUPS",
+      "_intervals",
+      "clean_text",
+      "dataclass",
+      "html",
+      "mw",
+      "normal",
+      "re",
+      "template_targets",
+      "template_text_fields"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\pilot\\GG_Data\\entity_resolution\\hundred_page_pilot\\recover_page_qids.py",
+    "source_sha256": "e0a448a0d784ca619c6e54bdce076cab1c4e4cdf4a5fbf572604b79f5c90b7f9",
+    "output": "support\\cleaning\\recover_page_qids.py",
+    "output_sha256": "a88aa9f57ba30284ab6b2fa5e7bb0cff57d78d5da2d750f961c4edbb9e073901",
+    "declarations": [
+      "Any",
+      "PREFIXES",
+      "PROTECTED",
+      "template_targets"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\pilot\\GG_Data\\entity_resolution\\hundred_page_pilot\\collect_entities.py",
+    "source_sha256": "20e780ee431222e38ce279663fbb9640e34752058b7243706d4ce3708000ae05",
+    "output": "support\\cleaning\\collect_entities.py",
+    "output_sha256": "4307d5db23c05aa5c8b16ccb62a7e3c7ca8b17239c27c177c8a0f3677e45114b",
+    "declarations": [
+      "PROTECTED",
+      "re"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\shared\\pilot\\GG_Data\\entity_resolution\\hundred_page_pilot\\prepare_mentions.py",
+    "source_sha256": "45d9c720cb92e3b29379dbed87f8a68b0a897d9c7085d0f83ff78a3d3f78493c",
+    "output": "support\\cleaning\\prepare_mentions.py",
+    "output_sha256": "1757588192ea5027b2a19f51708de70e9e7f8a3e9fea3a8645376179abba9efc",
+    "declarations": [
+      "positions"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\inventory_unknown_components.py",
+    "source_sha256": "59d4ac3bea23df80c4e11aefd2f463aee346250ebaa6d92748c624d3b12c40d7",
+    "output": "support\\cleaning\\inventory_unknown_components.py",
+    "output_sha256": "1803f7e5296f0861f3bebc19d33e58b56666a842a3408eb4b58a8b496e4d7a21",
+    "declarations": [
+      "mw",
+      "nodes_with_spans"
+    ]
+  },
+  {
+    "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\templates_media.py",
+    "source_sha256": "7e1cb729d0116a59700c00568cf37479631c01dcdb973ae6d0f6092b04a5b53a",
+    "output": "support\\cleaning\\templates_media.py",
+    "output_sha256": "afc7d84168e7d0b542c655d09c492a42eab3cca6cc7d012468ef77050521b83a",
+    "declarations": [
+      "mw"
+    ]
+  }
+]

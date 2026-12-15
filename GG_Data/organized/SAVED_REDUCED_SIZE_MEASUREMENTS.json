@@ -1,0 +1,104 @@
+{
+  "full_model_written": false,
+  "CPU_run": false,
+  "input": "C:/Users/User/Documents/Codex/2026-11-02/task-2/geoai_reduced_official_completion_20261104/reduced_outputs/replay_0008/result.json",
+  "components": [
+    {
+      "component": "counts",
+      "bytes": 135471475,
+      "sha256": "3cf1142ccb95f6ca93f627cdcc7ba59aaf9923b4456c0eaf34cab8a58644f1f6"
+    },
+    {
+      "component": "events",
+      "bytes": 20326,
+      "sha256": "50f81081f6c3007ebf6c927970acbeebcd32ead2178d4ff1d942463524016953"
+    },
+    {
+      "component": "geography",
+      "bytes": 119194,
+      "sha256": "7342de453bcfde7d8da2ab5951f9c63aa1037354688df0ed8312d0c22e4a8d09"
+    },
+    {
+      "component": "relations",
+      "bytes": 82807924,
+      "sha256": "245c2f8ddfda553c25d14c9679b8c8e5500f7302b04d5f4546fcfe2df1119a09"
+    },
+    {
+      "component": "source_units",
+      "bytes": 518811741,
+      "sha256": "5db6241a45a0d17970ecbec2687e1e438617e629c21b6676a8d99468e3337c72"
+    },
+    {
+      "component": "special_cases",
+      "bytes": 378467973,
+      "sha256": "370efe1f3888245c2916272159fdb26079b3dac392ba12b98a26488807a618c6"
+    }
+  ],
+  "tables": {
+    "Entities": {
+      "rows": 3253,
+      "row_json_bytes": 135467831,
+      "typed_column_upper_bytes": 147050,
+      "pk_column_upper_bytes": 93457,
+      "maximum_row_json_bytes": 2123148,
+      "maximum_sql_row_upper_bytes": 2123436,
+      "key_presence_bytes": 264497
+    },
+    "Mentions": {
+      "rows": 106853,
+      "row_json_bytes": 517178025,
+      "typed_column_upper_bytes": 11219565,
+      "pk_column_upper_bytes": 9616770,
+      "maximum_row_json_bytes": 17585,
+      "maximum_sql_row_upper_bytes": 17946,
+      "key_presence_bytes": 18271863
+    },
+    "Wiki Pages": {
+      "rows": 521,
+      "row_json_bytes": 1393286,
+      "typed_column_upper_bytes": 17193,
+      "pk_column_upper_bytes": 17193,
+      "maximum_row_json_bytes": 14893,
+      "maximum_sql_row_upper_bytes": 15182,
+      "key_presence_bytes": 25529
+    },
+    "Geography": {
+      "rows": 542,
+      "row_json_bytes": 117971,
+      "typed_column_upper_bytes": 13602,
+      "pk_column_upper_bytes": 13602,
+      "maximum_row_json_bytes": 997,
+      "maximum_sql_row_upper_bytes": 1278,
+      "key_presence_bytes": 27115
+    },
+    "Events": {
+      "rows": 4,
+      "row_json_bytes": 19933,
+      "typed_column_upper_bytes": 97,
+      "pk_column_upper_bytes": 97,
+      "maximum_row_json_bytes": 5909,
+      "maximum_sql_row_upper_bytes": 6190,
+      "key_presence_bytes": 492
+    },
+    "Relations": {
+      "rows": 11379,
+      "row_json_bytes": 82796153,
+      "typed_column_upper_bytes": 766472,
+      "pk_column_upper_bytes": 523434,
+      "maximum_row_json_bytes": 15073,
+      "maximum_sql_row_upper_bytes": 15395,
+      "key_presence_bytes": 6281208
+    }
+  },
+  "total_rows": 122552,
+  "canonical_business_row_bytes": 736973199,
+  "discovered_artifact_refs": 1054,
+  "artifact_pin_json_bytes": 223046,
+  "source_coverage_json_bytes": 5366,
+  "peak_rss_sampled_bytes": 52805632,
+  "elapsed_seconds": 309.76,
+  "free_bytes": {
+    "C": 19050725376,
+    "D": 16235679744
+  }
+}

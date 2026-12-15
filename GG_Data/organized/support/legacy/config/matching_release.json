@@ -1,0 +1,31 @@
+{
+  "status": "MINIMAL_C1_READY_FOR_ONE_PREPARED_UNIT",
+  "files": {
+    "policy.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\config\\matching_policy.json",
+      "sha256": "e5891c20e275b7f588a650d3f4876041faac11a1f7772674455ebe89cba52062"
+    },
+    "runtime_trigram.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\matching\\runtime_trigram.py",
+      "sha256": "f089875dbaf40f657f0f2846a3854d7340f6249872b39cefca87f6a3129e660d"
+    },
+    "apply_unit.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\matching\\apply_unit.py",
+      "sha256": "7fd3965f1d428c88c4a0ca2f74e80c78a5b4c945e9491a925e4c6c0405147c5f"
+    }
+  },
+  "entrypoint": "apply_unit.apply_prepared_unit(data_directory, expected_manifest_sha256=...)",
+  "pure_entrypoint": "runtime_trigram.decide_pool(groups=[{id,name}],entities=[{id,name,aliases}],complete=True)",
+  "semantics": "A short<=5 alnum:.3/.2,long:.5/.1;B:.5/firstdrop.1;union highest score and unique highest A/B consensus tie;protected exact unchanged;held routes stay pending.",
+  "state_contract": "Pure return only. Replace ordinary policy scope using full results;do not sparse-overlay on previous model decisions. Preserve old versions and separate Date/Event frontiers.",
+  "prepared_unit3_receipt": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\runtime_trigram_policy_v1\\dry_run_0002\\unit_3\\receipt.json",
+  "tests": "6 unit tests passed after Date-held reason correction",
+  "no_model_gpu_or_state_writes": true,
+  "unit3_verified_counts": {
+    "IDENTITY": 55,
+    "PENDING": 66
+  },
+  "unit3_manifest_sha256": "bb1af912dd070d4c46e0e311a9c6dd5a47aabce8452c8d99dc130619787278b5",
+  "unit3_data_directory": "D:\\Projects\\GeoAI-incremental-dev-20261101\\runtime_model_inputs_direct_20261101\\per_unit_builder_v1\\unit_0003_64096955_1372397745_v1",
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

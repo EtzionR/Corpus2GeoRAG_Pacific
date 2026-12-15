@@ -1,0 +1,68 @@
+{
+  "schema": "geoai-next-run-requirements-not-executable-v1",
+  "status": "BLOCKED_RESOURCE_ADMISSION",
+  "recorded_utc": "2026-11-06T05:01:41.452158+00:00",
+  "pages": 521,
+  "suggested_new_version": "daniel_partof_20261106_rules_v1",
+  "suggested_new_run_id": "partof521_rules_20261106_v1",
+  "input_full521": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\partof_comparison100\\input_full521.json",
+    "sha256": "02652f5bfdd9459fa19dfc37cc2971c0eadda8d0c97c4245b665bc0b61279bcc"
+  },
+  "context_config": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\corrected_downstream_0003\\event_config.json",
+    "sha256": "347ee88315d41c8f5ccb96ad97235d604e0ef5d444b952223bb4b311106dd0a5"
+  },
+  "event_config": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\corrected_downstream_0003\\event_config.json",
+    "sha256": "347ee88315d41c8f5ccb96ad97235d604e0ef5d444b952223bb4b311106dd0a5"
+  },
+  "geometry_resources": {
+    "path": "D:\\Projects\\GeoAI-production-rules-20261106\\support\\legacy\\config\\geometry_resources.json",
+    "sha256": "f70862c5500ed4652ecb2b4dd2a55016869eb49e94260528419e195c2e467bde"
+  },
+  "selected_catalog": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0004\\native_catalog-1\\catalog.json",
+    "sha256": "de171e57e9e3cde4b64b69dee950ad2ca1fa004ac39fe2e6b04a174e6b3c51c7"
+  },
+  "mapping": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0004\\native_catalog-1\\mapping\\RELATION_MAPPING_TABLE_v2.1.2.csv",
+    "sha256": "da502678c0f4ca79464473eceaed1067cb8c36c3d3c722bcc8562621615f2a14"
+  },
+  "directions": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\replay_0004\\native_catalog-1\\mapping\\RELATION_DIRECTION_LOOKUP_v2.1.2.csv",
+    "sha256": "e3322ee1e9ebf7753089b2dbdc1ec85c02dbd12cb2c7a65690051b4f9c262293"
+  },
+  "fresh_processing": {
+    "engine": "organized",
+    "reuse_prior_cpu": false,
+    "reuse_old_resume": false,
+    "all521_required": true
+  },
+  "phases": [
+    "Create a new resource-admitted upstream plan with components_only=true and fresh roots.",
+    "Run fresh source, identity, context, Event, relations, GEO, final types and components.",
+    "Measure fresh components and runtime; review RAM/journal/EOF/capacity binding and two-volume writer for new data version.",
+    "Write model and export into new retained roots under the reviewed guarded caller.",
+    "Verify source conservation, full521 coverage, examples and actual model/consumer readback before activation."
+  ],
+  "restrictions": [
+    "This is not a runner plan or permission to start processing.",
+    "Do not invoke old-version controlled_attempt or lower resource guards.",
+    "No cleanup, moves, external publication, permission changes or paid expansion."
+  ],
+  "capacity": {
+    "C_free": 17006850048,
+    "D_free": 12657405952,
+    "reviewed_model_only_C_required": 15251238662,
+    "reviewed_model_only_D_required": 15790183328,
+    "historical_retained_upstream_EOF": 7358379407,
+    "historical_is_fresh_admission_bound": false
+  },
+  "known_limits": [
+    "Current two_volume_resume.py uses an old hardcoded real data version and old resource thresholds.",
+    "The components-ready receipt is not RAM/disk/journal admission.",
+    "Coordinate-derived Place creation was not extended; final type selection preserves whatever Places GEO admits.",
+    "Examples use existing corrected data, not fresh full521 output."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\runtime_trigram_policy_v1\\apply_unit.py",
+  "source_sha256": "8ea8226b9560d654aa6478a121914472c5e4791b1dadf9790e4ce87563d8fa86",
+  "output": "support/verified_matching.py",
+  "output_sha256": "83f78e1522bb07ec74aeceb59677f2a50651bdbf4d45afd673bd67243269819f",
+  "changes": [
+    "Import isolated matching kernel and artifact hash helper",
+    "Stamp actual kernel/adapter code hashes; retain approved policy document hash separately"
+  ],
+  "unchanged": "Prepared source/alias/revision/membership/hold/completeness checks and decision semantics"
+}
