@@ -1,0 +1,15 @@
+{
+  "fixture_version": 1,
+  "compatible_generation": "real_cpu_unit3_0001",
+  "baseline_policy_sha256": "bbf3329f1a560946b6f82cf48c964d3b5fcce6211bbc291f0391a1f8117e6ac5",
+  "baseline_callable_sha256": "817265683587cd6c50c5546603283b583bf55320b5bceef1d0589611a3be6f47",
+  "files": {
+    "approved_policy.json": "bbf3329f1a560946b6f82cf48c964d3b5fcce6211bbc291f0391a1f8117e6ac5",
+    "policy_edges.json": "fe543146cacdcef89e8ad461989a4a605263a4c9b2271d8aeec441cf40ce2af2",
+    "unit3_matching.json": "4148276a31fa4d8a25d36ac456217c31c5732afe092b0843086827474492d5de",
+    "cleaning_examples.json": "b4716cc7656565ceb03aab29cc38517991321e623888a7308c2a71270af8dc48"
+  },
+  "scope": "121 occurrences, 46 ordinary groups, 34 declared ordinary QIDs; 250 deterministic edge score cases",
+  "exclusions": "No DATE/Event completion, canonical application, source rebuild, consumer population, or global coverage claim",
+  "cleaning_scope": "14 frozen structural/Unicode examples from approved policy"
+}

@@ -1,0 +1,20 @@
+{
+  "database": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\models\\daniel_partof_20261103\\batch_000000\\model.sqlite",
+  "bytes": 1450643456,
+  "counts": {
+    "entities": 1194,
+    "wiki_pages": 521,
+    "mentions": 106853,
+    "geography": 542,
+    "events": 4,
+    "relations": 450
+  },
+  "metadata": [
+    [
+      1,
+      "{\"batch_no\":0,\"data_version\":\"daniel_partof_20261103\",\"frontier_sha256\":\"30a3824ad5f39c12cfcf1bcdf30b749693b2f02e727df66c5a084d3fc9a5dff4\",\"parent_batch_no\":null,\"schema_version\":\"geoai-six-table-v1\"}"
+    ]
+  ],
+  "mode": "READ_ONLY_IMMUTABLE",
+  "hold_ledger_sha256": "dc9b67c1fb63a812b8bdfd3a3d13e2c4fbadc62b24169c7cc3bd5622f32284bc"
+}

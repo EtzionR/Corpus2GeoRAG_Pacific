@@ -1,0 +1,53 @@
+{
+  "status": "ONE_CONFIRMED_PRIVATE_CPU_COMMIT_NO_MODEL_DB",
+  "utc": "2026-11-04T18:57:30.411016+00:00",
+  "database": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0001\\corrected_cpu.sqlite",
+    "sha256": "24e100129bee3e71838035e35500af5d5475eb5a58dccc8a9748662317163119",
+    "bytes": 25939968
+  },
+  "quick_check": "ok",
+  "counts": {
+    "active": 521,
+    "contributions": 522
+  },
+  "changed_heads": [
+    {
+      "scope": [
+        "d85fd8896d119b75487c198ffc66d8d94336af1546c7f1a639786f3819b55cf8",
+        "enwiki",
+        4384674,
+        1377446023,
+        "7f07528e508ae4dc33fa99dae7ec40c425a39e147aac056aa5789aabf5eef39c",
+        "approved-category-source-v2"
+      ],
+      "version": "owner-approved-trigram-length-prefix-v1-20261102:fresh:d85fd8896d11:4384674:1377446023:native-event-visible-context-correction-v1:1041d1c5d0e2",
+      "sha256": "bf85ee0e3a170a7fff98442dcc2da4978ca363ebc8e43d38abbe789a19610d58"
+    }
+  ],
+  "matching": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0001\\units\\0\\matching.json",
+    "sha256": "a541819aebb9cd58c1e1822154902293f1f47b9c6d435d5210292ecfe3037251",
+    "bytes": 3782
+  },
+  "unit": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0001\\units\\0\\sealed\\unit.private.json",
+    "sha256": "2fdd30973092020194bbcf287dab920a5ca9d689f9f9d99d90b3320c3160c97a",
+    "bytes": 1644593
+  },
+  "outcomes": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0001\\units\\0\\all_occurrence_decision_evidence.json",
+    "sha256": "f5101e18478d071237da0513fffce98d59d85f3c1b1f2bef9df0e536ff615aac",
+    "bytes": 345631
+  },
+  "failed_adapter": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\apply_context_corrections.py",
+    "sha256": "5d00e9d293fca9586e166ae92a915a04503f7e548f5265583f22d29b94cac539",
+    "bytes": 8392
+  },
+  "decision": "Preserve all failed artifacts; R2 will seed a new private root from this verified checkpoint and reuse the first sealed unit, not repeat its write.",
+  "free_bytes": {
+    "C": 21009334272,
+    "D": 16222797824
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "TESTED_LOCAL_RUNTIME_NOT_ACTIVATED",
+  "python_executable": "C:\\Users\\User\\anaconda3\\python.exe",
+  "python_paths": [
+    "D:\\Projects\\GeoAI-luke-pilot-20261028\\.venv-template-pilot\\Lib\\site-packages",
+    "C:\\Users\\User\\anaconda3\\Lib",
+    "C:\\Users\\User\\anaconda3\\DLLs",
+    "C:\\Users\\User\\anaconda3\\Lib\\site-packages",
+    "D:\\Projects\\GeoAI\\Agent\\.venv\\Lib\\site-packages"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "RAPIDFUZZ_IMPLEMENTATION": "python"
+  },
+  "package_versions": {
+    "rapidfuzz": "3.14.6",
+    "pydantic": "2.12.5",
+    "mwparserfromhell": "0.7.2",
+    "psutil": "5.9.0",
+    "geopandas": "1.1.3"
+  },
+  "constraints": [
+    "Keep Anaconda stdlib ahead of site-packages; pathlib backport must not shadow stdlib.",
+    "Keep Anaconda site-packages ahead of Agent Python 3.13 packages; use RapidFuzz pure Python.",
+    "No packages installed; process-local environment only. Preserve offline network guard when executing."
+  ]
+}

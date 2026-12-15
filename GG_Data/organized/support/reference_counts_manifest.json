@@ -1,0 +1,96 @@
+{
+  "schema": "geoai-original-function-copy-v1",
+  "functions": [
+    {
+      "function": "membership_status",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\source_custody\\local_unit_contract.py",
+        "sha256": "de71a1a287cd34ed3df90d137a7b9a058db76b25771ae3e3b2c507d063251f66"
+      },
+      "function_sha256": "b2b028cd313e9c02198b05070a56f55665279a8c7fb4eb5eeb866ec81d3071d0"
+    },
+    {
+      "function": "validate_source_bytes",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\source_custody\\local_unit_contract.py",
+        "sha256": "de71a1a287cd34ed3df90d137a7b9a058db76b25771ae3e3b2c507d063251f66"
+      },
+      "function_sha256": "b4acac04427c56166d29722c7e5247ade6d02c67a29a4117131b2c196486e36c"
+    },
+    {
+      "function": "source_membership_ready",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\source_custody\\local_unit_contract.py",
+        "sha256": "de71a1a287cd34ed3df90d137a7b9a058db76b25771ae3e3b2c507d063251f66"
+      },
+      "function_sha256": "d979b5b0db8c59be4c406fd3fddb0b30dfbabb7ad6d20ed52df4f6377a771c66"
+    },
+    {
+      "function": "replace_unit",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\integration_direct_20261101\\occurrence_decisions.py",
+        "sha256": "113662be83fb3fe2309f96f40b2d7bbdfe8db4aa574d06a87c8acac1cf3b7956"
+      },
+      "function_sha256": "30fc46d1302747f69a0beadb9fa7d783c96ac40d6f4a6588f35d3c2788f63f6d"
+    },
+    {
+      "function": "active_occurrences",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\integration_direct_20261101\\occurrence_decisions.py",
+        "sha256": "113662be83fb3fe2309f96f40b2d7bbdfe8db4aa574d06a87c8acac1cf3b7956"
+      },
+      "function_sha256": "ae2f8553adb4f71e76bea500c532a1f244b96ab3858151fc7b2e58e4361aabdc"
+    },
+    {
+      "function": "aggregate_units",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\integration_direct_20261101\\aggregate_occurrences.py",
+        "sha256": "ce2736a0127bfcbfc44964a8a35b33a62a037caa8c432848754ae5712db0eb83"
+      },
+      "function_sha256": "96cb1ed827448357e8d5d9394498758889c7024d905c86ad0cd9e3b861f9ae10"
+    },
+    {
+      "function": "pair_counts",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\counts_direct_20261101\\pair_counts.py",
+        "sha256": "6efcce0b21f8133b810aa616ab70ecb04c543f3d89db4ef7f197a891d44ec8ea"
+      },
+      "function_sha256": "f52ef0e2455a979b185324e8897a9cde5150e3ef00b2f57fd35673927e376907"
+    },
+    {
+      "function": "content_hash",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\decision_revision_hook.py",
+        "sha256": "a62bcb9d621247f01255731a244c05847fc8ed67779b7f5c67ef88a6a823c23b"
+      },
+      "function_sha256": "f2f9bdd71e0bb7067c8267c1147975e866feb22364b33db01f701b105687ab3a"
+    },
+    {
+      "function": "decision_binding",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\decision_revision_hook.py",
+        "sha256": "a62bcb9d621247f01255731a244c05847fc8ed67779b7f5c67ef88a6a823c23b"
+      },
+      "function_sha256": "ec1b6583dd12dc1e45ddadcf5be5338695d18db4e7f9bcfff6979ce98fa5162c"
+    },
+    {
+      "function": "require_current",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\decision_revision_hook.py",
+        "sha256": "a62bcb9d621247f01255731a244c05847fc8ed67779b7f5c67ef88a6a823c23b"
+      },
+      "function_sha256": "f0d1f5f26b13297790ce56f9ad7bb8a5e54176b546866e322526c8a8d27855d0"
+    },
+    {
+      "function": "refresh_for_decision",
+      "source": {
+        "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\orchestration_direct_20261101\\decision_revision_hook.py",
+        "sha256": "a62bcb9d621247f01255731a244c05847fc8ed67779b7f5c67ef88a6a823c23b"
+      },
+      "function_sha256": "95e0991cd6640cb0156323ce5a9615240a9fe6c00b3fbaa58bd3ab59270fcdd1"
+    }
+  ],
+  "copied_module_sha256": "72c3a8cb11e2821a2e65845e216ba65b1b3a6b5ba5a6f9b9dc390cc20af3445e",
+  "business_function_bodies_unchanged": true,
+  "newline_normalization": "Original function bodies normalized CRLF to LF; UTF8 bytes written without shell newline translation"
+}

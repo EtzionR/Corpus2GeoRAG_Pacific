@@ -1,0 +1,111 @@
+{
+  "red": {
+    "result": "FAILED as expected before implementation",
+    "case": "log_raise",
+    "actual_exit": 0,
+    "unsafe_success_returned": true
+  },
+  "focused": {
+    "command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_guard_process_stop.py",
+    "passed": 8,
+    "seconds": 12.81,
+    "exit_code": 0
+  },
+  "full_package": {
+    "command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_journal_v3.py tests/test_journal_authority.py tests/test_journal_recovery_v3.py tests/test_track_integration.py tests/test_storage_projection.py tests/test_default_edge_index.py tests/test_journal_v3_bounds_extra.py tests/test_v3_review_r2.py tests/test_export_memory_lifetime.py tests/test_resource_sqlite_gzip.py tests/test_two_volume_caller.py tests/test_guard_process_stop.py",
+    "passed": 113,
+    "seconds": 64.21,
+    "exit_code": 0
+  },
+  "durable_record_run": "Final focused run used a new, previously nonexistent guard_subprocess_evidence_0001 basetemp. Never reuse that existing directory for a rerun.",
+  "durable_record_result": {
+    "passed": 8,
+    "seconds": 12.93,
+    "exit_code": 0
+  },
+  "subprocesses": [
+    {
+      "mode": "log_raise",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi0\\process_result.json"
+    },
+    {
+      "mode": "log_hang",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi1\\process_result.json"
+    },
+    {
+      "mode": "sample_rss",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi2\\process_result.json"
+    },
+    {
+      "mode": "sample_disk",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi3\\process_result.json"
+    },
+    {
+      "mode": "sample_and_log",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi4\\process_result.json"
+    },
+    {
+      "mode": "sync_limit",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi5\\process_result.json"
+    },
+    {
+      "mode": "sync_sampling",
+      "exit_code": 83,
+      "work_started": true,
+      "success_returned": false,
+      "success_receipt": false,
+      "stdout": "",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_fault_exits_the_whole_chi6\\process_result.json"
+    },
+    {
+      "mode": "healthy",
+      "exit_code": 0,
+      "work_started": true,
+      "success_returned": true,
+      "success_receipt": true,
+      "stdout": "SUCCESS_RETURNED\n",
+      "stderr": "",
+      "evidence": "guard_subprocess_evidence_0001\\test_healthy_short_child_can_f0\\process_result.json"
+    }
+  ],
+  "environment_note": "Preexisting pyreadline3 Console destructor WinError 0xc0000008 after pytest exit 0; real fault children exit via os._exit(83).",
+  "no_real_model": true,
+  "policy_changed": false
+}

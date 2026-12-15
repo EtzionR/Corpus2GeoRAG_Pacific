@@ -1,0 +1,56 @@
+{
+  "status": "V3_SOURCE_EVIDENCE_CORRECTION_FOR_REVIEW_NO_ACTIVE_PROMOTION",
+  "units": [
+    {
+      "order_index": 0,
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\cpu_trigram_inputs_v1\\ordinary_pool_bridge_v3\\unit_0000_pool.json",
+      "sha256": "711cadc3ca5d0fd27a0845c42320876eeb24d802cc60f8755ce063354317c504",
+      "route_counts": {
+        "DATE_DEFERRED": 21,
+        "ORDINARY_MODEL_INPUT": 80,
+        "EVENT_SEPARATE": 5,
+        "PROTECTED_EXACT": 30
+      }
+    },
+    {
+      "order_index": 1,
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\cpu_trigram_inputs_v1\\ordinary_pool_bridge_v3\\unit_0001_pool.json",
+      "sha256": "a312829a61e60b607119deec28ac0fbac4152c34f003038d60da331a1e082ddf",
+      "route_counts": {
+        "ORDINARY_MODEL_INPUT": 60,
+        "PROTECTED_EXACT": 6,
+        "EVENT_SEPARATE": 3,
+        "DATE_DEFERRED": 21
+      }
+    },
+    {
+      "order_index": 2,
+      "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\cpu_trigram_inputs_v1\\ordinary_pool_bridge_v3\\unit_0002_pool.json",
+      "sha256": "624a02afa9f28a1cd8919d0a911aa508163184c1932c139328961b4fd547e6ac",
+      "route_counts": {
+        "ORDINARY_MODEL_INPUT": 69,
+        "DATE_DEFERRED": 25,
+        "PROTECTED_EXACT": 25,
+        "EVENT_SEPARATE": 2
+      }
+    }
+  ],
+  "occurrences": 347,
+  "protected_exact": 61,
+  "c1_handoff_sha256": "05351ba5688efa17f4ccdcc68f9077c4eb9218ad536d5d08400ed9cb4c231a80",
+  "source_bridge_superseded": "D:\\Projects\\GeoAI-incremental-dev-20261101\\cpu_trigram_inputs_v1\\ordinary_pool_bridge_v2",
+  "entrypoint": "adopt_source_evidence.adopt_source_evidence(base_pool, explicit_same_source_descriptor)",
+  "preparation": "Use base_bridge_cpu_pool.prepare_pool(source), then adopt supplied source evidence before E2 core/merge.",
+  "model_calls": 0,
+  "network_calls": 0,
+  "alias_enrichment_calls": 0,
+  "old_learned_decisions_reused": false,
+  "active_promotion": false,
+  "thresholds_changed": false,
+  "code_sha256": {
+    "adopt_source_evidence.py": "455774877020925b41d110c77ec65597afaa000698bff0465bd4674af3c69606",
+    "verify_source_regressions.py": "36596f5e5947ced67bdcde93fb82c75be5dbfb3a670557e509bfc2dfd3a8e1c6",
+    "base_bridge_cpu_pool.py": "9abbd528f4c6fea1e6aa32b6d1e47105e04696e7f18eb20d5dd32912cfbf1237"
+  },
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

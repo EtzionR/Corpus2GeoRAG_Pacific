@@ -1,0 +1,29 @@
+{
+  "status": "SOURCE_ONLY_COMPLETION_DONE_DB_NOT_WRITTEN",
+  "data_input": "daniel_partof_20261103",
+  "source_input_sha256": "d85fd8896d119b75487c198ffc66d8d94336af1546c7f1a639786f3819b55cf8",
+  "requested_QIDs": 4821,
+  "previously_covered_QIDs": 198,
+  "now_covered_QIDs": 2930,
+  "new_supported_QIDs": 2732,
+  "missing_QIDs": 1891,
+  "missing_reasons": {
+    "NO_COMPLETE_SAME_ID_SOURCE_WITHIN_DECLARED_SCOPE": 1891
+  },
+  "new_record_providers": {
+    "BIGQUERY": 778,
+    "WIKIDATA": 1954
+  },
+  "registry_ref": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\native_registry_0001\\native_registry.json",
+    "sha256": "0b2555aaeb06717ac78cbbb3e6a455776347bfed8138b24fda534ffd99cf6f9c"
+  },
+  "registry_logical_bytes": 319602408,
+  "network_requests": 0,
+  "source_receipts": 12,
+  "full_corpus_frozen": true,
+  "batch0_unchanged": true,
+  "semantic_event_question_pending": true,
+  "free_C": 24655364096,
+  "next_gate": "reduced downstream reuse and exact writer value/capacity check before DB"
+}

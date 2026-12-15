@@ -1,0 +1,586 @@
+{
+  "scope": "PURPOSEFUL_BOUNDARY_SAMPLE_NOT_RANDOM_ACCURACY_ESTIMATE",
+  "plan": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_audit_0001\\PLAN.json",
+    "sha256": "f670e9effffebc13a169a2f581a6e0e501c0be7c3d29e0237073e422e20a00bb"
+  },
+  "raw_units_unchanged": [
+    {
+      "index": 12,
+      "old": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof100_organized_v2\\fresh_cpu-1\\generation\\units\\12\\sealed\\unit.private.json",
+        "sha256": "585035ecf84ac06b2f499a1232553de065b0c8e3206af7fce0776336e92c5d6c"
+      },
+      "new": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\12\\sealed\\unit.private.json",
+        "sha256": "678a4c70c468c900554ff8a74c89a06d30ac18a5f24f9fd384f90f27de171596"
+      },
+      "raw_members_equal": true
+    },
+    {
+      "index": 240,
+      "old": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_v1\\fresh_cpu-1\\generation\\remaining\\units\\140\\sealed\\unit.private.json",
+        "sha256": "ab1b050a0257cae56f18677c4de5413383ba2fc8a1195599c5be1b467493f0ac"
+      },
+      "new": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\240\\sealed\\unit.private.json",
+        "sha256": "2d14a33a9802246d117f22696bea3a2d8ef869e675370288605263f676e43a54"
+      },
+      "raw_members_equal": true
+    },
+    {
+      "index": 441,
+      "old": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_resume1\\fresh_cpu-1\\generation\\remaining\\units\\341\\sealed\\unit.private.json",
+        "sha256": "15ec45662ed40543d86b2261bdc1c1fad17edfc716e225df901b93f1999a27bd"
+      },
+      "new": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\441\\sealed\\unit.private.json",
+        "sha256": "b79871b2521a5f403a9548eee88384b81b421ad23fc0d04efddd147b677e618e"
+      },
+      "raw_members_equal": true
+    }
+  ],
+  "examples": [
+    {
+      "input_row": 68131,
+      "page": 778138,
+      "occurrence_id": "mention-36f40d720d52be3e4d75e087cf7c1a9699cc2aaafeacbdba54f35278040334af",
+      "NER": "MISC",
+      "raw_word": "Battle of",
+      "retained_text": "The Battle of Tarawa was the first American offensive in the critical Central Pacific region. It was also the first time in the Pacific War that the United States faced serious Japanese opposition to an amphibious landing. Previous landings had met little to no initial resistance, but on Tarawa the 4,500 Japanese defenders were well supplied and well prepared, and they fought almost to the last man, exacting a heavy toll on the United States Marine Corps.",
+      "before_qid": "Q700705",
+      "after_qid": "Q250309",
+      "pending": false,
+      "decision_evidence": {
+        "correction": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_audit_0001\\units\\12.json",
+          "sha256": "e19c4d2112959c84ad111bdcf2420ca3d5f665d22d5851c042d40ff44498d25c"
+        },
+        "decision": "ACCEPTED_IDENTITY",
+        "method": "native-event-visible-context-correction-v1",
+        "none_decision": false,
+        "previous_decision": {
+          "qid": "Q700705",
+          "status": "IDENTITY",
+          "surface": "Battle of"
+        },
+        "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+        "source_route": "SOURCE_CONTEXT_CORRECTION",
+        "verified_visible_surface": {
+          "local_span": [
+            4,
+            20
+          ],
+          "raw_span": [
+            3689,
+            3705
+          ],
+          "text": "Battle of Tarawa"
+        }
+      },
+      "proposal": {
+        "after": {
+          "end": 20,
+          "proof": {
+            "canonical_qids": [
+              "Q250309"
+            ],
+            "links": [],
+            "original_local_span": [
+              4,
+              13
+            ],
+            "original_raw_span": [
+              3689,
+              3698
+            ],
+            "original_surface": "Battle of",
+            "version": "native-event-visible-context-correction-v1",
+            "visible_text": "Battle of Tarawa"
+          },
+          "qid": "Q250309",
+          "raw_span": [
+            3689,
+            3705
+          ],
+          "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+          "start": 4,
+          "status": "IDENTITY",
+          "surface": "Battle of Tarawa"
+        },
+        "before": {
+          "qid": "Q700705",
+          "status": "IDENTITY",
+          "surface": "Battle of"
+        },
+        "changed": true,
+        "context": "The Battle of Tarawa was the first American offensive in the critical Central Pacific region. It was also the first time in the Pacific War that the United States faced serious Japanese opposition to an amphibious landing. Previous landings had met litt",
+        "input_row": 68131,
+        "occurrence_id": "mention-36f40d720d52be3e4d75e087cf7c1a9699cc2aaafeacbdba54f35278040334af",
+        "original_group_id": "group_c02d520519a25623eebf31c7e15a2c7f4f31353a773a6909c6cf7215453b9029",
+        "source": {
+          "path": "D:\\Projects\\GeoAI-simplified-agent-20261030\\Data\\external\\simplified_agent_20261030\\page_acquisition\\raw\\page-01651.txt",
+          "sha256": "26dec21a9443f5ae0ee0765f08aa6f3726dcab030b275d79295f00ffc8d36a7f"
+        },
+        "source_ledger": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof100_organized_v2\\fresh_cpu-1\\generation\\units\\12\\source\\candidate_inputs_0001\\ledger.json",
+          "sha256": "cdb7764ded230aa7bd8c1ebf2ddb2853366448c852bccd00e7faad72ac7cf21e"
+        },
+        "source_pool": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof100_organized_v2\\fresh_cpu-1\\generation\\units\\12\\source_pool.json",
+          "sha256": "2b1507446a1e758f6c76ca6047fce4c833e91e918f11a304ee776fcd2886d0f1"
+        }
+      },
+      "immutable_raw_row_sha256": "ea6d59e5be09959721bdec6be339c14daf777f0144e1ca5488ac7a58b7009af3",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\12\\sealed\\unit.private.json",
+        "sha256": "678a4c70c468c900554ff8a74c89a06d30ac18a5f24f9fd384f90f27de171596"
+      }
+    },
+    {
+      "input_row": 68590,
+      "page": 778138,
+      "occurrence_id": "mention-60afabe6c3c75d5e2f4135d8699e9547f6ed9ca5e2b431450746dfb17c11ff02",
+      "NER": "MISC",
+      "raw_word": "Battle of",
+      "retained_text": "Following the battle, the 2nd Marine Division was shipped to Hawaii, leaving the 2nd Battalion, 6th Marine Regiment behind to clear the battlefield of ordnance, provide security for the Seabees rebuilding the airstrip and aid in the burial detail. The 2nd Marine Division remained in Hawaii for six months, refitting and training, until called upon for its next major amphibious landing, the Battle of Saipan in the Marianas in June 1944.",
+      "before_qid": "Q700705",
+      "after_qid": "Q700705",
+      "pending": false,
+      "decision_evidence": {
+        "correction": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_audit_0001\\units\\12.json",
+          "sha256": "e19c4d2112959c84ad111bdcf2420ca3d5f665d22d5851c042d40ff44498d25c"
+        },
+        "decision": "ACCEPTED_IDENTITY",
+        "method": "native-event-visible-context-correction-v1",
+        "none_decision": false,
+        "previous_decision": {
+          "qid": "Q700705",
+          "status": "IDENTITY",
+          "surface": "Battle of"
+        },
+        "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+        "source_route": "SOURCE_CONTEXT_CORRECTION",
+        "verified_visible_surface": {
+          "local_span": [
+            392,
+            408
+          ],
+          "raw_span": [
+            41476,
+            41492
+          ],
+          "text": "Battle of Saipan"
+        }
+      },
+      "proposal": {
+        "after": {
+          "end": 408,
+          "proof": {
+            "canonical_qids": [
+              "Q700705"
+            ],
+            "links": [
+              {
+                "anchor_end": 41492,
+                "anchor_start": 41476,
+                "anchor_text": "Battle of Saipan",
+                "candidate_qids": [
+                  "Q700705"
+                ],
+                "link_origin": "RAW_DIRECT_LINK",
+                "raw_end": 41494,
+                "raw_start": 41474,
+                "section_heading": "Aftermath",
+                "source_scope": "ALL_RAW_SOURCE_SECTIONS",
+                "status": "IN",
+                "target_title": "Battle of Saipan"
+              }
+            ],
+            "original_local_span": [
+              392,
+              401
+            ],
+            "original_raw_span": [
+              41476,
+              41485
+            ],
+            "original_surface": "Battle of",
+            "version": "native-event-visible-context-correction-v1",
+            "visible_text": "Battle of Saipan"
+          },
+          "qid": "Q700705",
+          "raw_span": [
+            41476,
+            41492
+          ],
+          "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+          "start": 392,
+          "status": "IDENTITY",
+          "surface": "Battle of Saipan"
+        },
+        "before": {
+          "qid": "Q700705",
+          "status": "IDENTITY",
+          "surface": "Battle of"
+        },
+        "changed": true,
+        "context": " burial detail. The 2nd Marine Division remained in Hawaii for six months, refitting and training, until called upon for its next major amphibious landing, the Battle of Saipan in the Marianas in June 1944.",
+        "input_row": 68590,
+        "occurrence_id": "mention-60afabe6c3c75d5e2f4135d8699e9547f6ed9ca5e2b431450746dfb17c11ff02",
+        "original_group_id": "group_c02d520519a25623eebf31c7e15a2c7f4f31353a773a6909c6cf7215453b9029",
+        "source": {
+          "path": "D:\\Projects\\GeoAI-simplified-agent-20261030\\Data\\external\\simplified_agent_20261030\\page_acquisition\\raw\\page-01651.txt",
+          "sha256": "26dec21a9443f5ae0ee0765f08aa6f3726dcab030b275d79295f00ffc8d36a7f"
+        },
+        "source_ledger": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof100_organized_v2\\fresh_cpu-1\\generation\\units\\12\\source\\candidate_inputs_0001\\ledger.json",
+          "sha256": "cdb7764ded230aa7bd8c1ebf2ddb2853366448c852bccd00e7faad72ac7cf21e"
+        },
+        "source_pool": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof100_organized_v2\\fresh_cpu-1\\generation\\units\\12\\source_pool.json",
+          "sha256": "2b1507446a1e758f6c76ca6047fce4c833e91e918f11a304ee776fcd2886d0f1"
+        }
+      },
+      "immutable_raw_row_sha256": "5ad5cca432a7c7076741e0589b8c95940636a2250318f246bc94d09f6851c986",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\12\\sealed\\unit.private.json",
+        "sha256": "678a4c70c468c900554ff8a74c89a06d30ac18a5f24f9fd384f90f27de171596"
+      }
+    },
+    {
+      "input_row": 48068,
+      "page": 4986,
+      "occurrence_id": "mention-b23baecdde0f2036a1b10ed14ea8d49258669c538b17fc57644e9e497f6b3ef1",
+      "NER": "MISC",
+      "raw_word": "Battle of Iwo Jima",
+      "retained_text": "The Americans suffered some 48,000 casualties, not including some 33,000 non-battle casualties (psychiatric, injuries, illnesses), of whom over 12,000 were killed or missing. Killed in action were 4,907 Navy, 4,675 Army, and 2,938 Marine Corps personnel; while 13,708 marines were wounded. when excluding naval losses at sea and losses on the surrounding islands (such as Ie Shima), 6,316 killed and over 30,000 wounded occurred on Okinawa proper. Other authors such as John Keegan have come up with higher numbers. The battle caused more than twice the number of American casualties than both the Guadalcanal Campaign and Battle of Iwo Jima combined, with the Japanese kamikaze effort causing the American Navy to suffer more casualties than any previous engagement in the Atlantic or Pacific.",
+      "before_qid": "Q180182",
+      "after_qid": "Q180182",
+      "pending": false,
+      "decision_evidence": {
+        "decision": "ACCEPTED_IDENTITY",
+        "global_completeness_claim": false,
+        "group_proposal": {
+          "A": {
+            "reason": "LENGTH_FLOOR_AND_MARGIN",
+            "selected": [
+              "Q180182"
+            ],
+            "status": "IDENTITY"
+          },
+          "B_ids": [
+            "Q180182"
+          ],
+          "eligible_routes": {
+            "Q180182": [
+              "trigram_raw_length",
+              "trigram_entity_prefix"
+            ]
+          },
+          "global_completeness_claim": false,
+          "qid": "Q180182",
+          "reason": "UNIQUE_HIGHEST_ELIGIBLE_TRIGRAM",
+          "selected": [
+            "Q180182"
+          ],
+          "status": "IDENTITY"
+        },
+        "identity_acceptance_distinct_from_consumer_population": true,
+        "model_calls": 0,
+        "none_decision": false,
+        "none_scope": "DECLARED_CANDIDATE_POOL_ONLY",
+        "policy_sha256": "bbf3329f1a560946b6f82cf48c964d3b5fcce6211bbc291f0391a1f8117e6ac5",
+        "policy_version": "owner-approved-trigram-length-prefix-v1-20261102",
+        "scope_hold_reasons": [],
+        "source_route": "ORDINARY_MODEL_INPUT"
+      },
+      "proposal": null,
+      "immutable_raw_row_sha256": "d2dc4a61bd692d017a7b6a5a559d56c0a7cad904205ed710952c653481532f4a",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\240\\sealed\\unit.private.json",
+        "sha256": "2d14a33a9802246d117f22696bea3a2d8ef869e675370288605263f676e43a54"
+      }
+    },
+    {
+      "input_row": 48725,
+      "page": 4986,
+      "occurrence_id": "mention-2bcb63a1332eaf574cfa5069547412a1c7bc6b485f471d0c77d0005d0fc65f23",
+      "NER": "LOC",
+      "raw_word": "Iwo Jima",
+      "retained_text": "Some of the other islands that saw major battles in World War II, such as Iwo Jima, were uninhabited or had been evacuated. Okinawa, by contrast, had a large indigenous civilian population; US Army records from the planning phase of the operation made the assumption that Okinawa was home to about 300,000 civilians. The official US Tenth Army count for the 82-day campaign is a total of 142,058 recovered enemy bodies (including those civilians pressed into service by the Imperial Japanese Army), with the deduction made that about 42,000 were non-uniformed civilians who had been killed in the crossfire. Okinawa Prefecture's estimate is over 100,000 losses.",
+      "before_qid": "Q180182",
+      "after_qid": null,
+      "pending": true,
+      "decision_evidence": null,
+      "proposal": {
+        "after": {
+          "end": 82,
+          "proof": {
+            "links": [
+              {
+                "anchor_end": 95136,
+                "anchor_start": 95128,
+                "anchor_text": "Iwo Jima",
+                "candidate_qids": [
+                  "Q180182"
+                ],
+                "link_origin": "RAW_DIRECT_LINK",
+                "raw_end": 95138,
+                "raw_start": 95107,
+                "section_heading": "Civilian losses, suicides, and atrocities",
+                "source_scope": "ALL_RAW_SOURCE_SECTIONS",
+                "status": "IN",
+                "target_title": "Battle of Iwo Jima"
+              }
+            ],
+            "original_local_span": [
+              74,
+              82
+            ],
+            "original_raw_span": [
+              95128,
+              95136
+            ],
+            "original_surface": "Iwo Jima",
+            "version": "native-event-visible-context-correction-v1"
+          },
+          "qid": null,
+          "raw_span": [
+            95128,
+            95136
+          ],
+          "reason": "SOURCE_EVENT_ROLE_CONFLICT",
+          "start": 74,
+          "status": "PENDING",
+          "surface": "Iwo Jima"
+        },
+        "before": {
+          "qid": "Q180182",
+          "status": "IDENTITY",
+          "surface": "Iwo Jima"
+        },
+        "changed": true,
+        "context": "Some of the other islands that saw major battles in World War II, such as Iwo Jima, were uninhabited or had been evacuated. Okinawa, by contrast, had a large indigenous civilian population; US Army records from the planning phase of the operation made the assumption that Okinawa was home to about 300,000 civilians. The o",
+        "input_row": 48725,
+        "occurrence_id": "mention-2bcb63a1332eaf574cfa5069547412a1c7bc6b485f471d0c77d0005d0fc65f23",
+        "original_group_id": "group_463a665c1a9deca2cb73cc0e7a05d363422e13b2c013657a3a2bdf33d29cad30",
+        "source": {
+          "path": "D:\\Projects\\GeoAI-simplified-agent-20261030\\Data\\external\\simplified_agent_20261030\\page_acquisition\\raw\\page-01292.txt",
+          "sha256": "6a6d5e9c7ecb9235eb931220804094dbff85d273304c2ceaf3144c83dd5d8f2a"
+        },
+        "source_ledger": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_v1\\fresh_cpu-1\\generation\\remaining\\units\\140\\source\\candidate_inputs_0001\\ledger.json",
+          "sha256": "cb463bfd9e2eb647524e53481f67d504ddc46575b00a895838c5ebd57190c1ca"
+        },
+        "source_pool": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_v1\\fresh_cpu-1\\generation\\remaining\\units\\140\\source_pool.json",
+          "sha256": "15c9b67b93a67503b92eb6a3fd2350169c820c4803adda656649769db5b52faf"
+        }
+      },
+      "immutable_raw_row_sha256": "497452fbf487102c979ccd402c470f2c31a6356842a6f83dcc984013381cfab5",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\240\\sealed\\unit.private.json",
+        "sha256": "2d14a33a9802246d117f22696bea3a2d8ef869e675370288605263f676e43a54"
+      }
+    },
+    {
+      "input_row": 146995,
+      "page": 159895,
+      "occurrence_id": "mention-0fb46d8593b8401657cba174b9961c46842091ec5ccba16bb3e8251f9f27e2fa",
+      "NER": "MISC",
+      "raw_word": "Doolittle Raid",
+      "retained_text": "On the ground, the raid killed around 50 people and injured 400. The physical damage was minimal, but the raid had major psychological effects. In the United States, it raised morale. In Japan, it raised fear and doubt about the ability of military leaders to defend the home islands, but the bombing and strafing of civilians created a desire for retribution—this was exploited for propaganda purposes. The raid also pushed forward Admiral Isoroku Yamamoto's plans to attack Midway Island in the Central Pacific—an attack that turned into a decisive defeat of the Imperial Japanese Navy (IJN) by the US Navy in the Battle of Midway in June 1942. The consequences of the Doolittle Raid were most severely felt in China: in reprisal for the raid, the Japanese launched the Zhejiang-Jiangxi campaign.",
+      "before_qid": "Q366547",
+      "after_qid": "Q713516",
+      "pending": false,
+      "decision_evidence": {
+        "correction": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_audit_0001\\units\\441.json",
+          "sha256": "4f88a7e1ea523f7b0496842e9afce767300b82f638e46b8453c3b80a7da13f2e"
+        },
+        "decision": "ACCEPTED_IDENTITY",
+        "method": "native-event-visible-context-correction-v1",
+        "none_decision": false,
+        "previous_decision": {
+          "qid": "Q366547",
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+        "source_route": "SOURCE_CONTEXT_CORRECTION",
+        "verified_visible_surface": {
+          "local_span": [
+            671,
+            685
+          ],
+          "raw_span": [
+            5361,
+            5375
+          ],
+          "text": "Doolittle Raid"
+        }
+      },
+      "proposal": {
+        "after": {
+          "end": 685,
+          "proof": {
+            "canonical_qids": [
+              "Q713516"
+            ],
+            "links": [],
+            "original_local_span": [
+              671,
+              685
+            ],
+            "original_raw_span": [
+              5361,
+              5375
+            ],
+            "original_surface": "Doolittle Raid",
+            "version": "native-event-visible-context-correction-v1",
+            "visible_text": "Doolittle Raid"
+          },
+          "qid": "Q713516",
+          "raw_span": [
+            5361,
+            5375
+          ],
+          "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+          "start": 671,
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "before": {
+          "qid": "Q366547",
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "changed": true,
+        "context": "c—an attack that turned into a decisive defeat of the Imperial Japanese Navy (IJN) by the US Navy in the Battle of Midway in June 1942. The consequences of the Doolittle Raid were most severely felt in China: in reprisal for the raid, the Japanese launched the Zhejiang-Jiangxi campaign.",
+        "input_row": 146995,
+        "occurrence_id": "mention-0fb46d8593b8401657cba174b9961c46842091ec5ccba16bb3e8251f9f27e2fa",
+        "original_group_id": "group_729c5af51842e5b51aa81db3ee32fe979d65a037dbd5e4aa1ca2d7cb8cd6f219",
+        "source": {
+          "path": "D:\\Projects\\GeoAI-simplified-agent-20261030\\Data\\external\\simplified_agent_20261030\\page_acquisition\\raw\\page-03808.txt",
+          "sha256": "9eacf21b50afe90f2cd7bf5635e5e5c11143ac56f3d10e66aa544ef37502d303"
+        },
+        "source_ledger": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_resume1\\fresh_cpu-1\\generation\\remaining\\units\\341\\source\\candidate_inputs_0001\\ledger.json",
+          "sha256": "0e74d6e007b610520ef32ad243e1cdce216b59d4e14797d7c1209cc4a1b0f940"
+        },
+        "source_pool": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_resume1\\fresh_cpu-1\\generation\\remaining\\units\\341\\source_pool.json",
+          "sha256": "d90c4099703ba6d4347ab82beed936f22cfed76257084b72babde246c2efb319"
+        }
+      },
+      "immutable_raw_row_sha256": "1037631bb5313bfa283b44596d6693f46cb9d1dc9a43e31804a877d19f39a320",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\441\\sealed\\unit.private.json",
+        "sha256": "b79871b2521a5f403a9548eee88384b81b421ad23fc0d04efddd147b677e618e"
+      }
+    },
+    {
+      "input_row": 147472,
+      "page": 159895,
+      "occurrence_id": "mention-8d7c586c01f877f1167055ce88c4bbf1fa5d5e7351fd0f9ab2071b6d0d2bb9fd",
+      "NER": "MISC",
+      "raw_word": "Doolittle Raid",
+      "retained_text": "Following the Doolittle Raid, most of the B-25 crews who had reached China eventually found safety with the help of Chinese civilians and soldiers.",
+      "before_qid": "Q366547",
+      "after_qid": "Q713516",
+      "pending": false,
+      "decision_evidence": {
+        "correction": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_audit_0001\\units\\441.json",
+          "sha256": "4f88a7e1ea523f7b0496842e9afce767300b82f638e46b8453c3b80a7da13f2e"
+        },
+        "decision": "ACCEPTED_IDENTITY",
+        "method": "native-event-visible-context-correction-v1",
+        "none_decision": false,
+        "previous_decision": {
+          "qid": "Q366547",
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+        "source_route": "SOURCE_CONTEXT_CORRECTION",
+        "verified_visible_surface": {
+          "local_span": [
+            14,
+            28
+          ],
+          "raw_span": [
+            37269,
+            37283
+          ],
+          "text": "Doolittle Raid"
+        }
+      },
+      "proposal": {
+        "after": {
+          "end": 28,
+          "proof": {
+            "canonical_qids": [
+              "Q713516"
+            ],
+            "links": [],
+            "original_local_span": [
+              14,
+              28
+            ],
+            "original_raw_span": [
+              37269,
+              37283
+            ],
+            "original_surface": "Doolittle Raid",
+            "version": "native-event-visible-context-correction-v1",
+            "visible_text": "Doolittle Raid"
+          },
+          "qid": "Q713516",
+          "raw_span": [
+            37269,
+            37283
+          ],
+          "reason": "PROVEN_SOURCE_CANONICAL_EVENT_NAME",
+          "start": 14,
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "before": {
+          "qid": "Q366547",
+          "status": "IDENTITY",
+          "surface": "Doolittle Raid"
+        },
+        "changed": true,
+        "context": "Following the Doolittle Raid, most of the B-25 crews who had reached China eventually found safety with the help of Chinese civilians and soldiers.",
+        "input_row": 147472,
+        "occurrence_id": "mention-8d7c586c01f877f1167055ce88c4bbf1fa5d5e7351fd0f9ab2071b6d0d2bb9fd",
+        "original_group_id": "group_729c5af51842e5b51aa81db3ee32fe979d65a037dbd5e4aa1ca2d7cb8cd6f219",
+        "source": {
+          "path": "D:\\Projects\\GeoAI-simplified-agent-20261030\\Data\\external\\simplified_agent_20261030\\page_acquisition\\raw\\page-03808.txt",
+          "sha256": "9eacf21b50afe90f2cd7bf5635e5e5c11143ac56f3d10e66aa544ef37502d303"
+        },
+        "source_ledger": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_resume1\\fresh_cpu-1\\generation\\remaining\\units\\341\\source\\candidate_inputs_0001\\ledger.json",
+          "sha256": "0e74d6e007b610520ef32ad243e1cdce216b59d4e14797d7c1209cc4a1b0f940"
+        },
+        "source_pool": {
+          "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\candidate_p05\\runs\\jobs\\partof521_organized_resume1\\fresh_cpu-1\\generation\\remaining\\units\\341\\source_pool.json",
+          "sha256": "d90c4099703ba6d4347ab82beed936f22cfed76257084b72babde246c2efb319"
+        }
+      },
+      "immutable_raw_row_sha256": "2c5f42df77c1b6c6595eec06d512bae8c7e90649cf2018dcffe4d4ec88aa29a1",
+      "corrected_unit": {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104\\context_apply_0002\\units\\441\\sealed\\unit.private.json",
+        "sha256": "b79871b2521a5f403a9548eee88384b81b421ad23fc0d04efddd147b677e618e"
+      }
+    }
+  ],
+  "model_DB_written": false,
+  "export_readback_not_yet_run": true,
+  "limitation": "A source link can contradict island context; that case remains pending, never reassigned by majority or geometry."
+}

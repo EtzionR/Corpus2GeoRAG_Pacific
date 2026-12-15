@@ -1,0 +1,21 @@
+{
+  "tests": [
+    {
+      "command": "python -B -m pytest -q --tb=short -p no:cacheprovider tests/test_journal_v3.py tests/test_journal_authority.py tests/test_journal_recovery_v3.py tests/test_track_integration.py tests/test_storage_projection.py tests/test_default_edge_index.py tests/test_journal_v3_bounds_extra.py tests/test_v3_review_r2.py",
+      "exit_code": 0,
+      "passed": 86,
+      "seconds": 44.74
+    },
+    {
+      "command": "python -B -c \"import sys,pytest;sys.path.insert(0,'tests');raise SystemExit(pytest.main(['-q','--tb=short','-p','no:cacheprovider','C:/Users/User/Documents/Codex/2026-11-04/task/test_v3_independent.py','-k','not test_repro']))\"",
+      "exit_code": 0,
+      "passed": 10,
+      "deselected": 2,
+      "seconds": 10.92
+    }
+  ],
+  "deselection_reason": "The two original independent repros assert the OLD defects occur; r2 replaces them with fixed-behavior regressions in test_v3_review_r2.py.",
+  "red_phase": "Initial BOM regression failed as expected before the patch. Four invalid-input assertions initially used the wrong exception base; corrected to include ijson JSONError, not changed parser behavior.",
+  "environment_note": "Both successful commands printed preexisting pyreadline3 Console destructor WinError 0xc0000008 after pytest success; process exit codes were zero.",
+  "full_data_or_memory_test": false
+}

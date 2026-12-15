@@ -1,0 +1,85 @@
+{
+  "callable": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\routes\\check_routes.py",
+    "sha256": "affd6dfada687a0a073a9090f22b6b5f3388f6f0597df530e96724fc5b8955cd"
+  },
+  "canonical_completion_adopted": false,
+  "code_diff": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\checker_v1_to_v2.diff",
+    "sha256": "c54ab30957fc7369a0bc69d4f6baac02016a3a00a6238f08186b375d83e040bf"
+  },
+  "counts": {
+    "DATE": 13205,
+    "Event": 578,
+    "context": 243,
+    "occurrences": 72547,
+    "routes_complete_units": 269,
+    "units": 269
+  },
+  "diagnosis": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\membership_diagnosis.json",
+    "sha256": "fe52f33b4903a8938a01a8b2f81c9daff673344c7a3b3568d8757bf62838167e"
+  },
+  "entrypoint": "run_frontier(spec, new_output_directory)",
+  "exact_change": "Event membership uses exact uppercase EVENT_ prefix, matching route_completion_v2; free-form source-target names no longer create Event routes.",
+  "full_pipeline_completion_claim": false,
+  "identity_changes": 0,
+  "independent_verification": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\independent_verification.json",
+    "sha256": "93441bb011f5b6572036edd7a3cd0d98517b6a6a2f0ced6d61d032b089913b70"
+  },
+  "input_spec": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\spec_frozen269.json",
+    "sha256": "ff7114930737cd63c3ae13e6bf199fc21c7f67f682d5dbe0bbd46333d557e54b"
+  },
+  "integration_actions": [
+    "Select this callable descriptor and route_completion_v2 descriptor instead of v1. API is unchanged.",
+    "Reuse verified269 route handoff and its unchanged frozen frontier; bind existing verified consumer through the INTEGRATION-owned eligibility/adoption stage.",
+    "Preserve prior incomplete eligibility output; use a new generation if executing again. This E2 check did not mutate canonical completion state."
+  ],
+  "live_state_writes": false,
+  "membership_correction": {
+    "affected_units": 5,
+    "false_positives_removed": 6,
+    "new": 578,
+    "old": 584,
+    "original_outcomes_unchanged": true
+  },
+  "originals": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\input_provenance.json",
+    "sha256": "ab70199bd6410998e11a47eb858c728bbbebb54bce67b3900fe1590db30f01ad"
+  },
+  "publication": false,
+  "required_route_validator": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\routes\\route_completion_v2.py",
+    "sha256": "f2a4d2d4ce34ef32b3ba60be13557f3d99d14a1b0d9e2ac6bda7a0c681ab2689"
+  },
+  "source_scope_changes": 0,
+  "status": "READY_VERIFIED269_E2_EVENT_MEMBERSHIP_FIX_V2",
+  "terminal_outcomes": {
+    "context_route:UNRESOLVED": 243,
+    "date_route:UNRESOLVED": 13205,
+    "event_route:RESOLVED": 578
+  },
+  "tests": {
+    "all_six_real_false_positives_excluded": true,
+    "files": [
+      {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\tests\\test_routes.py",
+        "sha256": "deec459c4d2a27c02604144461ab73039a79cf50ec0c0b65ba6c846c9709100e"
+      },
+      {
+        "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\tests\\test_event_membership.py",
+        "sha256": "7cac36ded749e6f3121193ed2cce7139a5148de5e906fb0f9a4a1031c8bb1ef1"
+      }
+    ],
+    "passed": 9,
+    "pre_fix_failed_regressions": 3,
+    "valid_EVENT_tags_retained": true
+  },
+  "verified_route_handoff": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-5\\frontier_route_checks_v2\\frozen269_0001\\route_completion_handoff.json",
+    "sha256": "3f602100ff03894ae09a609a2f21a18afe15b2700cfb6108e9a05d9bbe82da6c"
+  },
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

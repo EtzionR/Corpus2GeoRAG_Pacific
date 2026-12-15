@@ -1,0 +1,224 @@
+{
+  "status": "INACTIVE_CANDIDATE_TESTED_WITH_FIXTURE_LIMITS_FULL_RUN_BLOCKED",
+  "recorded_utc": "2026-11-06T05:03:02.129072+00:00",
+  "original_code_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_context_corrections_20261104",
+  "candidate_code_root": "D:\\Projects\\GeoAI-production-rules-20261106",
+  "changes": [
+    {
+      "path": "correct_identities.py",
+      "before_sha256": "d495080ec8b95841db1a5b7ba82098041b9e0ca8ba15082997661c6077476a08",
+      "after_sha256": "67787e684ebbced2c334e0549b38069c7508d90ab97b5587cb760820e55b35fe",
+      "bytes": 6746
+    },
+    {
+      "path": "fresh_cpu.py",
+      "before_sha256": "ac353188c0d57184d5c439da4040acee6df6d20413613e2834273648a4b4ce70",
+      "after_sha256": "19d8fb7250828de0409db9e63a38e313c339cfb4a85a5a44eeaeb1bac874b712",
+      "bytes": 20753
+    },
+    {
+      "path": "matching.py",
+      "before_sha256": "b3cbda347c75fb45e0891a5bb88518238d09ae7d34271cba5335c4237f49311f",
+      "after_sha256": "8f018aa5d0fc574eb18a2bc6ecd16d65dd31284b4ff4a142d14099b9a68948b9",
+      "bytes": 10387
+    },
+    {
+      "path": "run.py",
+      "before_sha256": "4834eb8a56f2e3b4f42726d8a2f44782045197523af2810c94225f84e68820db",
+      "after_sha256": "df361bcd8a8575a4acccc4fc75c94c37a8979df15ca2fca16598159978526f14",
+      "bytes": 11152
+    },
+    {
+      "path": "support/final_types.py",
+      "before_sha256": null,
+      "after_sha256": "4ecbed8a40c14d0e4ce77e31b2015c3752081f1e2fb21546cbf567eb6d186934",
+      "bytes": 3982
+    },
+    {
+      "path": "support/fresh_context.py",
+      "before_sha256": null,
+      "after_sha256": "1be9c906b48f60053f61ee0827565f7ffd862214c3a7ba37aeeeedce60045101",
+      "bytes": 16569
+    },
+    {
+      "path": "support/graph_projection.py",
+      "before_sha256": "95ac893579499ad3a6505e6480ca8f55bcb5b1d0f2b0c897090b2fdc5c86cda7",
+      "after_sha256": "f7037d3f2c18b95f784fd29c9aa17fed6b323dafa101086b8590cc5526c8cb5f",
+      "bytes": 12714
+    },
+    {
+      "path": "support/model_inputs.py",
+      "before_sha256": "84facc787b119a867b23dc7bc59ee58cd2abeb450f1aa10879e22ada4892c58d",
+      "after_sha256": "82e51d52e91b7a4a8ecc8f050805744658ce0ae267c7b16df9ebf2b8c5e94918",
+      "bytes": 5666
+    },
+    {
+      "path": "support/required_routes.py",
+      "before_sha256": "d404f8aa0508d99a64d3d8d463d6b07394edd8957e207440544a4ce5694bb02a",
+      "after_sha256": "67c51b2e9fa71cf3b1f8c7658158fabd75d4439d31b3f0702cdf6a81500d4ff0",
+      "bytes": 1347
+    },
+    {
+      "path": "tests/test_components_checkpoint.py",
+      "before_sha256": null,
+      "after_sha256": "1ea449003329f92f0e81ee87bac60ca1881208a62f760d6dd0153994401757ae",
+      "bytes": 2965
+    },
+    {
+      "path": "tests/test_event_bound_identity.py",
+      "before_sha256": null,
+      "after_sha256": "3ec33bb0fa35f7551261339099477b937ed2ee0207660dddd7595a4d6f80a430",
+      "bytes": 16267
+    },
+    {
+      "path": "tests/test_final_types.py",
+      "before_sha256": null,
+      "after_sha256": "d1d37bd9c2a854c4ed2f279b46c644f022b877e2f1245d6ca66f891cacfec56b",
+      "bytes": 7094
+    },
+    {
+      "path": "tests/test_final_type_materialization.py",
+      "before_sha256": null,
+      "after_sha256": "1ab09d3d9adf1daade051fe077de8c9cd6c33617514e88c5cbc0480a502c4ec6",
+      "bytes": 9640
+    },
+    {
+      "path": "tests/test_fresh_context.py",
+      "before_sha256": null,
+      "after_sha256": "a7d09e92a8262f7075a8a46a4cf9c72c2bcd8739eef3991fcd2ddb6e5ae7e7e2",
+      "bytes": 22522
+    },
+    {
+      "path": "tests/test_occurrence_link_exact.py",
+      "before_sha256": "f5ae54a255b9e92b428f1e855d3c70947b82f84a65fe02176662b5e2f6087157",
+      "after_sha256": "dbfd534448b389e4b1611c8f6bbeabe70e9f8dbe5802d274d4cee181595a1731",
+      "bytes": 25845
+    },
+    {
+      "path": "tests/test_verified_link_identity.py",
+      "before_sha256": null,
+      "after_sha256": "9d6a86ba1694b9cd3d86a86e8ca7d92b7fe18e252928c1bbe1eef76bd65b9f84",
+      "bytes": 6181
+    },
+    {
+      "path": "support/legacy/pipeline/shared/main/GG_Data/pipeline/graph_export.py",
+      "before_sha256": "78fec773ca460913f9b7f77700d81cf9ee1470f20f388a7a1f5446fd554d385b",
+      "after_sha256": "6a908997894d24f0f89796f3ef03471c220a7cd31be0fe2ae6173ef15c37451f",
+      "bytes": 16690
+    },
+    {
+      "path": "support/legacy/pipeline/stages/export/automatic_consumer_v2.py",
+      "before_sha256": "ff49bb108ae958734b1b5959c611932044cf5bb372c60f203edb3cbb6831ede8",
+      "after_sha256": "4879867a480e268821a46c754fe0da4b2a038f26ba223c1382a534842cda4764",
+      "bytes": 12036
+    },
+    {
+      "path": "support/legacy/pipeline/stages/export/materialize_components_v2.py",
+      "before_sha256": "e72e60fc52b3694ab1c275660c2f46e74c974b0218683aec12beb62ac5efbcda",
+      "after_sha256": "afd3aca9efef24ad6927a3b8374f92a5d7f54f2f91f6a65eb1496d1edc1b79a7",
+      "bytes": 29547
+    },
+    {
+      "path": "support/legacy/pipeline/stages/relations/current_event_refresh.py",
+      "before_sha256": "f4a27074fd74d97414c4db29246f2d954a507273f685ac23539c0651a5921d49",
+      "after_sha256": "e90c3c66fe98caab59b8723c46391fe1afded70747418eda961bfcbb277f9332",
+      "bytes": 21110
+    },
+    {
+      "path": "support/legacy/pipeline/stages/relations/ordinary_relations.py",
+      "before_sha256": "f8a6950231383067311b9f0a8c4467ac1c9671f5f1a7831187ade1990798f1f2",
+      "after_sha256": "59add3411b00260efef3d9ea39053450502aaaffa0521d28d0f1fa71db6a9802",
+      "bytes": 14212
+    },
+    {
+      "path": "support/legacy/pipeline/stages/source/base_bridge_cpu_pool.py",
+      "before_sha256": "a15401acb69dcaeed34efab50c890cc0a5fe038d99efae150d94c1573bd26de0",
+      "after_sha256": "0bb57e635cfea0b265e2b7614a0d3139598df2578113248b1c1208bdc9327f06",
+      "bytes": 13026
+    },
+    {
+      "path": "fixtures/index.json",
+      "before_sha256": "3e9a08f5b566cfbdd1d4f0d56d98f4eed90750e3c85a4538ee2dcb7852617fa7",
+      "after_sha256": "ce1f782b5f92eb07bb717dc88601d7d672a0467d39c6a82d419a8930eb2113b1",
+      "bytes": 7100
+    }
+  ],
+  "production_activated": false,
+  "full_521_run_started": false,
+  "model_database_written": false,
+  "backup_status": "Unprotected",
+  "constraints": [
+    "No deletion, movement, installation, guard reduction or external publication.",
+    "Current production selector and existing corpus/model/export files remain in place.",
+    "Do not use old model version or stale RAM/journal/resource admission for a new run."
+  ],
+  "completed": [
+    "Verified same-mention Wikipedia QID exact identity before trigram regardless of raw type.",
+    "Fresh source-context proof replay before sealing; fresh native registry selected from new counts.",
+    "Final same-QID role selection after GEO: preserve LOC, then Event else ORG > PER > MISC > DATE.",
+    "Typed relation and citation redirection only within the same QID; raw source fields preserved.",
+    "DATE-only model records retained while graph omits temporal-only nodes.",
+    "Source conflicts stay unresolved through Event enrichment.",
+    "Admitted Event retains assertions even if its raw LOC role fails GEO.",
+    "Components-ready checkpoint stops before writer/export and requires resource admission.",
+    "Fresh DATE and model frontier use the new selected registry and catalog, with checkpoint dependency custody."
+  ],
+  "remaining": [
+    "Historical context/RAM fixture tests cannot run in this code-only candidate; full suite is not all green.",
+    "Verify additional D capacity and a new full-run upstream/model/export resource budget.",
+    "Adapt reviewed two-volume writer for new data version and fresh bound components/runtime; preserve all guards.",
+    "Run all521 pages fresh; verify source conservation and actual model/export examples; activate only after verification."
+  ],
+  "validations": {
+    "native_materializer": "runs/native_small_0003/RESULT.json",
+    "real_examples": "runs/real_examples_0002/REPORT.json",
+    "final_suite": "runs/final_suite_0002/summary.json"
+  },
+  "source_input": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\corpus_intake\\input\\georag_selected_v2_PART_OF.parquet",
+    "sha256": "d85fd8896d119b75487c198ffc66d8d94336af1546c7f1a639786f3819b55cf8",
+    "sha_verified": true
+  },
+  "input_config": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\partof_comparison100\\input_full521.json",
+    "sha256": "02652f5bfdd9459fa19dfc37cc2971c0eadda8d0c97c4245b665bc0b61279bcc",
+    "pages": 521
+  },
+  "planning": {
+    "epoch_runtime": "Unavailable",
+    "estimate_basis": "Provisional manual; no three-tool agreement claimed",
+    "elapsed_time": "Owner-approved original estimate 60\u2013120 minutes; work continues within that task",
+    "active_work": "Not mechanically measured",
+    "approval_wait": "Not mechanically measured",
+    "environment_wait": "Disconnect intervals occurred, not precisely measured"
+  },
+  "review": "Final changed-code read review passed; no remaining finding in reviewed logic",
+  "final_tests": {
+    "passed": 503,
+    "failed": 4,
+    "pytest_seconds": 107.9,
+    "failures": [
+      {
+        "test": "tests.test_context_admission::test_real_correction_roundtrip_and_rehashed_identity_tamper_rejected",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Projects\\\\GeoAI-production-rules-20261106\\\\context_apply_0002\\\\units\\\\0\\\\matching.json'"
+      },
+      {
+        "test": "tests.test_context_reference_shape::test_recovered_reference_metadata_is_normalized_at_full_admission_boundary",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Projects\\\\GeoAI-production-rules-20261106\\\\context_apply_0002\\\\RESULT.json'"
+      },
+      {
+        "test": "tests.test_two_volume_caller::test_previous_memory_proof_is_not_silently_rebound_to_changed_writer",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Projects\\\\GeoAI-production-rules-20261106\\\\full_ram_evidence_0001\\\\RAM_ADMISSION_BINDING.json'"
+      },
+      {
+        "test": "tests.test_two_volume_caller::test_rehashed_aggregate_cannot_reduce_pinned_memory_peak",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Projects\\\\GeoAI-production-rules-20261106\\\\full_ram_evidence_0001\\\\RAM_ADMISSION_BINDING.json'"
+      }
+    ],
+    "source_hashes_unchanged_during_and_after": true
+  },
+  "current_free_bytes": {
+    "C": 16991354880,
+    "D": 12657254400
+  }
+}

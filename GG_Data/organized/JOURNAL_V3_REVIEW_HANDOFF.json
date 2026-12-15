@@ -1,0 +1,106 @@
+{
+  "status": "FROZEN_READY_FOR_INDEPENDENT_REVIEW_NOT_APPROVED_FOR_REAL_POPULATION",
+  "created_utc": "2026-11-04T14:16:22.200234+00:00",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104",
+  "artifacts": {
+    "CODE_REVIEW_MANIFEST.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\CODE_REVIEW_MANIFEST.json",
+      "sha256": "c3fee559336b96e8b0f1d828ba7789cebf5493ade7d4d7cc4148fe9dd467c268"
+    },
+    "JOURNAL_V3_PRODUCT.patch": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\JOURNAL_V3_PRODUCT.patch",
+      "sha256": "520909f47958e45cab9a94a0c2d108e0cf8b4c177d5dc31fb60d02e6c4ef093d"
+    },
+    "JOURNAL_V3_EXTRA_TESTS.patch": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\JOURNAL_V3_EXTRA_TESTS.patch",
+      "sha256": "4074acc906ef8240edb054bdc9a585eab246bbe5c1ff7584b66ac89dede26049"
+    },
+    "REVIEW_HANDOFF.md": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\REVIEW_HANDOFF.md",
+      "sha256": "70f54e1bd77999e8c9a4d2aae968d4f61fa7eba371ac339d529969f69749f08b"
+    },
+    "STORAGE_V3_PLAN.md": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\STORAGE_V3_PLAN.md",
+      "sha256": "7a23e04dd2a589dfc8d09d54f53e3de61d2b1202ebdeda175664bd237a7447ce"
+    },
+    "STORAGE_BUDGET_V3.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\STORAGE_BUDGET_V3.json",
+      "sha256": "46e366ea690d0c9a0cfca7e87f5e96d0ac589c19ab3b6979414f645d8f790ab5"
+    },
+    "SAVED_REDUCED_SIZE_MEASUREMENTS.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\SAVED_REDUCED_SIZE_MEASUREMENTS.json",
+      "sha256": "ca30d80c919d0d01de48b6d03eb2e22b45c9c68e1f96cb1e5d2fc8e8e1bc6a07"
+    },
+    "resource_evidence_v3_0003/resource_results.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\resource_evidence_v3_0003\\resource_results.json",
+      "sha256": "6bdcfd91ccfc513d7eeea99b292fa406b0a0e890f35a2a8f802a16d2c39cfee4"
+    },
+    "resource_evidence_v3_0002/resource_results.json": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\resource_evidence_v3_0002\\resource_results.json",
+      "sha256": "8d29438fd0a47076460e9edfab7fbe3cb4f636f8549a0aaa99dd7c7b9d922068"
+    },
+    "measure_saved_components_v3.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\measure_saved_components_v3.py",
+      "sha256": "52d372ae966a1cd1f7e7bdae80e99580dbd3facb56bff84db2730cf9119190ad"
+    },
+    "compile_storage_budget_v3.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\compile_storage_budget_v3.py",
+      "sha256": "e5dc7997a23f94097d9ed393c7981b2cc1799b188da207f3f6d3c96f3da9df1d"
+    },
+    "resource_benchmark_v3.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\resource_benchmark_v3.py",
+      "sha256": "67fe2f260d629f121c1a610130ed8713748d6f5f0147b7fe0f40f34a1f153c8e"
+    },
+    "tests/test_journal_v3_bounds_extra.py": {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\tests\\test_journal_v3_bounds_extra.py",
+      "sha256": "974288b577a959d2d1694b18ffc33e7f24908efdd2a5823846aa590ed7b95811"
+    }
+  },
+  "tests": {
+    "core_passed": 74,
+    "extra_passed": 2,
+    "failed": 0
+  },
+  "original_files_verified": 334,
+  "original_files_changed": [],
+  "real_model_DB_created": false,
+  "real_model_target_absent": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_reduced_official_completion_20261104\\reduced_outputs\\models\\daniel_partof_20261103_native_completion_v1",
+  "CPU_run": false,
+  "full_corpus_frozen": true,
+  "active_runtime_changed": false,
+  "guards_lowered": false,
+  "current_free_bytes": {
+    "C": 19015716864,
+    "D": 16235679744
+  },
+  "capacity_admitted": false,
+  "memory_admitted": false,
+  "remaining_gates": [
+    "Independent review approval",
+    "Fresh target capacity/RAM proof; existing disk guard currently unmet",
+    "V3 integration entry point only after approval; no rerun of CPU/producers"
+  ],
+  "final_synthetic_observations": [
+    {
+      "generated_mentions": 128,
+      "raw_journal_bytes": 286992,
+      "compressed_journal_bytes": 6441,
+      "observed_peak_incremental_allocated_bytes_or_upper": 2202320,
+      "peak_rss_bytes": 131690496
+    },
+    {
+      "generated_mentions": 512,
+      "raw_journal_bytes": 1091344,
+      "compressed_journal_bytes": 409985,
+      "observed_peak_incremental_allocated_bytes_or_upper": 18766208,
+      "peak_rss_bytes": 141856768
+    },
+    {
+      "generated_mentions": 1024,
+      "raw_journal_bytes": 2163523,
+      "compressed_journal_bytes": 815009,
+      "observed_peak_incremental_allocated_bytes_or_upper": 21637504,
+      "peak_rss_bytes": 152530944
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "root": "C:\\Users\\User\\GeoAI-rules-run-20261107-v1",
+  "verified_changes": 23,
+  "compression_probe": {
+    "logical": 1080000,
+    "allocated": 135168,
+    "sha256": "206c0c3956a8ba45962ca3d582d4b681ef18105f3efaf839343f9bda5be41ccc",
+    "inherited_compression": true
+  },
+  "C_free": 19781509120,
+  "D_free": 12654534656
+}

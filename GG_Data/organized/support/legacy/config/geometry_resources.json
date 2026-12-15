@@ -1,0 +1,24 @@
+{
+  "schema": "approved-existing-geometry-resources-v1",
+  "registry": {
+    "path": "D:\\Projects\\GeoAI-incremental-dev-20261101\\pair_relations_direct_20261101\\accepted11_20_sources_0001\\generation_014\\native_registry.json",
+    "sha256": "f1bf0d890542e63557d18af13e6067e3e8da3768e0a50543432516c0db5fb0dc"
+  },
+  "snapshot": {
+    "path": "D:\\Projects\\GeoAI\\GG_Data\\pipeline\\outputs\\matching_penalty_poc_20261023\\entities\\full_records.json.gz",
+    "sha256": "d8dd0f1dac81b66b45147acebb6138ed9e6e264722bd9ef8b45be9d6da21097f"
+  },
+  "manifest": {
+    "path": "D:\\Projects\\GeoAI\\GG_Data\\pipeline\\outputs\\matching_penalty_poc_20261023\\entities\\manifest.json",
+    "sha256": "d632420cad5026f4e815f76cce18168660b83e43250d17b94cdcd70153bd2111"
+  },
+  "archive": {
+    "path": "D:\\Projects\\GeoAI\\Data\\external\\wwii_task_force\\wikidata_entities.jsonl.gz",
+    "sha256": "95c6a8aa5ab803d904a0f5e85bfc5d2dade97b5b5f18c0c33ea48a54fc217277"
+  },
+  "archive_index": {
+    "path": "D:\\Projects\\GeoAI\\Data\\external\\wwii_task_force\\wikidata_qids.txt",
+    "sha256": "6dcb15ab92d3e91c5dab350b361c2e7a4052cf90eaf01602dbd425af75e27e85"
+  },
+  "side_copy_notice": "STRUCTURAL CANDIDATE ONLY; original verification statements describe source artifacts, not validation of this copy."
+}

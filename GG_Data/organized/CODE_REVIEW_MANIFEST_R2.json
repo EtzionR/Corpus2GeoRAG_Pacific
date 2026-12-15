@@ -1,0 +1,93 @@
+{
+  "frozen_at_utc": "2026-11-04T14:43:45.719452+00:00",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_r2_20261104",
+  "predecessor": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104",
+  "predecessor_files_verified_unchanged": 353,
+  "original_files_verified_unchanged": 334,
+  "changed_product_files": [
+    "update_data_model.py",
+    "support/journal_v3.py",
+    "support/storage_json_v3.py"
+  ],
+  "files": {
+    "update_data_model.py": {
+      "bytes": 52725,
+      "sha256": "b081892846bd82d214dbe9deea20bc4a69b481061d1931bd21c57970fb40c041"
+    },
+    "create_file.py": {
+      "bytes": 6927,
+      "sha256": "ec68f40087548ba95b5c43fe0e728cd41daf6ffd4f2b8a9aeb251f2be139b3dc"
+    },
+    "model_schema.sql": {
+      "bytes": 3306,
+      "sha256": "ac748d39b93c9b0656c68e8c837e7b3e8f596d61506fb8be8918ea2cb48fdbd4"
+    },
+    "model_schema_v3.sql": {
+      "bytes": 3914,
+      "sha256": "6daa21b3b9672515c2eb2c6468eedfed8f830520a3955810156d8cbbd4728156"
+    },
+    "support/journal_v3.py": {
+      "bytes": 9663,
+      "sha256": "6a8dfd27696420a6b3367f977f5ff90663c1ae259e6f137af455f1a10dc3d706"
+    },
+    "support/storage_json_v3.py": {
+      "bytes": 2888,
+      "sha256": "396c824072bf7e55eec9ec6bed6f7d1c0dc82e297993f262a269dccb29edef3c"
+    },
+    "tests/test_journal_v3.py": {
+      "bytes": 3857,
+      "sha256": "0f84386b8297c065afa9ad1a6cc6a9415ef6cd64e9e2c9d119b5fef33d6b4e2d"
+    },
+    "tests/test_journal_authority.py": {
+      "bytes": 4303,
+      "sha256": "83f7f6f359d7a0640764cd169b89278a86313c08d7407f3f66f7cb51c383b0ad"
+    },
+    "tests/test_journal_recovery_v3.py": {
+      "bytes": 5935,
+      "sha256": "f356fca1675f41b74884b1b5e8229056e13f266c45c365a0066e4a9d8c048f90"
+    },
+    "tests/test_track_integration.py": {
+      "bytes": 13806,
+      "sha256": "c01a9bbea3eedb96c62d2f91f218c1f8e545da6d6e9969cf3350df56dbd6ed7c"
+    },
+    "tests/test_default_edge_index.py": {
+      "bytes": 1472,
+      "sha256": "60bf1fdcd30cdf3685faf950e3407d7e7fb0f3ccc72be6e98cf3b6eeb63c5576"
+    },
+    "tests/test_storage_projection.py": {
+      "bytes": 12564,
+      "sha256": "0763f036429d6ca641a974a0540d548af4638ba7b7b2213a84a19f5e425491b2"
+    },
+    "tests/test_journal_v3_bounds_extra.py": {
+      "bytes": 1204,
+      "sha256": "974288b577a959d2d1694b18ffc33e7f24908efdd2a5823846aa590ed7b95811"
+    },
+    "tests/test_v3_review_r2.py": {
+      "bytes": 4537,
+      "sha256": "db7a52adfdad00177d9c712495b21e1560dfcdc954e0a51ea9ef3ce356733da3"
+    },
+    "JOURNAL_V3_R2.patch": {
+      "bytes": 10300,
+      "sha256": "3877a37fb25e69aabe2c7eb50e41f4b485b4702037e315086e2b34901dbb0098"
+    },
+    "TEST_RESULTS_R2.json": {
+      "bytes": 1391,
+      "sha256": "5620ac4a81485141f0db133e4e0f57e5f1851bfceffe1ef0b6533dbccfd3bad6"
+    },
+    "RESOURCE_DECISION_R2.json": {
+      "bytes": 3687,
+      "sha256": "c8f760befccaf5c32571bea0da7903cf74f6f4eca40bb8bf02f7da5eeb3375a9"
+    },
+    "REVIEW_HANDOFF_R2.md": {
+      "bytes": 3512,
+      "sha256": "194125d803146ea9fdec7db374178e44e030c7cee0e757b42b336e11400dbcf7"
+    },
+    "freeze_review_r2.py": {
+      "bytes": 7151,
+      "sha256": "c04ec549918f943af4f9893181b754503af3145aff1ac1d54f1c05fef7787ab0"
+    }
+  },
+  "status": "FROZEN_FOR_INDEPENDENT_REREVIEW_NOT_APPROVED_FOR_POPULATION",
+  "real_model_written": false,
+  "runtime_changed": false
+}

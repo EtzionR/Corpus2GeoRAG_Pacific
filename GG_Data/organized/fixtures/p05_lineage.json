@@ -1,0 +1,13 @@
+{
+  "contract_source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\contracts\\P05_FROZEN.json",
+  "contract_sha256": "266a4a2c68ec6a80f9262aa321144864a678ecd64b1fbbf37f4c4a75674dea8b",
+  "bridge_source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_integration\\contract_bridge.py",
+  "bridge_sha256": "1b7fe1f914d11bf51da25cbcc26c9f0ac7c6dd307f13a5da505da7fa8d0dc07e",
+  "selected_functions": [
+    "_validate_version",
+    "validate_model_envelope",
+    "validate_route_versions"
+  ],
+  "copy": "support/p05_contract.py",
+  "copy_sha256": "fd024a20376cab1721d9eeda0549f32596d4c3afabfcd5ff482e506c5bbad54b"
+}

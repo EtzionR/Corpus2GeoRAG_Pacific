@@ -1,0 +1,55 @@
+{
+  "scope": "First successful batch 0 in a NEW empty v3 target only. No prior history/retry partials.",
+  "components": {
+    "canonical_business_rows_exact": 736973199,
+    "largest_sql_row_upper_before_wkb": 2123436,
+    "geoparquet_exact": 2539933,
+    "wkb_exact": 2588482,
+    "largest_wkb_exact": 1361038,
+    "raw_journal_previous_exact": 1121337708,
+    "raw_journal_v3_upper": 1121403244,
+    "compressed_chunk_data_upper_incompressible": 1122498924,
+    "chunk_count_upper": 1070,
+    "commitment_file_enforced_max": 1048576,
+    "attempt_detail_upper": 670530,
+    "working_sqlite_logical_upper": 3976720384,
+    "snapshot_copy_logical_upper": 3976720384,
+    "rollback_journal_first_batch_upper": 9059138,
+    "coverage_json_upper": 25924646,
+    "consumer_bundle_json_upper": 1121468780,
+    "final_export_private_tables_upper": 737099847,
+    "final_export_graph_upper": 473049692,
+    "final_export_gzip_files_upper": 757758418,
+    "manifests_and_receipts_allowance": 2097152
+  },
+  "first_batch_conservative_logical_peak": 11073379236,
+  "illustrative_allocation_margin": 536870912,
+  "system_reserve": 10737418240,
+  "reasoned_budget_plus_reserve": 22347668388,
+  "old_guard_required": 19931442760,
+  "current_free_bytes": {
+    "C": 19016409088,
+    "D": 16235679744
+  },
+  "capacity_admitted": false,
+  "memory_admitted": false,
+  "guard_changed": false,
+  "real_model_written": false,
+  "derivation": [
+    "All business JSON row bytes and typed/PK scalar byte upper sizes counted in one streaming pass; six saved component hashes verified.",
+    "V3 adds small code/path/hash descriptors only to the prior exactly counted journal. A 64 KiB allowance bounds these additions; source/table/projection/identity values are unchanged.",
+    "Chunk writer enforces compressed bytes <= raw bytes + 1024 bytes for each <=1 MiB chunk. This is an incompressible upper, not a measured full-data compression ratio.",
+    "SQLite budget uses 4096-byte pages, 4092 overflow payload bytes, 384 bytes per business record, measured typed/PK bytes, WKB, chunk metadata and attempt inputs. Four extra pages per record/index pair plus 16 MiB overcharge B-tree leaf/interior fragmentation. This is a reasoned logical budget requiring independent review, not a measured full SQLite file.",
+    "Snapshot is one full working-DB copy. Temporary and final names share the same destination-volume file after rename. No extra simultaneous snapshot copy is assumed.",
+    "First transaction rollback covers the initially empty schema plus committed attempt metadata; 8 MiB allowance beyond bounded attempt metadata. Corrections/older history need a new budget.",
+    "Coverage key-list bytes counted per row plus report allowance. Consumer bundle is a subset of canonical journal content.",
+    "Export private tables use exact business bytes plus JSON delimiters. Public gzip inputs are subsets of the projection component; allow double canonical bytes for JSON whitespace and gzip expansion. Graph upper adds native graph plus the entire projection for citations/geometry.",
+    "NTFS allocation can exceed EOF; 512 MiB allocation margin is illustrative, not proved for every filesystem setting. Sample allocation uses FileStandardInfo.AllocationSize. Old guard/system reserve are unchanged; neither a tiny sample nor this logical budget admits full-data capacity."
+  ],
+  "memory_limits": [
+    "Real saved component scan RSS peaked at 52,805,632 bytes, one row at a time. No DB or matching was run.",
+    "Actual v3 full-write/snapshot/export RSS has NOT been measured. Preparation/table lists, immutable journal JSON objects, consumer deepcopies and per-array gzip serialization still materialize values.",
+    "UTF-8 conversion/chunk/decompression buffers are bounded. Stdlib encoder can still construct one escaped scalar token; business SQL rows remain bounded by SQLite per-row length.",
+    "Retain existing 12 GiB process, 8 GiB available RAM and disk reserve guards on any later approved run. No full-data memory-fit claim."
+  ]
+}

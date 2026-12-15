@@ -1,0 +1,53 @@
+{
+  "contract_id": "geoai-p05-interface-1",
+  "status": "API_AND_TRANSPORT_FROZEN_FIELD_PROJECTION_PARTIAL",
+  "scope": "Isolated integration candidate. No live activation or model completion admission.",
+  "schema_version": "geoai-six-table-v1",
+  "first_data_version": null,
+  "first_data_version_status": "OWNER_NAME_PENDING_DO_NOT_CREATE_A_PLACEHOLDER_DATASET",
+  "version_fields": ["schema_version", "data_version", "batch_no", "parent_batch_no", "frontier_sha256"],
+  "batch": {
+    "meaning": "A committed group of updates to one named dataset; never a unit order index",
+    "initial": 0,
+    "initial_parent": null,
+    "later_parent": "batch_no - 1 within the same data_version",
+    "allocation": "One serialized writer allocates at successful commit; rollback consumes no number",
+    "replay": "Same parent, frontier, policy/code/source hashes returns same committed batch",
+    "correction": "Explicit replacement/withdrawal evidence in a new batch; never duplicate votes",
+    "export_failure": "Retry export from the same committed batch; do not allocate another",
+    "completion": "Commit alone is insufficient; require source scope, integrity, route execution and consumer readback",
+    "snapshot": "Immutable (data_version, batch_no); aliases may point at snapshots but are not identity"
+  },
+  "artifact_ref": {"fields": ["path", "sha256"], "hash": "Exact lowercase SHA-256 of bytes; fail closed on missing or changed file"},
+  "business_to_sidecar": {"Entities": "entities", "Mentions": "mentions", "Wiki Pages": "wiki_pages", "Geography": "geography", "Events": "events", "Relations": "relations"},
+  "row_keys": {"Entities": ["entity_id", "type"], "Mentions": ["mention_id"], "Wiki Pages": ["wiki_site", "wiki_page_id"], "Geography": ["place_id"], "Events": ["event_id"], "Relations": ["observation_id"]},
+  "row_semantics": [
+    "Names may be mapped only at table boundary; all original row IDs, values and numeric types remain unchanged",
+    "Entities supports several roles for a QID; no global UNIQUE(entity_id) constraint",
+    "Relations endpoints reference QID identity; Geography requires exact LOC role, Events exact lowercase event role",
+    "Mention optional entity composite FK must be both present or both null; no guessed assignment",
+    "Preserve input occurrence ID, original row index, raw text, source offsets, pending/NONE/conflict and protected decisions",
+    "Unit identity is input_sha256,wiki_site,page_id,support_revision_id,source_sha256,policy_version; decision revision stays explicit",
+    "Do not cast extraction revision to processing revision or invent source quote offsets",
+    "model_delta compares complete supplied projections; absent rows are not authorization for withdrawal"
+  ],
+  "public_api": {
+    "match_unit": {"signature": "match_unit(prepared_ref, output_dir) -> ArtifactRef", "status": "ADAPTER_PENDING", "implemented_kernel": "tracks/matching/matching.py::match_pool(groups, entities, mapping, exact_decisions, holds, *, complete=True)", "input": "groups id/name; entities id/name/verified aliases; mapping occurrence_id/group_id/route/protected_exact_qid; exact decisions and explicit holds", "output_keys": ["group_cases", "patch", "residual_patch", "results"], "custody": "Adapter verifies source/candidate membership, aliases, revisions and frozen policy. complete=True refers only to declared ordinary pool"},
+    "update_data_model": {"signature": "update_data_model(data_version, parent_batch_no, frontier_ref, component_refs, output_root) -> model_ref", "status": "WRITER_AND_PROJECTOR_PENDING", "component_refs": ["counts", "source_units", "events", "relations", "geography", "special_cases"], "model_ref_fields": ["schema_version", "data_version", "batch_no", "parent_batch_no", "frontier_sha256", "manifest", "database", "geometry", "coverage"], "implemented_helpers": ["model_request_key", "validate_model_integrity", "model_delta"], "database": "Committed six-table SQLite snapshot, never the QA fixture JSON placeholder", "coverage": "Hash-pinned full-field/source-scope report, omissions and original key presence; must not label all132 fields populated"},
+    "complete_cases": {"signature": "complete_cases(frontier_ref, cpu_refs, event_ref, output_dir) -> ArtifactRef", "status": "PROCESSOR_ORCHESTRATION_PENDING", "warning": "Current D implementation only verifies supplied route receipts; do not call this stage executed/completed", "existing_helper_mapping": "tracks/qa/complete_special_cases.py::complete_cases maps to proposed internal verify_special_case_receipts(unit_inputs_ref, route_refs, event_ref, output_dir)", "unit_inputs": "Derived pinned units[{unit:ArtifactRef,required_routes:{date_route|event_route|context_route:[occurrence_id]}}]", "source": "Required route IDs derive from pinned original route_completion_v2 for exact unit; raw frontier is not this derived object", "guards": ["source scope", "input occurrence hash", "exact active decision_version", "required IDs and terminal outcomes", "processor and artifact hash verification"], "guard_status": "Integration validates decision_version; D wiring and required-route derivation pending"},
+    "create_file": {"signature": "create_file(model_ref, output_dir) -> ArtifactRef", "status": "CANDIDATE_REQUIRES_P05_ADAPTER", "manifest_addition": "consumer_export:ArtifactRef", "bundle_version_fields": ["schema_version", "data_version", "batch_no", "parent_batch_no", "frontier_sha256"], "bundle_tables": "All six unchanged canonical lists under lowercase sidecar names", "consumer_projection": "Separate explicit entities/events/relations/geography lists from the same frontier; original public shape/eligibility/aliases preserved", "bundle_auxiliary_fields": ["metadata", "mapping", "directions", "active_views", "active_LOC", "event_observation_ids", "citations_by_node", "special_cases"], "guards": "validate_model_envelope compares exact values and types of all five version fields before loading output", "adapter_required": "Current consumer_tables must read explicit consumer_projection rather than rich model tables. Current load_model checks only three identity fields. Do not admit until integrated", "public_delivery": "Private source_tables are not public. Existing sanitizing allowlist, original portable runtime/verifier and readback stay required"}
+  },
+  "field_policy": {
+    "authority": "tracks/model/model_field_coverage.csv records 132 ERD fields and source candidates; contracts/MODEL_FIELD_MAPPING.csv records integration disposition",
+    "explicit_required_or_key": 12,
+    "explicit_nullable": 48,
+    "unspecified": 72,
+    "unspecified_rule": "Keep original field presence and raw evidence. Do not introduce NOT NULL/defaults or present unverified candidates as populated. Business meaning remains unresolved until source mapping verified",
+    "unknown_relevance": "Preserve absent/null plus unavailable provenance; never zero, legacy threshold or substitute algorithm",
+    "accepted_geometry": "Real matched GeoParquet geometry and geometry_ref required. Unknown/outside source evidence may stay private but cannot be admitted to active graph with invented geometry",
+    "missing_required": "Quarantine/block row admission with explicit source gap. Do not invent names, IDs, counts or revisions"
+  },
+  "single_writer": "run.py owns writer/checkpoint/state. Worker adapters return pinned artifacts and never admit global completion",
+  "readers": "Read immutable committed snapshots; no partially mutated model or mixed frontier artifacts",
+  "pending": ["Full132 field transforms and typed SQL schema", "Actual six-table writer/transaction recovery", "Mentions and Wiki Pages source_units projection", "Required-route derivation and actual special-case execution", "C/D adapters for explicit consumer_projection and five-field guard", "First real data_version name", "Full frozen output-equivalence and publication gates"]
+}

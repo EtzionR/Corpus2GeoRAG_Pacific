@@ -1,0 +1,17 @@
+# Journal v3 r2: frozen for independent re-review
+
+This successor changes only three product files relative to `geoai_journal_v3_review_20261104`. The inherited r1 handoff and measurements describe r1, not a new approval. `CODE_REVIEW_MANIFEST_R2.json` and this document are the current handoff.
+
+- `support/storage_json_v3.py`: a bounded binary adapter removes exactly one initial UTF-8 BOM, including one-byte source reads. Strict UTF-8 parsing remains; embedded BOMs, arbitrary integers, bool/int/float distinctions and multibyte text are preserved. The adapter does not own the caller's stream.
+- `support/journal_v3.py`: shared `read_commitment` validates a ref, checks the open handle's size, reads at most 1 MiB + 1, checks again, hashes those same bytes, then decodes. Oversized proofs never reach JSON decoding, including simulated growth after the initial size check.
+- `update_data_model.py`: working authorization and snapshot provenance readers use that shared helper; working commitment ownership is checked before opening its path. Transport verification uses the same helper. No alternative unbounded commitment decoder remains.
+
+`JOURNAL_V3_R2.patch` is the complete r1-to-r2 product and regression patch. `R2_BASELINE_PINS.json` pins the predecessor; `STORAGE_BASELINE_PINS.json` continues to pin the original approved writer for legacy tests. No source, business schema, data identity, correction/recovery policy, guard or runtime binding was changed.
+
+Validation: 86 supplied/regression tests passed in 44.74 s. Ten unchanged independent tests passed in 10.92 s, including actual subprocess crashes and exact recovery. The two old defect-reproduction assertions were deselected because they expect the defects; r2 regression tests assert the fixes. See `TEST_RESULTS_R2.json` for exact commands and the unrelated environment destructor warning. Review can read all files and rerun tests; no writer is active against this candidate.
+
+Resource conclusion: C had 18,982,498,304 free bytes; D had 16,235,679,744. No other suitable local target was found. Neither meets the unchanged 19,931,442,760 policy guard or the first-success reasoned 22,347,668,388-byte budget including reserve. The latter is a conservative logical bound plus an illustrative allocation margin, not an observed physical requirement. G remains cloud-backed and unadmitted. Current RAM availability does not prove full-scale peak.
+
+The simplest next decision is to identify an existing local/external NTFS target with about 35 GB free and authorize placing only an isolated code copy and new outputs there. That planning target covers the reasoned clean footprint plus one retained failed-attempt footprint and existing reserve; actual allocation, existing partials and RAM must still pass preflight. No purchase is assumed. Writer `output_root` supports target selection; the current runner anchors output to its own location, so an isolated code copy can keep the existing guard and atomic staging on one volume while reading frozen C inputs. No relocation was performed. C+D is not pooled capacity.
+
+Possible future memory optimization is documented in `RESOURCE_DECISION_R2.json`: avoid integration's two whole comparison strings and release pre-export verification objects before its second load. It is not implemented or proven here. No real DB was populated, no CPU rerun, no data deleted, no full-corpus work resumed, no runtime deployed. Population remains blocked on independent re-review and resource admission.

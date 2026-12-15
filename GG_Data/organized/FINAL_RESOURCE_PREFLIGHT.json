@@ -1,0 +1,39 @@
+{
+  "layout": {
+    "roots": {
+      "model_root": "D:\\Projects\\GeoAI_reduced_model_gate_20261104",
+      "export_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104\\real_export_native_completion_v1",
+      "temp_root": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_resource_gate_20261104\\real_temp_native_completion_v1"
+    },
+    "existing_files": [],
+    "real_execution_review_required": true,
+    "legacy_runner_guard_changed": false,
+    "capacity": {
+      "free": {
+        "C": 18603491328,
+        "D": 16223617024
+      },
+      "required": {
+        "C": 15219379236,
+        "D": 15774114004
+      },
+      "shortfall": {
+        "C": 0,
+        "D": 0
+      },
+      "fits": true,
+      "C_reserve": 10737418240,
+      "D_reserve": 2147483648,
+      "caveat": "Reasoned first-batch bounds; independent physical allocation review required. No volume pooling."
+    },
+    "status": "LAYOUT_PREFLIGHT_PASSED_REVIEW_STILL_REQUIRED"
+  },
+  "memory": {
+    "measured_peak": 10257989632,
+    "SQLite_heap_cap": 268435456,
+    "extra_QA_allowance": 1073741824,
+    "total_reasoned_RAM": 11600166912
+  },
+  "created_utc": "2026-11-04T16:04:21.434248+00:00",
+  "status": "FROZEN_REVIEW_REQUIRED_NOT_REAL_EXECUTION_APPROVAL"
+}

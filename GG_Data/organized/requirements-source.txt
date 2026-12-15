@@ -1,0 +1,2 @@
+# Already installed approved environment used for this track; no installation run.
+mwparserfromhell==0.7.2

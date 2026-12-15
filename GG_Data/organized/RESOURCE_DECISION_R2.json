@@ -1,0 +1,53 @@
+{
+  "scope": "Reduced saved replay_0008 only; read-only code/storage assessment, no model write.",
+  "measured_free_bytes": {
+    "C": 18982498304,
+    "D": 16235679744,
+    "G": 18033373184
+  },
+  "measured_ram_bytes": {
+    "total": 42549612544,
+    "available": 27115597824
+  },
+  "other_volumes": [
+    {
+      "filesystem": "NTFS",
+      "capacity": 1109389312,
+      "free": 83267584,
+      "drive_letter": null
+    },
+    {
+      "filesystem": "FAT32",
+      "capacity": 100663296,
+      "free": 63817728,
+      "drive_letter": null
+    }
+  ],
+  "other_volumes_admitted": false,
+  "G_admitted": false,
+  "explanation": "Only C and D are usable local lettered data volumes. G is Google Drive, not verified local scratch. Small unlettered volumes are not data targets and were not opened or changed.",
+  "current_policy_required": 19931442760,
+  "policy_shortfall_C": 948944456,
+  "first_success_logical_upper": 11073379236,
+  "allocation_margin_illustrative": 536870912,
+  "system_reserve": 10737418240,
+  "first_success_reasoned_with_reserve": 22347668388,
+  "shortfall_C": 3365170084,
+  "shortfall_D": 6111988644,
+  "capacity_admitted": false,
+  "memory_admitted": false,
+  "guards_changed": false,
+  "single_failed_attempt_retained_upper": 11073379236,
+  "clean_attempt_plus_one_retained_attempt_reasoned_upper": 33421047624,
+  "proposed_target_free_bytes": 35000000000,
+  "target_note": "35 GB is a conservative planning target for a clean first attempt plus at most one complete retained failed-attempt footprint, not measured allocated usage or unconditional admission. Enumerate actual retry partials and NTFS allocation before any launch; never delete or ignore them.",
+  "existing_configuration": "Writer accepts output_root; every working DB, snapshot, consumer JSON and commitment is beneath that root and snapshot staging stays on its volume. Runner run.py anchors runs/models/export to HERE and guards the runs volume. Code-only candidate on another local target can retain numeric thresholds and reference frozen C inputs without copying bulk assets; requires explicit target selection and review, not done.",
+  "unsupported_layout": "C+D cannot be summed. Splitting output_root, snapshot staging and atomic rename across volumes is not supported. D alone fails the unchanged policy and current conservative budget with reserve. No safety threshold was lowered.",
+  "memory_limitations": [
+    "Available physical RAM is a current observation, not peak proof. Full object lists, copies, row strings and public export arrays remain.",
+    "integration.export_model still retains snapshot and loaded bundle while calling create_file, and compares two whole JSON strings. A separate reviewed change can replace that comparison with canonical streaming hashes and release verification objects before reload; r2 intentionally fixes only the P2s and does not claim this optimization.",
+    "Tiny previous fixture resource observations and the row-streaming size scan do not admit full write/read/export memory. A guarded real-size read-only preparation/export-sizing preflight remains necessary before DB population."
+  ],
+  "minimal_owner_decision": "Identify an existing local/external NTFS target with approximately 35 GB free (no purchase presumed), and authorize a code-only isolated candidate there plus resource preflight. If none is available, defer population or separately review a storage/memory redesign. No deletion or guard lowering is required by this recommendation.",
+  "source_budget": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\geoai_journal_v3_review_20261104\\STORAGE_BUDGET_V3.json"
+}

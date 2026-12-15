@@ -1,0 +1,1672 @@
+{
+  "source": "C:\\Users\\User\\Documents\\Codex\\2026-11-02\\task-2\\GeoAI_pipeline_sidecopy_20261102\\pipeline\\stages\\source\\narrow_source_policy.py",
+  "source_sha256": "94d1629eccac04a7c7b1a70066c3ae0a4008afac4aa53ecb3cd0e54027e4732e",
+  "cases": [
+    {
+      "raw": "Tokyo<ref>Explanatory note about Sentai.</ref> was defended.",
+      "probe": {
+        "start": 33,
+        "end": 39,
+        "classification": [
+          "OUT",
+          "reference_or_note"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Tokyo was defended.",
+        "origins": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            48,
+            49
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            52,
+            53
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            58,
+            59
+          ],
+          [
+            59,
+            60
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            5,
+            0,
+            5,
+            "linear"
+          ],
+          [
+            5,
+            19,
+            46,
+            60,
+            "linear"
+          ]
+        ],
+        "codes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{|\n| Tokyo || 1942\n|}",
+      "probe": {
+        "start": 5,
+        "end": 10,
+        "classification": [
+          "OUT",
+          "general_body_table"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "",
+        "origins": [],
+        "origin_segments": [],
+        "codes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{Infobox person|name=Tokyo|commands={{ubli|K Company}}}}",
+      "probe": {
+        "start": 44,
+        "end": 53,
+        "classification": [
+          "IN",
+          "article_infobox_content"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Tokyo",
+        "origins": [
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            27
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            5,
+            22,
+            27,
+            "linear"
+          ]
+        ],
+        "codes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "The {{USS|Hornet|CV-8|2}} sailed.",
+      "probe": {
+        "start": 10,
+        "end": 16,
+        "classification": [
+          "IN",
+          "body_prose_or_ordinary_list"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "The Hornet sailed.",
+        "origins": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            32,
+            33
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            4,
+            0,
+            4,
+            "linear"
+          ],
+          [
+            4,
+            10,
+            10,
+            16,
+            "linear"
+          ],
+          [
+            10,
+            18,
+            25,
+            33,
+            "linear"
+          ]
+        ],
+        "codes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          10,
+          10,
+          10,
+          1,
+          10,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "The {{NewFamily|safe|secret=garbage}} sailed.",
+      "probe": {
+        "start": 16,
+        "end": 20,
+        "classification": [
+          "IN",
+          "body_prose_or_ordinary_list"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "The  sailed.",
+        "origins": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            44,
+            45
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            4,
+            0,
+            4,
+            "linear"
+          ],
+          [
+            4,
+            12,
+            37,
+            45,
+            "linear"
+          ]
+        ],
+        "codes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{UnknownStandalone|Tokyo}}",
+      "probe": {
+        "start": 20,
+        "end": 25,
+        "classification": [
+          "PENDING",
+          "pending_structural_family_or_malformed_source"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "",
+        "origins": [],
+        "origin_segments": [],
+        "codes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{Infobox event|name=Raid|caption=May 1942|coordinates={{coord|15|135}}}}",
+      "probe": {
+        "start": 34,
+        "end": 42,
+        "classification": [
+          "OUT",
+          "media_gallery_or_caption"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Raid",
+        "origins": [
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            4,
+            21,
+            25,
+            "linear"
+          ]
+        ],
+        "codes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          2,
+          2
+        ],
+        "geo": [
+          {
+            "kind": "infobox_coordinate_field",
+            "start": 55,
+            "end": 71,
+            "name": "coordinates",
+            "raw": "{{coord|15|135}}",
+            "parameters": []
+          },
+          {
+            "kind": "coordinate_or_map_template",
+            "start": 55,
+            "end": 71,
+            "name": "coord",
+            "raw": "{{coord|15|135}}",
+            "parameters": [
+              {
+                "key": "1",
+                "value": "15",
+                "explicit_key": false
+              },
+              {
+                "key": "2",
+                "value": "135",
+                "explicit_key": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "raw": "{{Infobox event|coordinates={{coord|15|135}}}}",
+      "probe": {
+        "start": 39,
+        "end": 42,
+        "classification": [
+          "OUT",
+          "coordinate_syntax_geo_preserved"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "",
+        "origins": [],
+        "origin_segments": [],
+        "codes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          2,
+          2
+        ],
+        "geo": [
+          {
+            "kind": "infobox_coordinate_field",
+            "start": 28,
+            "end": 44,
+            "name": "coordinates",
+            "raw": "{{coord|15|135}}",
+            "parameters": []
+          },
+          {
+            "kind": "coordinate_or_map_template",
+            "start": 28,
+            "end": 44,
+            "name": "coord",
+            "raw": "{{coord|15|135}}",
+            "parameters": [
+              {
+                "key": "1",
+                "value": "15",
+                "explicit_key": false
+              },
+              {
+                "key": "2",
+                "value": "135",
+                "explicit_key": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "raw": "==Notes==\nTokyo\n==History==\nTokyo",
+      "probe": {
+        "start": 10,
+        "end": 15,
+        "classification": [
+          "OUT",
+          "references_notes_or_related_section"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "History\n\nTokyo",
+        "origins": [
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            32,
+            33
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            7,
+            18,
+            25,
+            "linear"
+          ],
+          [
+            7,
+            8,
+            27,
+            27,
+            "shared"
+          ],
+          [
+            8,
+            14,
+            27,
+            33,
+            "linear"
+          ]
+        ],
+        "codes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{Officeholder table|officeholder=Nagumo|term_start=10 April 1941}}",
+      "probe": {
+        "start": 34,
+        "end": 40,
+        "classification": [
+          "OUT",
+          "general_body_table"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "",
+        "origins": [],
+        "origin_segments": [],
+        "codes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{Infobox person|name=Tokyo|style=color: red|sortkey=Secret}}",
+      "probe": {
+        "start": 41,
+        "end": 44,
+        "classification": [
+          "OUT",
+          "infobox_technical_control"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Tokyo",
+        "origins": [
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            27
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            5,
+            22,
+            27,
+            "linear"
+          ]
+        ],
+        "codes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          2,
+          2
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "{{Infobox ship/characteristics|class=Fletcher-class destroyer}}",
+      "probe": {
+        "start": 37,
+        "end": 45,
+        "classification": [
+          "IN",
+          "article_infobox_content"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Fletcher-class destroyer",
+        "origins": [
+          [
+            37,
+            38
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            48,
+            49
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            52,
+            53
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            55,
+            56
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            58,
+            59
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            60,
+            61
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            24,
+            37,
+            61,
+            "linear"
+          ]
+        ],
+        "codes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "Écho [[Tokyo|東京]] after.",
+      "probe": {
+        "start": 13,
+        "end": 15,
+        "classification": [
+          "IN",
+          "body_prose_or_ordinary_list"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Écho 東京 after.",
+        "origins": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            5,
+            0,
+            5,
+            "linear"
+          ],
+          [
+            5,
+            7,
+            13,
+            15,
+            "linear"
+          ],
+          [
+            7,
+            14,
+            17,
+            24,
+            "linear"
+          ]
+        ],
+        "codes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    },
+    {
+      "raw": "Before [[Tokyo]]<ref>note</ref> after.",
+      "probe": {
+        "start": 9,
+        "end": 14,
+        "classification": [
+          "IN",
+          "body_prose_or_ordinary_list"
+        ]
+      },
+      "expected": {
+        "cleaned_text": "Before Tokyo after.",
+        "origins": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            32,
+            33
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            34,
+            35
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            37,
+            38
+          ]
+        ],
+        "origin_segments": [
+          [
+            0,
+            7,
+            0,
+            7,
+            "linear"
+          ],
+          [
+            7,
+            12,
+            9,
+            14,
+            "linear"
+          ],
+          [
+            12,
+            19,
+            31,
+            38,
+            "linear"
+          ]
+        ],
+        "codes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "geo": []
+      }
+    }
+  ]
+}

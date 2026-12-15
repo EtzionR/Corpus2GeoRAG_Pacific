@@ -1,0 +1,64 @@
+{
+  "approved_source_files_verified": 303,
+  "changed_original_files": [],
+  "rejected_chunked_candidate_used": false,
+  "historical_release": {
+    "commit": "1ad0d74e90cade4c3d367d14c23f54ede8e1b890",
+    "dataset": "cpu5747-bbebe4035e1e",
+    "receipt": "C:\\Users\\User\\Documents\\Codex\\2026-11-01\\task-9\\publisher_exports_v2\\publication5747_0001\\PUBLICATION_COMPLETE.json",
+    "Events": 4,
+    "Relations": 731,
+    "native_source_covered_qids": 332,
+    "native_source_missing_qids": 18953
+  },
+  "reduced_batch0": {
+    "data_version": "daniel_partof_20261103",
+    "batch": 0,
+    "input_rows": 170508,
+    "Mentions": 106853,
+    "source_holds": 63655,
+    "Events": 4,
+    "Relations": 450,
+    "native_source_covered_qids": 198,
+    "native_source_missing_qids": 4623,
+    "preserved": true
+  },
+  "official_semantics": {
+    "four_event_qids": [
+      "Q1645012",
+      "Q362",
+      "Q52418",
+      "Q713516"
+    ],
+    "event_scope_expansion_beyond_historical": "NOT_AUTHORIZED_BY_DEFINITION_PENDING_USER_CHOICE",
+    "native_extension_rule": "Existing relations.extend_mapping S2T8: identical native property ID, same direction, Level1 UNRESOLVED; preserve old semantic mapping decisions",
+    "source_hold_release": "NOT_APPLIED_WITHOUT_VERIFIED_PLACEMENT_AND_ELIGIBILITY",
+    "CPU_matching": "FROZEN_REUSED_521_UNITS"
+  },
+  "isolated_completion": {
+    "native_registry_covered_qids": 2930,
+    "new_saved_source_records": 2732,
+    "missing_native_source_qids": 1891,
+    "new_native_keys": [
+      "wd:P10888",
+      "wd:P209",
+      "wd:P4777",
+      "wd:P500",
+      "wd:P501",
+      "wd:P5832"
+    ],
+    "counts_before_export": {
+      "raw_claims": 163204,
+      "in_scope": 12036,
+      "excluded_existing_rule": 1,
+      "retained_native_statements": 12035
+    },
+    "new_model_version_proposed": "daniel_partof_20261103_native_completion_v1",
+    "DB_written": false,
+    "active_run": "reduced_outputs/replay_0004"
+  },
+  "free_bytes": {
+    "C": 24249421824,
+    "D": 16235679744
+  }
+}

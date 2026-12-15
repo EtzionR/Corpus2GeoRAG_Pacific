@@ -1,0 +1,88 @@
+{
+  "scope": "Corrected reduced saved inputs only; NEW EMPTY roots; no model DB, no retry",
+  "measured": {
+    "rows": {
+      "Entities": 3410,
+      "Mentions": 106853,
+      "Wiki Pages": 521,
+      "Geography": 460,
+      "Events": 220,
+      "Relations": 11335
+    },
+    "business_JSON_bytes": 747569422,
+    "geometry_WKB_bytes": 2586760,
+    "maximum_WKB_bytes": 1361038,
+    "component_EOF_bytes": 1129167544,
+    "downstream_parent_RSS_peak": 7230324736,
+    "row_stream_sizing_RSS_sampled": 41590784
+  },
+  "reasoned_upper": {
+    "raw_journal": 1137363434,
+    "compressed_chunks_incompressible": 1138474474,
+    "chunk_count": 1085,
+    "working_DB": 4007768064,
+    "largest_SQL_row": 3484730,
+    "coverage": 25989923,
+    "export_parts": {
+      "private_tables": 747696317,
+      "graph": 472624478,
+      "gzip_arrays": 763518325,
+      "geometry": 2538483,
+      "metadata": 2097152
+    }
+  },
+  "C": {
+    "export": 1988474755,
+    "one_retained_failed_export": 1988474755,
+    "allocation_margin": 536870912,
+    "reserve": 10737418240,
+    "SQLite_disk_sort": 0,
+    "required_free": 15251238662
+  },
+  "D": {
+    "working_sqlite": 4007768064,
+    "snapshot": 4007768064,
+    "consumer_bundle": 1137428970,
+    "coverage": 25989923,
+    "commitment": 1048576,
+    "metadata": 2097152,
+    "rollback_first_batch": 9102995,
+    "one_retained_failed_snapshot": 4007768064,
+    "allocation_margin": 536870912,
+    "reserve": 2147483648,
+    "required_free": 15883326368
+  },
+  "fresh_free_bytes": {
+    "C": 16088854528,
+    "D": 16222797824
+  },
+  "shortfall": {
+    "C": 0,
+    "D": 0
+  },
+  "existing_unchanged_DB_EOF_cap": 3976720384,
+  "reasoned_DB_upper_above_existing_cap": 31047680,
+  "reviewed_old_thresholds_not_rebound": {
+    "C": 15219379236,
+    "D": 15774114004
+  },
+  "capacity_admitted": false,
+  "memory_admitted": false,
+  "guard_changed": false,
+  "DB_written": false,
+  "limitations": [
+    "Journal upper uses all component EOFs plus hex WKB, frontier, pin maps and 2 MiB metadata allowance. Exact full prepared-journal bytes have not been encoded for corrected inputs.",
+    "DB/page upper preserves the prior reviewed conservative formula: four extra pages per row/chunk, 384 bytes per row, measured typed/key bytes and 16 MiB B-tree allowance. It is not a physical DB measurement.",
+    "One complete failed snapshot/export allowance is prospective. Old failed roots already consume actual current free space and are not subtracted twice; no deletion or partial reuse is assumed.",
+    "MEMORY temp and SQLite heap 256 MiB must remain enforced; rollback stays on D. No disk spill is assumed or permitted in this layout.",
+    "Downstream parent RSS excludes native GraphStore child RSS and does not exercise journal decode, model snapshot verification, consumer reload and final export concurrently.",
+    "Corrected input/code bindings invalidate the prior full RAM preflight for admission. Reusing its measured peak or its signed report is forbidden.",
+    "Do not increase the DB cap or weaken resource guards to make this estimate pass. Review/tighten an evidenced upper or obtain a reviewed safe execution plan before population."
+  ],
+  "next_gates": [
+    "Independent review of identity refinements, Event role expansion, source custody and post-insert fix.",
+    "Resolve conservative DB upper versus unchanged EOF cap; per-volume bound needs review.",
+    "Guarded read-only full-memory preflight bound to these corrected components/code, without real model DB.",
+    "Fresh stopped-state inventory and unique new roots before any explicit same-version batch-0 recovery plan."
+  ]
+}

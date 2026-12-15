@@ -1,0 +1,27 @@
+{
+  "automatic_dataset_switch": false,
+  "automatic_processing": false,
+  "code_checkpoint": "sha256:5765a6d76790e1d2c3d85e8e566700f6f85345e30dc02c581d498ad21f4296e8",
+  "code_root": "organized",
+  "entrypoint_sha256": "df361bcd8a8575a4acccc4fc75c94c37a8979df15ca2fca16598159978526f14",
+  "implementation": "organized",
+  "legacy_archive": "archive/gg_data_legacy",
+  "legacy_archive_sha256": "40c9bc91e194112188651266c8d347e74a7a2a592378a784b9adec60a03a354d",
+  "legacy_source_paths_preserved": true,
+  "publication": false,
+  "runtime": {
+    "python_executable": "C:\\Users\\User\\anaconda3\\python.exe",
+    "python_paths": [
+      "C:\\Users\\User\\anaconda3\\Lib",
+      "C:\\Users\\User\\anaconda3\\DLLs",
+      "C:\\Users\\User\\anaconda3\\Lib\\site-packages",
+      "..\\Agent\\.venv\\Lib\\site-packages"
+    ]
+  },
+  "schema": "geoai-project-pipeline-selector-v1",
+  "code_checkpoint_kind": "sha256_manifest_not_git",
+  "code_manifest": {
+    "path": "D:\\Projects\\GeoAI-activation-prep-20261107-v1\\SOURCE_CHECKPOINT.json",
+    "sha256": "5765a6d76790e1d2c3d85e8e566700f6f85345e30dc02c581d498ad21f4296e8"
+  }
+}
